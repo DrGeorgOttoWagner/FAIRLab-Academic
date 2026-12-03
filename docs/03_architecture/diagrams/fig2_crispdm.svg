@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="2400" height="2023" viewBox="0 0 2400 2023">
+<title>CRISP-DM cycle with the FAIRLab Task 2 activities per phase</title>
+<rect x="0" y="0" width="2400" height="2023" fill="#ffffff"/>
+<rect x="40" y="30" width="1110" height="370.1" rx="14" fill="#f2f2f2" stroke="#2b2b2b" stroke-width="3"/>
+<text x="62" y="95.7" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">1 Business understanding</text>
+<text x="62" y="156.1" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
+<text x="87.1" y="156.1" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Research questions RQ1–RQ4 and claim boundaries</text>
+<text x="87.1" y="204.9" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">(accuracy vs association)</text>
+<text x="62" y="261.7" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
+<text x="87.1" y="261.7" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Startup framing; reuse of prior-work components;</text>
+<text x="87.1" y="310.5" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">data-rights and resource constraints; success criteria</text>
+<rect x="1250" y="30" width="1110" height="370.1" rx="14" fill="#f2f2f2" stroke="#2b2b2b" stroke-width="3"/>
+<text x="1272" y="95.7" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">2 Data understanding</text>
+<text x="1272" y="156.1" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
+<text x="1297.1" y="156.1" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Source and licence review (GDELT, Binance, SEntFiN,</text>
+<text x="1297.1" y="204.9" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Financial PhraseBank, FinBERT)</text>
+<text x="1272" y="261.7" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
+<text x="1297.1" y="261.7" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Timestamp semantics: first observation vs publication;</text>
+<text x="1297.1" y="310.5" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">15-minute resolution</text>
+<text x="1272" y="367.3" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
+<text x="1297.1" y="367.3" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Label compatibility of the benchmarks</text>
+<rect x="170" y="530.1" width="620" height="560" rx="14" fill="#f2f2f2" stroke="#2b2b2b" stroke-width="3"/>
+<text x="192" y="595.8" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">6 Deployment</text>
+<text x="192" y="656.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
+<text x="217.1" y="656.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">FAIRLab R1 on a private</text>
+<text x="217.1" y="705" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">research server;</text>
+<text x="217.1" y="753.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Academic-mode interface</text>
+<text x="192" y="810.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
+<text x="217.1" y="810.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Official experiment record and</text>
+<text x="217.1" y="859.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">manifest</text>
+<text x="192" y="916.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
+<text x="217.1" y="916.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Agents: deterministic results;</text>
+<text x="217.1" y="965" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">optional LLM findings; report</text>
+<text x="217.1" y="1013.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">and academic repository</text>
+<rect x="1640" y="530.1" width="720" height="560" rx="14" fill="#f2f2f2" stroke="#2b2b2b" stroke-width="3"/>
+<text x="1662" y="595.8" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">3 Data preparation</text>
+<text x="1662" y="656.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
+<text x="1687.1" y="656.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Frozen BTC set: 274 events, 222</text>
+<text x="1687.1" y="705" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">distinct t0</text>
+<text x="1662" y="761.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
+<text x="1687.1" y="761.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">SEntFiN E1 7,795 / E2 1,588 after</text>
+<text x="1687.1" y="810.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">de-duplication (Jaccard ≥ 0.8)</text>
+<text x="1662" y="867.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
+<text x="1687.1" y="867.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">FPB: 4,836 sentences; grouped CV</text>
+<text x="1687.1" y="916.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">folds</text>
+<text x="1662" y="973" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
+<text x="1687.1" y="973" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Hashes and manifests for every</text>
+<text x="1687.1" y="1021.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">input</text>
+<ellipse cx="1215" cy="810.1" rx="390" ry="230" fill="#dedede" stroke="#2b2b2b" stroke-width="3"/>
+<text x="983.6" y="752.6" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Frozen research data</text>
+<text x="1013.8" y="803" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#333333">hash-verified datasets,</text>
+<text x="990.4" y="851.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#333333">pinned models, approved</text>
+<text x="1066" y="900.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#333333">protocol v1.2-rc5</text>
+<rect x="40" y="1220.1" width="1110" height="370.1" rx="14" fill="#f2f2f2" stroke="#2b2b2b" stroke-width="3"/>
+<text x="62" y="1285.8" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">5 Evaluation</text>
+<text x="62" y="1346.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
+<text x="87.1" y="1346.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">E1/E2: accuracy, macro-F1, bootstrap CIs, exact</text>
+<text x="87.1" y="1395" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">McNemar with Holm, Cohen's/Fleiss' κ</text>
+<text x="62" y="1451.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
+<text x="87.1" y="1451.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">BTC: market reaction by method vs a coverage-aware</text>
+<text x="87.1" y="1500.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">baseline (descriptive)</text>
+<text x="62" y="1557.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
+<text x="87.1" y="1557.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Independent verification, status per table</text>
+<rect x="1250" y="1220.1" width="1110" height="370.1" rx="14" fill="#f2f2f2" stroke="#2b2b2b" stroke-width="3"/>
+<text x="1272" y="1285.8" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">4 Modelling</text>
+<text x="1272" y="1346.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
+<text x="1297.1" y="1346.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">A: rule-based lexicon engine (no training)</text>
+<text x="1272" y="1403" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
+<text x="1297.1" y="1403" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">B: TF-IDF + logistic regression, grid search with grouped</text>
+<text x="1297.1" y="1451.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">5-fold CV, macro-F1; refitted once and frozen</text>
+<text x="1272" y="1508.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
+<text x="1297.1" y="1508.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">C: FinBERT, pretrained, no fine-tuning</text>
+<polyline points="1150,159.5 1223,159.5" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="1220,171.5 1250,159.5 1220,147.5" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="1" stroke-linejoin="miter"/>
+<polyline points="1250,289.1 1177,289.1" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="1180,277.1 1150,289.1 1180,301.1" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="1" stroke-linejoin="miter"/>
+<polyline points="1900,400.1 1900,503.1" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="1888,500.1 1900,530.1 1912,500.1" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="1" stroke-linejoin="miter"/>
+<polyline points="1850,1090.1 1850,1193.1" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="1838,1190.1 1850,1220.1 1862,1190.1" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="1" stroke-linejoin="miter"/>
+<polyline points="2150,1220.1 2150,1117.1" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="2162,1120.1 2150,1090.1 2138,1120.1" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="1" stroke-linejoin="miter"/>
+<polyline points="1250,1405.2 1177,1405.2" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="1180,1393.2 1150,1405.2 1180,1417.2" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="1" stroke-linejoin="miter"/>
+<polyline points="95,1220.1 95,427.1" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="107,430.1 95,400.1 83,430.1" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="1" stroke-linejoin="miter"/>
+<polyline points="480,1220.1 480,1117.1" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="492,1120.1 480,1090.1 468,1120.1" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="1" stroke-linejoin="miter"/>
+<line x1="1000" y1="400.1" x2="1099.8" y2="590.4" fill="none" stroke="#777777" stroke-width="2.4" stroke-dasharray="9 8" stroke-linecap="butt"/>
+<line x1="1430" y1="400.1" x2="1330.2" y2="590.4" fill="none" stroke="#777777" stroke-width="2.4" stroke-dasharray="9 8" stroke-linecap="butt"/>
+<line x1="1640" y1="810.1" x2="1605" y2="810.1" fill="none" stroke="#777777" stroke-width="2.4" stroke-dasharray="9 8" stroke-linecap="butt"/>
+<line x1="790" y1="810.1" x2="825" y2="810.1" fill="none" stroke="#777777" stroke-width="2.4" stroke-dasharray="9 8" stroke-linecap="butt"/>
+<line x1="1000" y1="1220.1" x2="1099.8" y2="1029.9" fill="none" stroke="#777777" stroke-width="2.4" stroke-dasharray="9 8" stroke-linecap="butt"/>
+<line x1="1430" y1="1220.1" x2="1330.2" y2="1029.9" fill="none" stroke="#777777" stroke-width="2.4" stroke-dasharray="9 8" stroke-linecap="butt"/>
+<rect x="40" y="1660.2" width="2320" height="323.3" rx="14" fill="#ffffff" stroke="#555555" stroke-width="3"/>
+<text x="62" y="1725.9" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Recorded iterations (feedback loops)</text>
+<text x="62" y="1786.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
+<text x="87.1" y="1786.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Data understanding → business understanding: the publisher-rights review excluded restricted news sources.</text>
+<text x="62" y="1841.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
+<text x="87.1" y="1841.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Modelling → business understanding: textual tone and expected market impact were separated as constructs.</text>
+<text x="62" y="1896" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
+<text x="87.1" y="1896" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Business understanding: scope change from protocol v1.1 to v1.2 (comparison of Methods A, B and C added).</text>
+<text x="62" y="1950.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
+<text x="87.1" y="1950.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Evaluation → data preparation and modelling: specification alignments rc1 → rc5 and independent verification gates.</text>
+</svg>

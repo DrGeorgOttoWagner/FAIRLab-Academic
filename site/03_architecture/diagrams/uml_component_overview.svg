@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="2400" height="1587" viewBox="0 0 2400 1587">
+<title>FAIRLab R1 - component overview</title>
+<rect x="0" y="0" width="2400" height="1587" fill="#ffffff"/>
+<rect x="40" y="30" width="330" height="384.7" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
+<text x="71.7" y="91.8" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#555555">«component»</text>
+<text x="100.8" y="151.2" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">Web GUI</text>
+<text x="87.6" y="214.5" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">Single-page</text>
+<text x="99.8" y="268.2" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">application</text>
+<rect x="445" y="30" width="400" height="384.7" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
+<text x="511.7" y="91.8" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#555555">«component»</text>
+<text x="504.7" y="151.2" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">REST API &amp;</text>
+<text x="571.4" y="212.2" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">Policy</text>
+<text x="494.6" y="275.5" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">RBAC and 2FA</text>
+<text x="538.6" y="329.2" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">permission</text>
+<text x="576.5" y="382.8" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">checks</text>
+<rect x="920" y="30" width="460" height="384.7" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
+<text x="1016.7" y="91.8" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#555555">«component»</text>
+<text x="1031.9" y="151.2" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">Central AI</text>
+<text x="998.6" y="212.2" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">Orchestrator</text>
+<text x="1022.9" y="275.5" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">Deterministic</text>
+<text x="1047.3" y="329.2" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">integration</text>
+<text x="975.1" y="382.8" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">Decision authority</text>
+<rect x="1455" y="30" width="490" height="384.7" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
+<text x="1566.7" y="91.8" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#555555">«component»</text>
+<text x="1494.4" y="151.2" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">LLM Assessment</text>
+<text x="1633.3" y="212.2" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">Layer</text>
+<text x="1483.5" y="275.5" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">Optional, owner-gated</text>
+<text x="1570.4" y="329.2" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">Findings only</text>
+<rect x="2020" y="30" width="340" height="384.7" fill="#ffffff" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="14 9"/>
+<text x="2087.3" y="91.8" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#555555">«external»</text>
+<text x="2091.3" y="151.2" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">External</text>
+<text x="2040" y="212.2" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">LLM runtime</text>
+<text x="2098.3" y="275.5" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">DEV only</text>
+<rect x="40" y="489.7" width="805" height="440.7" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
+<text x="309.2" y="551.5" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#555555">«component»</text>
+<text x="164.6" y="610.9" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">Research Subsystem &amp;</text>
+<text x="202.2" y="671.9" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">Evidence Protection</text>
+<text x="60" y="735.2" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">•</text>
+<text x="87.6" y="735.2" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">Frozen BTC news dataset</text>
+<text x="60" y="788.9" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">•</text>
+<text x="87.6" y="788.9" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">Official experiment, EXT-01/02</text>
+<text x="60" y="842.6" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">•</text>
+<text x="87.6" y="842.6" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">Evidence seal, fingerprints</text>
+<rect x="920" y="489.7" width="1025" height="440.7" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
+<text x="1299.2" y="551.5" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#555555">«component»</text>
+<text x="1224.1" y="610.9" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">Specialist Agents</text>
+<text x="940" y="674.2" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">•</text>
+<text x="967.6" y="674.2" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">News</text>
+<text x="940" y="727.9" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">•</text>
+<text x="967.6" y="727.9" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">Market Sentiment</text>
+<text x="1447.5" y="674.2" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">•</text>
+<text x="1475.1" y="674.2" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">Macro</text>
+<text x="1447.5" y="727.9" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">•</text>
+<text x="1475.1" y="727.9" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">Market Analyst</text>
+<rect x="940" y="755.8" width="985" height="154.7" fill="#ece3cf" stroke="#2b2b2b" stroke-width="3"/>
+<text x="1058.3" y="817.6" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#555555">«reused FTA» used by Market Analyst</text>
+<text x="1122.7" y="876.9" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">Technical-analysis engine</text>
+<rect x="2020" y="489.7" width="340" height="440.7" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
+<text x="2056.7" y="551.5" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#555555">«component»</text>
+<text x="2135.8" y="610.9" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">Data</text>
+<text x="2045.5" y="671.9" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">Governance</text>
+<text x="2057.9" y="735.2" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">Data classes,</text>
+<text x="2090.9" y="788.9" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">hard-deny</text>
+<rect x="40" y="1005.4" width="640" height="448" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
+<text x="226.7" y="1067.2" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#555555">«component»</text>
+<text x="151.6" y="1126.6" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">News Acquisition</text>
+<text x="80" y="1189.9" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">RSS/Atom, GDELT adapters</text>
+<rect x="60" y="1217.8" width="600" height="215.7" fill="#ece3cf" stroke="#2b2b2b" stroke-width="3"/>
+<text x="220.6" y="1279.6" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#555555">«reused FTA»</text>
+<text x="90.5" y="1339" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">News event model and</text>
+<text x="133.6" y="1400" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">deduplication base</text>
+<rect x="760" y="1005.4" width="1160" height="448" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
+<text x="1206.7" y="1067.2" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#555555">«component»</text>
+<text x="1081.5" y="1126.6" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">Classification Service</text>
+<rect x="780" y="1156.1" width="361.3" height="277.4" fill="#ece3cf" stroke="#2b2b2b" stroke-width="3"/>
+<text x="821.3" y="1213.9" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#555555">«reused FTA»</text>
+<text x="846.8" y="1273.3" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">Method A</text>
+<text x="856.7" y="1336.6" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">rule-based</text>
+<rect x="1159.3" y="1156.1" width="361.3" height="277.4" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
+<text x="1226.1" y="1219.6" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">Method B</text>
+<text x="1211.1" y="1282.9" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">TF-IDF + LR,</text>
+<text x="1178.6" y="1336.6" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">FAIRLab-trained</text>
+<rect x="1538.7" y="1156.1" width="361.3" height="277.4" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
+<text x="1605.5" y="1219.6" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">Method C</text>
+<text x="1624" y="1282.9" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">FinBERT,</text>
+<text x="1620.3" y="1336.6" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">pretrained</text>
+<rect x="2000" y="1005.4" width="360" height="448" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
+<text x="2046.7" y="1067.2" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#555555">«component»</text>
+<text x="2038.3" y="1126.6" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">Market Data</text>
+<text x="2091" y="1187.6" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">Service</text>
+<text x="2070" y="1250.9" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">BTC/USDT</text>
+<text x="2104.2" y="1304.6" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">candles</text>
+<polyline points="370,222.4 445,222.4" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="13 9" stroke-linejoin="miter"/>
+<polyline points="415,234.4 445,222.4 415,210.4" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polyline points="845,222.4 920,222.4" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="13 9" stroke-linejoin="miter"/>
+<polyline points="890,234.4 920,222.4 890,210.4" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polyline points="1380,222.4 1455,222.4" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="13 9" stroke-linejoin="miter"/>
+<polyline points="1425,234.4 1455,222.4 1425,210.4" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polyline points="1945,222.4 2020,222.4" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="13 9" stroke-linejoin="miter"/>
+<polyline points="1990,234.4 2020,222.4 1990,210.4" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polyline points="645,414.7 645,489.7" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="13 9" stroke-linejoin="miter"/>
+<polyline points="633,459.7 645,489.7 657,459.7" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polyline points="1150,414.7 1150,489.7" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="13 9" stroke-linejoin="miter"/>
+<polyline points="1138,459.7 1150,489.7 1162,459.7" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polyline points="1900,414.7 1900,452.2 2190,452.2 2190,489.7" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="13 9" stroke-linejoin="miter"/>
+<polyline points="2178,459.7 2190,489.7 2202,459.7" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polyline points="960,930.4 960,967.9 340,967.9 340,1005.4" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="13 9" stroke-linejoin="miter"/>
+<polyline points="328,975.4 340,1005.4 352,975.4" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polyline points="1300,930.4 1300,1005.4" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="13 9" stroke-linejoin="miter"/>
+<polyline points="1288,975.4 1300,1005.4 1312,975.4" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polyline points="1900,930.4 1900,967.9 2180,967.9 2180,1005.4" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="13 9" stroke-linejoin="miter"/>
+<polyline points="2168,975.4 2180,1005.4 2192,975.4" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polyline points="680,1229.5 760,1229.5" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="13 9" stroke-linejoin="miter"/>
+<polyline points="730,1241.5 760,1229.5 730,1217.5" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<rect x="40" y="1510.8" width="64" height="37.4" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="2.4"/>
+<text x="122" y="1545.3" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">FAIRLab-specific</text>
+<rect x="527" y="1510.8" width="64" height="37.4" fill="#ece3cf" stroke="#2b2b2b" stroke-width="2.4"/>
+<text x="609" y="1545.3" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">«reused FTA»</text>
+<rect x="957.8" y="1510.8" width="64" height="37.4" fill="#ffffff" stroke="#2b2b2b" stroke-width="2.4" stroke-dasharray="10 7"/>
+<text x="1039.8" y="1545.3" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">external</text>
+<polyline points="1266.3,1529.9 1330.3,1529.9" fill="none" stroke="#2b2b2b" stroke-width="2.6" stroke-dasharray="10 7" stroke-linejoin="miter"/>
+<polyline points="1310.3,1538.9 1330.3,1529.9 1310.3,1520.9" fill="none" stroke="#2b2b2b" stroke-width="2.6" stroke-linejoin="miter"/>
+<text x="1348.3" y="1545.3" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">dependency «use»</text>
+</svg>

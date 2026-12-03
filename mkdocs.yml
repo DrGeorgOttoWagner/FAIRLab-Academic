@@ -1,0 +1,81 @@
+site_name: FAIRLab-Academic
+site_description: Scientific and engineering documentation of FAIRLab Release 1
+docs_dir: docs
+use_directory_urls: false
+theme:
+  name: material
+  font: false
+  language: en
+  palette:
+    - {scheme: default, primary: custom, accent: custom, toggle: {icon: material/weather-night, name: Dark mode}}
+    - {scheme: slate, primary: custom, accent: custom, toggle: {icon: material/weather-sunny, name: Light mode}}
+  features: [navigation.tabs, navigation.sections, navigation.top, search.suggest, search.highlight, content.tooltips, toc.follow]
+plugins: [search]
+extra_css: [assets/katex/katex.min.css, assets/css/extra.css]
+extra_javascript: [assets/katex/katex.min.js, assets/katex/auto-render.min.js, assets/js/katex-init.js, assets/js/mermaid.min.js, assets/js/toc-short.js]
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc: {permalink: true}
+  - pymdownx.arithmatex: {generic: true}
+  - pymdownx.superfences:
+      custom_fences:
+        - {name: mermaid, class: mermaid, format: !!python/name:pymdownx.superfences.fence_code_format }
+validation: {links: {not_found: warn, anchors: warn, unrecognized_links: warn}, nav: {omitted_files: warn}}
+nav:
+  - Home: index.md
+  - Research:
+      - Questions: 01_research/RESEARCH_OBJECTIVES_AND_QUESTIONS.md
+      - Methodology: 04_methodology/RESEARCH_METHODOLOGY.md
+      - Data: 04_methodology/DATA_DICTIONARY.md
+      - Statistics: 04_methodology/STATISTICS.md
+      - Limitations: 07_limitations/SCIENTIFIC_LIMITATIONS.md
+      - References: 10_references/REFERENCES.md
+      - Future: 15_future/FUTURE_RESEARCH.md
+  - Methods:
+      - Summary: 11_methods/README.md
+      - A · Rules: 11_methods/METHOD_A.md
+      - B · TF-IDF: 11_methods/METHOD_B.md
+      - C · FinBERT: 11_methods/METHOD_C.md
+      - Agents: 11_methods/AGENTS.md
+  - Results:
+      - Figures: 05_results/FIGURES.md
+      - EXP-01: 05_results/EXP-01_RESULTS.md
+      - EXP-02: 05_results/EXP-02_RESULTS.md
+      - EXT-01: 05_results/EXT-01_RESULTS.md
+      - EXT-02: 05_results/EXT-02_RESULTS.md
+      - Synthesis: 05_results/CROSS_EXPERIMENT_SYNTHESIS.md
+      - Claims: 05_results/CLAIMS_AND_EVIDENCE_MATRIX.md
+  - Engineering:
+      - Requirements: 02_requirements/REQUIREMENTS_ENGINEERING.md
+      - Use cases: 02_requirements/USE_CASES.md
+      - System: 03_architecture/SYSTEM_ARCHITECTURE.md
+      - Software: 03_architecture/SOFTWARE_ARCHITECTURE.md
+      - Diagrams: 03_architecture/DIAGRAMS.md
+  - Verification:
+      - Verification: 06_verification/VERIFICATION_AND_VALIDATION.md
+      - Reproducibility: 08_reproducibility/REPRODUCIBILITY_AND_TRACEABILITY.md
+  - Application:
+      - Showcase: 12_showcase/README.md
+      - User guide: 12_showcase/USER_GUIDE.md
+      - Overview: 12_showcase/OVERVIEW.md
+      - Orchestrator: 12_showcase/ORCHESTRATOR.md
+      - News: 12_showcase/NEWS_AGENT.md
+      - Sentiment: 12_showcase/MARKET_SENTIMENT_AGENT.md
+      - Macro: 12_showcase/MACRO_AGENT.md
+      - Market Analyst: 12_showcase/MARKET_ANALYST_AGENT.md
+      - Research Lab: 12_showcase/AI_RESEARCH_LAB.md
+      - Market Reaction: 12_showcase/MARKET_REACTION.md
+      - Administration: 12_showcase/ADMINISTRATION.md
+      - Academic access: 12_showcase/ACADEMIC_ACCESS.md
+  - Business: 13_business/BUSINESS_POTENTIAL.md
+  - About:
+      - Status: 14_governance/RELEASE_AND_STATUS.md
+      - Scope: 14_governance/SCOPE_AND_IP.md
+      - Report: 14_governance/REPORT.md
+      - Eligibility: 14_governance/ELIGIBILITY_REGISTER.md
+      - Screenshots: 14_governance/SCREENSHOT_REGISTER.md
+      - Source keys: 14_governance/SOURCE_KEYS.md
+      - Inventory: 14_governance/INVENTORY.md

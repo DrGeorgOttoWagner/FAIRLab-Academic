@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="2400" height="2966" viewBox="0 0 2400 2966">
+<title>FAIRLab R1 - UML deployment diagram</title>
+<rect x="0" y="0" width="2400" height="2966" fill="#ffffff"/>
+<polygon points="1180,50 1200,30 1520,30 1500,50" fill="#ffffff" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="1500,50 1520,30 1520,231 1500,251" fill="#ffffff" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<rect x="1180" y="50" width="320" height="201" fill="#ffffff" stroke="#2b2b2b" stroke-width="3"/>
+<text x="1246.6" y="108" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«external»</text>
+<text x="1205.8" y="162.5" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Binance API</text>
+<polygon points="1560,50 1580,30 1920,30 1900,50" fill="#ffffff" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="1900,50 1920,30 1920,231 1900,251" fill="#ffffff" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<rect x="1560" y="50" width="340" height="201" fill="#ffffff" stroke="#2b2b2b" stroke-width="3"/>
+<text x="1636.6" y="108" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«external»</text>
+<text x="1669.9" y="162.5" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">News</text>
+<text x="1625.2" y="218.6" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">providers</text>
+<polygon points="1960,50 1980,30 2370,30 2350,50" fill="#ffffff" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="2350,50 2370,30 2370,231 2350,251" fill="#ffffff" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<rect x="1960" y="50" width="390" height="201" fill="#ffffff" stroke="#2b2b2b" stroke-width="3"/>
+<text x="2061.6" y="108" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«external»</text>
+<text x="2000.3" y="162.5" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">alternative.me</text>
+<polygon points="660,381 690,351 2360,351 2330,381" fill="#ffffff" stroke="#2b2b2b" stroke-width="3.4" stroke-linejoin="miter"/>
+<polygon points="2330,381 2360,351 2360,2684.4 2330,2714.4" fill="#ffffff" stroke="#2b2b2b" stroke-width="3.4" stroke-linejoin="miter"/>
+<rect x="660" y="381" width="1670" height="2333.4" fill="#ffffff" stroke="#2b2b2b" stroke-width="3.4"/>
+<text x="690" y="439" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«device»</text>
+<text x="690" y="493.5" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Virtual server</text>
+<text x="690" y="549.7" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">(Linux, Docker)</text>
+<polygon points="700,581 720,561 2310,561 2290,581" fill="#ffffff" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="2290,581 2310,561 2310,1595.8 2290,1615.8" fill="#ffffff" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<rect x="700" y="581" width="1590" height="1034.8" fill="#ffffff" stroke="#2b2b2b" stroke-width="3"/>
+<text x="726" y="635" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«execution environment»</text>
+<text x="726" y="683.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«Docker»</text>
+<text x="726" y="738.3" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">DEV (implemented)</text>
+<rect x="740" y="781" width="1510" height="299.3" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
+<text x="1390.5" y="839" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«container»</text>
+<text x="1369.8" y="893.5" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Application</text>
+<text x="913.7" y="952" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Application: REST API, Web GUI, agents, Central AI Orchestrator</text>
+<text x="1070.4" y="1000.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">External LLM runtime CLI (owner-only, optional)</text>
+<text x="1337.1" y="1049.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Local access only</text>
+<rect x="740" y="1210.4" width="480" height="355.4" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
+<text x="875.5" y="1268.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«container»</text>
+<text x="861.1" y="1322.9" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">ML service</text>
+<text x="764.4" y="1381.3" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">ML classification service</text>
+<rect x="1255" y="1210.4" width="480" height="355.4" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
+<text x="1390.5" y="1268.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«container»</text>
+<text x="1387.7" y="1322.9" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">ML model</text>
+<text x="1373.6" y="1379" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">acquisition</text>
+<text x="1357.2" y="1437.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">ML service with</text>
+<text x="1313.8" y="1486.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">controlled egress for</text>
+<text x="1340.5" y="1535" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">model acquisition</text>
+<path d="M 1775 1234.4 L 1775 1541.8 A 237.5 24 0 0 0 2250 1541.8 L 2250 1234.4 A 237.5 24 0 0 0 1775 1234.4 Z" fill="#ffffff" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<ellipse cx="2012.5" cy="1234.4" rx="237.5" ry="24" fill="#ffffff" stroke="#2b2b2b" stroke-width="3"/>
+<text x="1925.8" y="1306.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«volume»</text>
+<text x="1911.5" y="1360.9" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">DEV data</text>
+<text x="1831.3" y="1419.3" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">databases, research</text>
+<text x="1854.6" y="1468.1" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">records, evidence</text>
+<polyline points="980,1080.4 980,1210.4" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="11 8" stroke-linejoin="miter"/>
+<polyline points="968,1180.4 980,1210.4 992,1180.4" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<text x="1000" y="1156.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">classification requests</text>
+<polyline points="2010,1080.4 2010,1210.4" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="11 8" stroke-linejoin="miter"/>
+<polyline points="1998,1180.4 2010,1210.4 2022,1180.4" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<text x="2030" y="1156.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">mount</text>
+<polyline points="1340,781 1340,251" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polyline points="1352,281 1340,251 1328,281" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<rect x="1179.1" y="418" width="147.9" height="54.8" fill="#ffffff" stroke="none"/>
+<text x="1184.1" y="459" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">candles</text>
+<polyline points="1730,781 1730,251" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polyline points="1742,281 1730,251 1718,281" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<rect x="1540.2" y="418" width="176.8" height="103.6" fill="#ffffff" stroke="none"/>
+<text x="1560.8" y="459" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">headline</text>
+<text x="1545.2" y="507.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">metadata</text>
+<polyline points="2155,781 2155,251" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polyline points="2167,281 2155,251 2143,281" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<rect x="1943" y="418" width="199" height="54.8" fill="#ffffff" stroke="none"/>
+<text x="1948" y="459" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">daily index</text>
+<polygon points="40,773.7 62,751.7 402,751.7 380,773.7" fill="#ffffff" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="380,773.7 402,751.7 402,1065.7 380,1087.7" fill="#ffffff" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<rect x="40" y="773.7" width="340" height="314" fill="#ffffff" stroke="#2b2b2b" stroke-width="3"/>
+<text x="129.9" y="831.7" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«device»</text>
+<text x="125.6" y="886.2" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Owner /</text>
+<text x="63" y="942.3" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">administrator</text>
+<text x="80.9" y="998.5" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">workstation</text>
+<text x="96.6" y="1056.9" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">web browser</text>
+<rect x="724" y="914.7" width="32" height="32" fill="#ffffff" stroke="#2b2b2b" stroke-width="2.6"/>
+<polyline points="382,930.7 724,930.7" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polyline points="694,942.7 724,930.7 694,918.7" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<rect x="427.2" y="767.3" width="185.7" height="152.4" fill="#ffffff" stroke="none"/>
+<text x="437.7" y="808.3" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">«secure»</text>
+<text x="432.2" y="857.1" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">encrypted</text>
+<text x="465.5" y="905.9" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">tunnel</text>
+<polygon points="700,1725.8 720,1705.8 2310,1705.8 2290,1725.8" fill="#ffffff" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="14 9" stroke-linejoin="miter"/>
+<polygon points="2290,1725.8 2310,1705.8 2310,2644.4 2290,2664.4" fill="#ffffff" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="14 9" stroke-linejoin="miter"/>
+<rect x="700" y="1725.8" width="1590" height="938.6" fill="#ffffff" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="14 9"/>
+<text x="726" y="1779.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«execution environment» «Docker»</text>
+<text x="726" y="1834.3" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Academic PROD (planned, pending qualification)</text>
+<rect x="740" y="1885.8" width="600" height="348.1" fill="#ffffff" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="14 9"/>
+<text x="935.5" y="1943.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«container»</text>
+<text x="784.4" y="1998.3" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Reverse proxy (HTTPS)</text>
+<text x="786.5" y="2056.7" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">fairlab.georgottowagner.com</text>
+<text x="925.4" y="2105.5" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">landing page</text>
+<rect x="1420" y="1885.8" width="420" height="348.1" fill="#ffffff" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="14 9"/>
+<text x="1525.5" y="1943.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«container»</text>
+<text x="1504.8" y="1998.3" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Application</text>
+<text x="1472.1" y="2056.7" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">separate instance</text>
+<text x="1484.4" y="2105.5" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">no access to the</text>
+<text x="1517.2" y="2154.3" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">owner's LLM</text>
+<text x="1523.3" y="2203.1" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">subscription</text>
+<rect x="1880" y="1885.8" width="370" height="348.1" fill="#ffffff" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="14 9"/>
+<text x="1960.5" y="1943.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«container»</text>
+<text x="1946.1" y="1998.3" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">ML service</text>
+<text x="1951.6" y="2056.7" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">classification</text>
+<path d="M 1420 2347.9 L 1420 2590.4 A 415 24 0 0 0 2250 2590.4 L 2250 2347.9 A 415 24 0 0 0 1420 2347.9 Z" fill="#ffffff" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="14 9" stroke-linejoin="miter"/>
+<ellipse cx="1835" cy="2347.9" rx="415" ry="24" fill="#ffffff" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="14 9"/>
+<text x="1748.3" y="2419.9" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«volume»</text>
+<text x="1615.2" y="2474.4" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">PROD data volumes</text>
+<text x="1440.3" y="2532.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">own data volumes; official records cannot be</text>
+<text x="1758.3" y="2581.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">changed</text>
+<polyline points="1340,2059.9 1420,2059.9" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="11 8" stroke-linejoin="miter"/>
+<polyline points="1390,2071.9 1420,2059.9 1390,2047.9" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polyline points="1840,2059.9 1880,2059.9" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="11 8" stroke-linejoin="miter"/>
+<polyline points="1850,2071.9 1880,2059.9 1850,2047.9" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polyline points="1630,2233.9 1630,2323.9" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="11 8" stroke-linejoin="miter"/>
+<polyline points="1618,2293.9 1630,2323.9 1642,2293.9" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="40,1930.9 62,1908.9 402,1908.9 380,1930.9" fill="#ffffff" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="14 9" stroke-linejoin="miter"/>
+<polygon points="380,1930.9 402,1908.9 402,2166.8 380,2188.8" fill="#ffffff" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="14 9" stroke-linejoin="miter"/>
+<rect x="40" y="1930.9" width="340" height="257.8" fill="#ffffff" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="14 9"/>
+<text x="129.9" y="1988.9" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«device»</text>
+<text x="105.2" y="2043.4" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Evaluator</text>
+<text x="69.4" y="2099.6" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">web browser</text>
+<text x="125.5" y="2158" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">(planned)</text>
+<polyline points="382,2059.9 740,2059.9" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="14 9" stroke-linejoin="miter"/>
+<polyline points="710,2071.9 740,2059.9 710,2047.9" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<rect x="469.4" y="1994.1" width="141.1" height="54.8" fill="#ffffff" stroke="none"/>
+<text x="474.4" y="2035.1" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">HTTPS</text>
+<polygon points="660,2784.4 2328,2784.4 2360,2816.4 2360,2926 660,2926" fill="#ffffff" stroke="#2b2b2b" stroke-width="2.2" stroke-linejoin="miter"/>
+<polyline points="2328,2784.4 2328,2816.4 2360,2816.4" fill="none" stroke="#2b2b2b" stroke-width="2.2" stroke-linejoin="miter"/>
+<text x="682" y="2844.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Same source repository (private), separate instances: configuration, feature flags, policies</text>
+<text x="682" y="2893.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">and permissions differ; no divergent code.</text>
+<line x1="1500" y1="2784.4" x2="1500" y2="2714.4" fill="none" stroke="#2b2b2b" stroke-width="2.4" stroke-dasharray="7 7" stroke-linecap="butt"/>
+</svg>

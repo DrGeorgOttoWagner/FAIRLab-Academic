@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="2400" height="2199" viewBox="0 0 2400 2199">
+<title>FAIRLab R1 - UML use case diagram</title>
+<rect x="0" y="0" width="2400" height="2199" fill="#ffffff"/>
+<ellipse cx="225" cy="132.7" rx="24.7" ry="24.7" fill="#ffffff" stroke="#2b2b2b" stroke-width="3.2"/>
+<line x1="225" y1="157.4" x2="225" y2="225" fill="none" stroke="#2b2b2b" stroke-width="3.2" stroke-linecap="butt"/>
+<line x1="180.8" y1="180.8" x2="269.2" y2="180.8" fill="none" stroke="#2b2b2b" stroke-width="3.2" stroke-linecap="butt"/>
+<line x1="225" y1="225" x2="188.6" y2="282.2" fill="none" stroke="#2b2b2b" stroke-width="3.2" stroke-linecap="butt"/>
+<line x1="225" y1="225" x2="261.4" y2="282.2" fill="none" stroke="#2b2b2b" stroke-width="3.2" stroke-linecap="butt"/>
+<text x="42.7" y="328.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Owner Administrator</text>
+<ellipse cx="225" cy="532.7" rx="24.7" ry="24.7" fill="#ffffff" stroke="#2b2b2b" stroke-width="3.2"/>
+<line x1="225" y1="557.4" x2="225" y2="625" fill="none" stroke="#2b2b2b" stroke-width="3.2" stroke-linecap="butt"/>
+<line x1="180.8" y1="580.8" x2="269.2" y2="580.8" fill="none" stroke="#2b2b2b" stroke-width="3.2" stroke-linecap="butt"/>
+<line x1="225" y1="625" x2="188.6" y2="682.2" fill="none" stroke="#2b2b2b" stroke-width="3.2" stroke-linecap="butt"/>
+<line x1="225" y1="625" x2="261.4" y2="682.2" fill="none" stroke="#2b2b2b" stroke-width="3.2" stroke-linecap="butt"/>
+<text x="107.2" y="728.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Administrator</text>
+<text x="117.2" y="777" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">(non-owner)</text>
+<ellipse cx="225" cy="1232.7" rx="24.7" ry="24.7" fill="#ffffff" stroke="#2b2b2b" stroke-width="3.2"/>
+<line x1="225" y1="1257.4" x2="225" y2="1325" fill="none" stroke="#2b2b2b" stroke-width="3.2" stroke-linecap="butt"/>
+<line x1="180.8" y1="1280.8" x2="269.2" y2="1280.8" fill="none" stroke="#2b2b2b" stroke-width="3.2" stroke-linecap="butt"/>
+<line x1="225" y1="1325" x2="188.6" y2="1382.2" fill="none" stroke="#2b2b2b" stroke-width="3.2" stroke-linecap="butt"/>
+<line x1="225" y1="1325" x2="261.4" y2="1382.2" fill="none" stroke="#2b2b2b" stroke-width="3.2" stroke-linecap="butt"/>
+<text x="121.6" y="1428.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Researcher</text>
+<ellipse cx="225" cy="1932.7" rx="24.7" ry="24.7" fill="#ffffff" stroke="#2b2b2b" stroke-width="3.2"/>
+<line x1="225" y1="1957.4" x2="225" y2="2025" fill="none" stroke="#2b2b2b" stroke-width="3.2" stroke-linecap="butt"/>
+<line x1="180.8" y1="1980.8" x2="269.2" y2="1980.8" fill="none" stroke="#2b2b2b" stroke-width="3.2" stroke-linecap="butt"/>
+<line x1="225" y1="2025" x2="188.6" y2="2082.2" fill="none" stroke="#2b2b2b" stroke-width="3.2" stroke-linecap="butt"/>
+<line x1="225" y1="2025" x2="261.4" y2="2082.2" fill="none" stroke="#2b2b2b" stroke-width="3.2" stroke-linecap="butt"/>
+<text x="47.1" y="2128.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Academic Evaluator</text>
+<rect x="470" y="30" width="1490" height="2139" fill="none" stroke="#2b2b2b" stroke-width="3.2"/>
+<text x="498" y="92" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">FAIRLab R1</text>
+<ellipse cx="1218" cy="200" rx="570" ry="88" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
+<text x="1004.5" y="187.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Configure and authorise</text>
+<text x="911.2" y="236" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">LLM-based execution (owner only)</text>
+<ellipse cx="1218" cy="400" rx="570" ry="88" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
+<text x="953.4" y="387.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Manage users, data providers</text>
+<text x="1034.6" y="436" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">and research targets</text>
+<ellipse cx="1218" cy="600" rx="570" ry="88" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
+<text x="892.3" y="587.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Switch Academic Presentation Mode</text>
+<text x="1024.6" y="636" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">(password-confirmed)</text>
+<ellipse cx="1218" cy="800" rx="570" ry="88" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
+<text x="965.7" y="811.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">View overview and live chart</text>
+<ellipse cx="1218" cy="1000" rx="570" ry="88" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
+<text x="874.5" y="987.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Run team analysis / run agent analysis</text>
+<text x="911.2" y="1036" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">(incl. timeframe-triggered analysis)</text>
+<ellipse cx="1218" cy="1200" rx="570" ry="88" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
+<text x="945.6" y="1187.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Inspect specialist agent results</text>
+<text x="836.7" y="1236" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">(deterministic and LLM-based side by side)</text>
+<ellipse cx="1218" cy="1400" rx="570" ry="88" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
+<text x="946.7" y="1387.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Inspect integrated assessment</text>
+<text x="999.1" y="1436" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">(Central AI Orchestrator)</text>
+<ellipse cx="1218" cy="1600" rx="570" ry="88" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
+<text x="934.5" y="1587.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Inspect AI Research Lab results</text>
+<text x="1001.2" y="1636" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">(EXP-01/02, EXT-01/02)</text>
+<ellipse cx="1218" cy="1800" rx="570" ry="88" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
+<text x="1002.3" y="1811.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Inspect Market Reaction</text>
+<ellipse cx="1218" cy="2000" rx="570" ry="88" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
+<text x="967.9" y="1987.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">View academic presentation</text>
+<text x="1121.3" y="2036" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">(read-only)</text>
+<line x1="277" y1="180" x2="648" y2="200" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linecap="butt"/>
+<line x1="277" y1="580" x2="648" y2="400" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linecap="butt"/>
+<line x1="277" y1="580" x2="648" y2="600" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linecap="butt"/>
+<line x1="277" y1="1280" x2="648" y2="800" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linecap="butt"/>
+<line x1="277" y1="1280" x2="648" y2="1000" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linecap="butt"/>
+<line x1="277" y1="1280" x2="648" y2="1200" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linecap="butt"/>
+<line x1="277" y1="1280" x2="648" y2="1400" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linecap="butt"/>
+<line x1="277" y1="1280" x2="648" y2="1600" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linecap="butt"/>
+<line x1="277" y1="1280" x2="648" y2="1800" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linecap="butt"/>
+<line x1="277" y1="1980" x2="648" y2="2000" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linecap="butt"/>
+<polyline points="225,349 225,463.5" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="207,463.5 225,498 243,463.5" fill="#ffffff" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polyline points="225,797.8 225,1163.5" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="207,1163.5 225,1198 243,1163.5" fill="#ffffff" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
+<rect x="1995" y="771.4" width="385" height="257.2" fill="#ffffff" stroke="#2b2b2b" stroke-width="3"/>
+<text x="2094.1" y="829.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«external»</text>
+<text x="2066.1" y="883.9" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Market and</text>
+<text x="2076.3" y="940" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">news data</text>
+<text x="2082.7" y="996.2" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">providers</text>
+<line x1="1995" y1="848.6" x2="1788" y2="800" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linecap="butt"/>
+<line x1="1995" y1="964.3" x2="1788" y2="1000" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linecap="butt"/>
+<rect x="1995" y="1210" width="385" height="257.8" fill="#ffffff" stroke="#2b2b2b" stroke-width="3"/>
+<text x="2094.1" y="1268" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«external»</text>
+<text x="2043.1" y="1322.5" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">External LLM</text>
+<text x="2103.2" y="1378.6" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">runtime</text>
+<text x="2090.8" y="1437" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">(DEV only)</text>
+<line x1="1995" y1="1287.4" x2="1788" y2="1000" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linecap="butt"/>
+<polygon points="1985,1557.8 2360,1557.8 2390,1587.8 2390,1988.2 1985,1988.2" fill="#ffffff" stroke="#2b2b2b" stroke-width="2.2" stroke-linejoin="miter"/>
+<polyline points="2360,1557.8 2360,1587.8 2390,1587.8" fill="none" stroke="#2b2b2b" stroke-width="2.2" stroke-linejoin="miter"/>
+<text x="2005" y="1615.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Researcher: views</text>
+<text x="2005" y="1664.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">and deterministic</text>
+<text x="2005" y="1713.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">runs only.</text>
+<text x="2005" y="1762.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">LLM-based</text>
+<text x="2005" y="1811" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">execution: owner</text>
+<text x="2005" y="1859.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">account, DEV only.</text>
+<text x="2005" y="1908.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Evaluator: read-only</text>
+<text x="2005" y="1957.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">academic views.</text>
+</svg>

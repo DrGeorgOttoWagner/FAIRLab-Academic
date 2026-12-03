@@ -1,0 +1,3051 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Scientific and engineering documentation of FAIRLab Release 1">
+      
+      
+      
+      
+        <link rel="prev" href="FIGURES.html">
+      
+      
+        <link rel="next" href="EXP-02_RESULTS.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>EXP-01 - FAIRLab-Academic</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/katex/katex.min.css">
+    
+      <link rel="stylesheet" href="../assets/css/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#exp-01-experiment-a-sentiment-classification-benchmark-rq1" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../index.html" title="FAIRLab-Academic" class="md-header__button md-logo" aria-label="FAIRLab-Academic" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            FAIRLab-Academic
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              EXP-01
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../index.html" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../01_research/RESEARCH_OBJECTIVES_AND_QUESTIONS.html" class="md-tabs__link">
+          
+  
+  
+  Research
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../11_methods/index.html" class="md-tabs__link">
+          
+  
+  
+  Methods
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="FIGURES.html" class="md-tabs__link">
+          
+  
+  
+  Results
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../02_requirements/REQUIREMENTS_ENGINEERING.html" class="md-tabs__link">
+          
+  
+  
+  Engineering
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../06_verification/VERIFICATION_AND_VALIDATION.html" class="md-tabs__link">
+          
+  
+  
+  Verification
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../12_showcase/index.html" class="md-tabs__link">
+          
+  
+  
+  Application
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../13_business/BUSINESS_POTENTIAL.html" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Business
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../14_governance/RELEASE_AND_STATUS.html" class="md-tabs__link">
+          
+  
+  
+  About
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../index.html" title="FAIRLab-Academic" class="md-nav__button md-logo" aria-label="FAIRLab-Academic" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    FAIRLab-Academic
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Research
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Research
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../01_research/RESEARCH_OBJECTIVES_AND_QUESTIONS.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Questions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04_methodology/RESEARCH_METHODOLOGY.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Methodology
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04_methodology/DATA_DICTIONARY.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04_methodology/STATISTICS.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Statistics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../07_limitations/SCIENTIFIC_LIMITATIONS.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Limitations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../10_references/REFERENCES.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    References
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../15_future/FUTURE_RESEARCH.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Future
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Methods
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Methods
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../11_methods/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Summary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../11_methods/METHOD_A.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    A · Rules
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../11_methods/METHOD_B.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    B · TF-IDF
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../11_methods/METHOD_C.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    C · FinBERT
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../11_methods/AGENTS.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Agents
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Results
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Results
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="FIGURES.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Figures
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    EXP-01
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="EXP-01_RESULTS.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    EXP-01
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-principal-findings-wording-per-r-1-33-and-11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Principal findings (wording per [R] §1, §3.3 and §11)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#charts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Charts
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-tables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Tables
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Tables">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#table-1-classification-performance-on-sentfin-e1-n-7795-primary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Table 1. Classification performance on SEntFiN E1 (n = 7,795) — primary
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#table-2-classification-performance-on-sentfin-e2-n-1588-sensitivity" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Table 2. Classification performance on SEntFiN E2 (n = 1,588) — sensitivity
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#table-3-per-class-precision-recall-and-f1-e1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Table 3. Per-class precision, recall and F1 (E1)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#table-4-confusion-matrices-e1-rows-human-label-columns-predicted" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Table 4. Confusion matrices (E1; rows = human label, columns = predicted)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#table-5-paired-comparisons-e1-exact-mcnemar-holm-adjustment-over-3-pairs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Table 5. Paired comparisons (E1; exact McNemar, Holm adjustment over 3 pairs)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#table-6-inter-method-agreement" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Table 6. Inter-method agreement
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#table-7-btc-headline-classes-per-method-274-events-222-distinct-first-observation-times" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Table 7. BTC headline classes per method (274 events, 222 distinct first-observation times)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-interpretation-from-r-33-binding-wording" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Interpretation (from [R] §3.3, binding wording)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-what-exp-01-does-not-show" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. What EXP-01 does not show
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="EXP-02_RESULTS.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    EXP-02
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="EXT-01_RESULTS.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    EXT-01
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="EXT-02_RESULTS.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    EXT-02
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="CROSS_EXPERIMENT_SYNTHESIS.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Synthesis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="CLAIMS_AND_EVIDENCE_MATRIX.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Claims
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Engineering
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Engineering
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02_requirements/REQUIREMENTS_ENGINEERING.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Requirements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02_requirements/USE_CASES.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Use cases
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03_architecture/SYSTEM_ARCHITECTURE.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    System
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03_architecture/SOFTWARE_ARCHITECTURE.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Software
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03_architecture/DIAGRAMS.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Diagrams
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Verification
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Verification
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../06_verification/VERIFICATION_AND_VALIDATION.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Verification
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../08_reproducibility/REPRODUCIBILITY_AND_TRACEABILITY.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reproducibility
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Application
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Application
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12_showcase/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Showcase
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12_showcase/USER_GUIDE.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    User guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12_showcase/OVERVIEW.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12_showcase/ORCHESTRATOR.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Orchestrator
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12_showcase/NEWS_AGENT.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    News
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12_showcase/MARKET_SENTIMENT_AGENT.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sentiment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12_showcase/MACRO_AGENT.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Macro
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12_showcase/MARKET_ANALYST_AGENT.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Market Analyst
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12_showcase/AI_RESEARCH_LAB.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Research Lab
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12_showcase/MARKET_REACTION.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Market Reaction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12_showcase/ADMINISTRATION.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Administration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12_showcase/ACADEMIC_ACCESS.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Academic access
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../13_business/BUSINESS_POTENTIAL.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Business
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" >
+        
+          
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    About
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../14_governance/RELEASE_AND_STATUS.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Status
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../14_governance/SCOPE_AND_IP.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Scope
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../14_governance/REPORT.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Report
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../14_governance/ELIGIBILITY_REGISTER.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Eligibility
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../14_governance/SCREENSHOT_REGISTER.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Screenshots
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../14_governance/SOURCE_KEYS.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Source keys
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../14_governance/INVENTORY.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inventory
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-principal-findings-wording-per-r-1-33-and-11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Principal findings (wording per [R] §1, §3.3 and §11)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#charts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Charts
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-tables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Tables
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Tables">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#table-1-classification-performance-on-sentfin-e1-n-7795-primary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Table 1. Classification performance on SEntFiN E1 (n = 7,795) — primary
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#table-2-classification-performance-on-sentfin-e2-n-1588-sensitivity" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Table 2. Classification performance on SEntFiN E2 (n = 1,588) — sensitivity
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#table-3-per-class-precision-recall-and-f1-e1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Table 3. Per-class precision, recall and F1 (E1)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#table-4-confusion-matrices-e1-rows-human-label-columns-predicted" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Table 4. Confusion matrices (E1; rows = human label, columns = predicted)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#table-5-paired-comparisons-e1-exact-mcnemar-holm-adjustment-over-3-pairs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Table 5. Paired comparisons (E1; exact McNemar, Holm adjustment over 3 pairs)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#table-6-inter-method-agreement" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Table 6. Inter-method agreement
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#table-7-btc-headline-classes-per-method-274-events-222-distinct-first-observation-times" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Table 7. BTC headline classes per method (274 events, 222 distinct first-observation times)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-interpretation-from-r-33-binding-wording" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Interpretation (from [R] §3.3, binding wording)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-what-exp-01-does-not-show" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. What EXP-01 does not show
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="exp-01-experiment-a-sentiment-classification-benchmark-rq1">EXP-01 (Experiment A): sentiment classification benchmark (RQ1)<a class="headerlink" href="#exp-01-experiment-a-sentiment-classification-benchmark-rq1" title="Permanent link">&para;</a></h1>
+<p>Sources: [T] Tables 1–7 (generated by script from the frozen official record, no manual transcription); [T-A1] execution facts; [R] §3; [P] §5–§7. Source keys are defined in <a href="../14_governance/SOURCE_KEYS.html">Source keys</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Official experiment</td>
+<td><code>EXP-20261130T192501Z-2403df</code> (run kind OFFICIAL, completed 2026-11-30 19:40:42Z, frozen)</td>
+</tr>
+<tr>
+<td>Protocol</td>
+<td>Task 2 protocol v1.2-rc5, sha256 <code>b6b25ec3…6306</code> (D-080)</td>
+</tr>
+<tr>
+<td>Verification status</td>
+<td>Every value in Tables 1–7 was independently recomputed within the project (separate verification process and implementation) from the persisted predictions and run records (reproducibility level (b)), with determinism confirmed against the reference run ([S10]; D-118)</td>
+</tr>
+<tr>
+<td>Approval</td>
+<td>Tables 1–10 approved for the IU report (D-119)</td>
+</tr>
+<tr>
+<td>Reporting rules</td>
+<td>Holm-adjusted p-values are reported; the protocol fixes <strong>no α</strong>, so "significant" is not used. CIs: 95 % percentile bootstrap (B = 1,000, seed 42), only where shown</td>
+</tr>
+<tr>
+<td>Execution facts</td>
+<td>All three methods produced a prediction for every item (9,383 benchmark items, 274 BTC headlines); no fallback activated. Method B: <code>min_df</code> 1, <code>C</code> 10; nested-CV mean macro-F1 on FPB 0.736 (in-domain diagnostic only). Environment: Python 3.12.16, scikit-learn 1.9.1, transformers 4.57.6, torch 2.15.0+cpu, tokenizers 0.22.2, numpy 2.5.4, scipy 1.18.1; deterministic algorithms; one thread [T-A1]</td>
+</tr>
+</tbody>
+</table>
+<h2 id="1-principal-findings-wording-per-r-1-33-and-11">1. Principal findings (wording per [R] §1, §3.3 and §11)<a class="headerlink" href="#1-principal-findings-wording-per-r-1-33-and-11" title="Permanent link">&para;</a></h2>
+<ol>
+<li><strong>Overall performance.</strong> On SEntFiN E1 (n = 7,795), FinBERT (C) agreed with the human labels considerably more often than the other methods: accuracy 73.1 % [72.1, 74.2] vs 54.3 % (A) and 49.6 % (B); macro-F1 0.734 vs 0.519 and 0.473. C has the highest accuracy, balanced accuracy, macro-F1, weighted-F1 and per-class F1 on E1 (Tables 1, 3).</li>
+<li><strong>Paired comparisons.</strong> C − A +18.9 pp [+17.5, +20.1] and C − B +23.6 pp [+22.3, +24.8] in accuracy; exact McNemar tests with Holm adjustment gave p = 1.4 × 10⁻¹⁶¹ (A–C) and 1.7 × 10⁻²⁴⁶ (B–C). All three Holm-adjusted p-values are ≤ 3.3 × 10⁻¹², so H0-1 … H0-3 are answered with these p-values, effect sizes and CIs (Table 5).</li>
+<li><strong>Not best on every component metric.</strong> The rule engine (A) has <strong>higher negative-class precision (0.902 vs 0.770)</strong> and <strong>higher neutral-class recall (0.924 vs 0.752)</strong> than FinBERT; A's positive precision is practically equal (0.819 vs 0.821) (Table 3).</li>
+<li><strong>The rule engine is a high-precision, low-recall classifier.</strong> It rarely assigns a polar class (72.6 % of E1 headlines predicted neutral vs 33.7 % neutral in the human labels; <em>derived</em> from Table 1 and the label counts), but is usually right when it does (precision 0.902 negative, 0.819 positive; recall 0.278 and 0.409).</li>
+<li><strong>Rule engine vs TF-IDF model.</strong> A outperformed the FPB-trained TF-IDF model (B) on E1 by +4.7 pp accuracy [+3.5, +6.1] and +0.045 macro-F1 [+0.031, +0.062], p_Holm 3.3 × 10⁻¹². A and B both miss most polar headlines (negative recall 0.278 for both) (Tables 3, 5).</li>
+<li><strong>Sensitivity population.</strong> The ordering C &gt; A &gt; B is the same on E2 (accuracy 68.8 / 61.3 / 56.4 %). E2 is a sensitivity population drawn from the same SEntFiN corpus (unanimous multi-entity headlines, 46.5 % neutral), <strong>not an independent replication</strong>; no tests are applied on E2 (Table 2).</li>
+<li><strong>Agreement between methods.</strong> Agreement is low on the benchmark (Fleiss' κ 0.244) and much lower on the 274 BTC headlines (Fleiss' κ 0.106; A–B 0.009); only 6 BTC headlines are classed polar by all three methods (Table 6; Addendum 2 Table 21d). Because <strong>no human-labelled BTC ground truth was available, generalisation of benchmark classification performance to cryptocurrency news has not been established.</strong></li>
+</ol>
+<h2 id="charts">Charts<a class="headerlink" href="#charts" title="Permanent link">&para;</a></h2>
+<p><a id="figure-a-1"></a></p>
+<p><a href="../assets/figures/fig_exp01_performance.svg"><img alt="Figure A-1. Performance on E1 and E2 with 95 % bootstrap intervals; dashed: majority class, not tested." src="../assets/figures/fig_exp01_performance.svg" /></a></p>
+<p><a href="../assets/figures/fig_exp01_performance.svg">Open full size (SVG)</a></p>
+<p><em>Figure A-1. Performance on E1 and E2 with 95 % bootstrap intervals; dashed: majority class, not tested. Source: official Tables 1 and 2, exact independent recomputation.</em></p>
+<p><a id="figure-a-2"></a></p>
+<p><a href="../assets/figures/fig_exp01_confusion.svg"><img alt="Figure A-2. Confusion matrices on E1 (n = 7,795); shading: share of the row." src="../assets/figures/fig_exp01_confusion.svg" /></a></p>
+<p><a href="../assets/figures/fig_exp01_confusion.svg">Open full size (SVG)</a></p>
+<p><em>Figure A-2. Confusion matrices on E1 (n = 7,795); shading: share of the row. Source: official Table 4, exact independent recomputation.</em></p>
+<p><a id="figure-a-3"></a></p>
+<p><a href="../assets/figures/fig_label_distributions.svg"><img alt="Figure A-3. Human and predicted labels; BTC events have no human labels." src="../assets/figures/fig_label_distributions.svg" /></a></p>
+<p><a href="../assets/figures/fig_label_distributions.svg">Open full size (SVG)</a></p>
+<p><em>Figure A-3. Human and predicted labels; BTC events have no human labels. Source: official Tables 1, 3 and 7.</em></p>
+<h2 id="2-tables">2. Tables<a class="headerlink" href="#2-tables" title="Permanent link">&para;</a></h2>
+<h3 id="table-1-classification-performance-on-sentfin-e1-n-7795-primary">Table 1. Classification performance on SEntFiN E1 (n = 7,795) — primary<a class="headerlink" href="#table-1-classification-performance-on-sentfin-e1-n-7795-primary" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Accuracy [95 % CI]</th>
+<th>Balanced accuracy</th>
+<th>Macro-F1 [95 % CI]</th>
+<th>Weighted-F1</th>
+<th>Predicted neg / neu / pos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A · Rule-based NLP</td>
+<td>54.3 % [53.3 %, 55.5 %]</td>
+<td>53.7 %</td>
+<td>0.519 [0.508, 0.531]</td>
+<td>0.523</td>
+<td>724 / 5,662 / 1,409</td>
+</tr>
+<tr>
+<td>B · TF-IDF + logistic regression</td>
+<td>49.6 % [48.6 %, 50.7 %]</td>
+<td>49.1 %</td>
+<td>0.473 [0.462, 0.484]</td>
+<td>0.475</td>
+<td>843 / 5,284 / 1,668</td>
+</tr>
+<tr>
+<td>C · FinBERT (pretrained)</td>
+<td>73.1 % [72.1 %, 74.2 %]</td>
+<td>73.3 %</td>
+<td>0.734 [0.724, 0.744]</td>
+<td>0.734</td>
+<td>2,268 / 3,115 / 2,412</td>
+</tr>
+</tbody>
+</table>
+<h3 id="table-2-classification-performance-on-sentfin-e2-n-1588-sensitivity">Table 2. Classification performance on SEntFiN E2 (n = 1,588) — sensitivity<a class="headerlink" href="#table-2-classification-performance-on-sentfin-e2-n-1588-sensitivity" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Accuracy [95 % CI]</th>
+<th>Balanced accuracy</th>
+<th>Macro-F1 [95 % CI]</th>
+<th>Weighted-F1</th>
+<th>Predicted neg / neu / pos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A · Rule-based NLP</td>
+<td>61.3 % [59.0 %, 63.5 %]</td>
+<td>53.3 %</td>
+<td>0.548 [0.520, 0.574]</td>
+<td>0.578</td>
+<td>122 / 1,235 / 231</td>
+</tr>
+<tr>
+<td>B · TF-IDF + logistic regression</td>
+<td>56.4 % [54.0 %, 58.8 %]</td>
+<td>49.5 %</td>
+<td>0.506 [0.477, 0.532]</td>
+<td>0.533</td>
+<td>134 / 1,154 / 300</td>
+</tr>
+<tr>
+<td>C · FinBERT (pretrained)</td>
+<td>68.8 % [66.4 %, 71.0 %]</td>
+<td>68.6 %</td>
+<td>0.683 [0.660, 0.705]</td>
+<td>0.684</td>
+<td>365 / 816 / 407</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Majority-class baseline (reference, not tested):</strong> E1: always 'positive', accuracy 36.2 %, macro-F1 0.177, balanced accuracy 33.3 %; E2: always 'neutral', accuracy 46.5 %, macro-F1 0.212, balanced accuracy 33.3 %</p>
+<h3 id="table-3-per-class-precision-recall-and-f1-e1">Table 3. Per-class precision, recall and F1 (E1)<a class="headerlink" href="#table-3-per-class-precision-recall-and-f1-e1" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Class</th>
+<th>Precision</th>
+<th>Recall</th>
+<th>F1</th>
+<th>Support</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>negative</td>
+<td>0.902</td>
+<td>0.278</td>
+<td>0.425</td>
+<td>2,349</td>
+</tr>
+<tr>
+<td>A</td>
+<td>neutral</td>
+<td>0.428</td>
+<td>0.924</td>
+<td>0.585</td>
+<td>2,625</td>
+</tr>
+<tr>
+<td>A</td>
+<td>positive</td>
+<td>0.819</td>
+<td>0.409</td>
+<td>0.546</td>
+<td>2,821</td>
+</tr>
+<tr>
+<td>B</td>
+<td>negative</td>
+<td>0.775</td>
+<td>0.278</td>
+<td>0.409</td>
+<td>2,349</td>
+</tr>
+<tr>
+<td>B</td>
+<td>neutral</td>
+<td>0.412</td>
+<td>0.830</td>
+<td>0.551</td>
+<td>2,625</td>
+</tr>
+<tr>
+<td>B</td>
+<td>positive</td>
+<td>0.619</td>
+<td>0.366</td>
+<td>0.460</td>
+<td>2,821</td>
+</tr>
+<tr>
+<td>C</td>
+<td>negative</td>
+<td>0.770</td>
+<td>0.744</td>
+<td>0.757</td>
+<td>2,349</td>
+</tr>
+<tr>
+<td>C</td>
+<td>neutral</td>
+<td>0.634</td>
+<td>0.752</td>
+<td>0.688</td>
+<td>2,625</td>
+</tr>
+<tr>
+<td>C</td>
+<td>positive</td>
+<td>0.821</td>
+<td>0.702</td>
+<td>0.757</td>
+<td>2,821</td>
+</tr>
+</tbody>
+</table>
+<h3 id="table-4-confusion-matrices-e1-rows-human-label-columns-predicted">Table 4. Confusion matrices (E1; rows = human label, columns = predicted)<a class="headerlink" href="#table-4-confusion-matrices-e1-rows-human-label-columns-predicted" title="Permanent link">&para;</a></h3>
+<p><strong>A · Rule-based NLP</strong></p>
+<table>
+<thead>
+<tr>
+<th>True \ Predicted</th>
+<th>negative</th>
+<th>neutral</th>
+<th>positive</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>negative</td>
+<td>653</td>
+<td>1,592</td>
+<td>104</td>
+</tr>
+<tr>
+<td>neutral</td>
+<td>49</td>
+<td>2,425</td>
+<td>151</td>
+</tr>
+<tr>
+<td>positive</td>
+<td>22</td>
+<td>1,645</td>
+<td>1,154</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B · TF-IDF + logistic regression</strong></p>
+<table>
+<thead>
+<tr>
+<th>True \ Predicted</th>
+<th>negative</th>
+<th>neutral</th>
+<th>positive</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>negative</td>
+<td>653</td>
+<td>1,437</td>
+<td>259</td>
+</tr>
+<tr>
+<td>neutral</td>
+<td>69</td>
+<td>2,179</td>
+<td>377</td>
+</tr>
+<tr>
+<td>positive</td>
+<td>121</td>
+<td>1,668</td>
+<td>1,032</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C · FinBERT (pretrained)</strong></p>
+<table>
+<thead>
+<tr>
+<th>True \ Predicted</th>
+<th>negative</th>
+<th>neutral</th>
+<th>positive</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>negative</td>
+<td>1,747</td>
+<td>492</td>
+<td>110</td>
+</tr>
+<tr>
+<td>neutral</td>
+<td>330</td>
+<td>1,974</td>
+<td>321</td>
+</tr>
+<tr>
+<td>positive</td>
+<td>191</td>
+<td>649</td>
+<td>1,981</td>
+</tr>
+</tbody>
+</table>
+<h3 id="table-5-paired-comparisons-e1-exact-mcnemar-holm-adjustment-over-3-pairs">Table 5. Paired comparisons (E1; exact McNemar, Holm adjustment over 3 pairs)<a class="headerlink" href="#table-5-paired-comparisons-e1-exact-mcnemar-holm-adjustment-over-3-pairs" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Pair</th>
+<th>Δ accuracy [95 % CI]</th>
+<th>Δ macro-F1 [95 % CI]</th>
+<th>b (first right, second wrong)</th>
+<th>c (first wrong, second right)</th>
+<th>p exact</th>
+<th>p Holm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A-B</td>
+<td>+4.7 pp [+3.5, +6.1]</td>
+<td>+0.045 [+0.031, +0.062]</td>
+<td>1,576</td>
+<td>1,208</td>
+<td>3.3 × 10^-12</td>
+<td>3.3 × 10^-12</td>
+</tr>
+<tr>
+<td>A-C</td>
+<td>-18.9 pp [-20.1, -17.5]</td>
+<td>-0.215 [-0.228, -0.201]</td>
+<td>795</td>
+<td>2,265</td>
+<td>6.9 × 10^-162</td>
+<td>1.4 × 10^-161</td>
+</tr>
+<tr>
+<td>B-C</td>
+<td>-23.6 pp [-24.8, -22.3]</td>
+<td>-0.261 [-0.273, -0.248]</td>
+<td>675</td>
+<td>2,513</td>
+<td>5.5 × 10^-247</td>
+<td>1.7 × 10^-246</td>
+</tr>
+</tbody>
+</table>
+<h3 id="table-6-inter-method-agreement">Table 6. Inter-method agreement<a class="headerlink" href="#table-6-inter-method-agreement" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Set</th>
+<th>Cohen's κ A–B</th>
+<th>A–C</th>
+<th>B–C</th>
+<th>Fleiss' κ</th>
+<th>All agree</th>
+<th>Two agree</th>
+<th>All differ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SEntFiN E1</td>
+<td>0.141</td>
+<td>0.332</td>
+<td>0.289</td>
+<td>0.244</td>
+<td>3,062</td>
+<td>4,364</td>
+<td>369</td>
+</tr>
+<tr>
+<td>SEntFiN E2</td>
+<td>0.186</td>
+<td>0.338</td>
+<td>0.295</td>
+<td>0.267</td>
+<td>761</td>
+<td>764</td>
+<td>63</td>
+</tr>
+<tr>
+<td>BTC headlines (274)</td>
+<td>0.009</td>
+<td>0.297</td>
+<td>0.038</td>
+<td>0.106</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h3 id="table-7-btc-headline-classes-per-method-274-events-222-distinct-first-observation-times">Table 7. BTC headline classes per method (274 events, 222 distinct first-observation times)<a class="headerlink" href="#table-7-btc-headline-classes-per-method-274-events-222-distinct-first-observation-times" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Positive</th>
+<th>Neutral</th>
+<th>Negative</th>
+<th>PRICE_REPORT headlines</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A · Rule-based NLP</td>
+<td>47</td>
+<td>191</td>
+<td>36</td>
+<td>33 (same items for all methods)</td>
+</tr>
+<tr>
+<td>B · TF-IDF + logistic regression</td>
+<td>34</td>
+<td>231</td>
+<td>9</td>
+<td>33 (same items for all methods)</td>
+</tr>
+<tr>
+<td>C · FinBERT (pretrained)</td>
+<td>52</td>
+<td>148</td>
+<td>74</td>
+<td>33 (same items for all methods)</td>
+</tr>
+</tbody>
+</table>
+<p><em>Derived values used above</em> (arithmetic on verified counts; [R] §3.2): share predicted neutral on E1 — A 5,662 / 7,795 = 72.6 %, B 5,284 / 7,795 = 67.8 %, C 3,115 / 7,795 = 40.0 %; human neutral share 2,625 / 7,795 = 33.7 %.</p>
+<h2 id="3-interpretation-from-r-33-binding-wording">3. Interpretation (from [R] §3.3, binding wording)<a class="headerlink" href="#3-interpretation-from-r-33-binding-wording" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Where C's advantage comes from.</strong> Mostly from recovering polar headlines that A and B leave as neutral (negative recall 0.744 vs 0.278; positive recall 0.702 vs 0.409 / 0.366). True-negative headlines predicted neutral: A 1,592 (68 %), B 1,437 (61 %), C 492 (21 %); true-positive headlines predicted neutral: A 1,645 (58 %), B 1,668 (59 %), C 649 (23 %) (Table 4). C's weakest class is neutral (F1 0.688); positive → neutral (649) is its largest error cell.</li>
+<li><strong>Why the B–C gap?</strong> The gap is <strong>consistent with</strong> differences in representation (contextual vs sparse n-gram), pretraining (general corpora plus further financial-domain pretraining on TRC2) and fine-tuning, and with a fine-tuning label scheme close to SEntFiN's. B and C share the FPB label source, which shows that the label source alone does not account for the gap. <strong>No controlled ablation isolated these contributions</strong>, so none is a demonstrated cause. Overlap between FinBERT's TRC2 pretraining corpus and SEntFiN cannot be excluded.</li>
+<li><strong>Why B performed worse than A</strong> (hypotheses, none established as the cause): domain shift (Finnish company press-release sentences → Indian business headlines; B's in-domain nested-CV macro-F1 0.736 vs 0.473 on E1, descriptive because the populations differ); training-set size and class distribution (4,836 sentences, 59 % neutral); sparse features that do not transfer; A's lexicon fitting headline polarity words. Preprocessing is identical for all methods and gives no evidence of a disadvantage for B.</li>
+<li><strong>Practical magnitude.</strong> C − A (+18.9 pp, +0.215 macro-F1) and C − B (+23.6 pp, +0.261) are large; A − B (+4.7 pp, +0.045) is modest. CIs assume independent headlines; residual clustering could make them somewhat narrow.</li>
+<li><strong>Combining methods.</strong> The methods carry different information (low κ), but no ensemble, weighting or voting was evaluated; the protocol forbids combining scores. Showing the methods side by side as separate, unweighted readings is consistent with the evidence; claiming a gain from combination is not.</li>
+<li><strong>Comparison with the literature value.</strong> FinBERT's published FPB results (accuracy 0.86 on all data; 0.97 on the 100 %-agreement subset; Araci, 2019, Table 2) are much higher than 0.731 here, which is consistent with a domain and annotation shift to SEntFiN.</li>
+</ul>
+<h2 id="4-what-exp-01-does-not-show">4. What EXP-01 does not show<a class="headerlink" href="#4-what-exp-01-does-not-show" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Performance on other domains, including cryptocurrency news (no human-labelled BTC benchmark).</li>
+<li>The cause of the B–C gap (no ablation).</li>
+<li>Any advantage for market interpretation: classification accuracy is never used as evidence of market informational value [P §1].</li>
+</ul>
+<p>Limitations: <a href="../07_limitations/SCIENTIFIC_LIMITATIONS.html"><code>SCIENTIFIC_LIMITATIONS.md</code></a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "search.suggest", "search.highlight", "content.tooltips", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../assets/katex/katex.min.js"></script>
+      
+        <script src="../assets/katex/auto-render.min.js"></script>
+      
+        <script src="../assets/js/katex-init.js"></script>
+      
+        <script src="../assets/js/mermaid.min.js"></script>
+      
+        <script src="../assets/js/toc-short.js"></script>
+      
+    
+  </body>
+</html>

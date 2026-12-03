@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="2400" height="3501" viewBox="0 0 2400 3501">
+<title>FAIRLab R1 - UML sequence diagram: team analysis run</title>
+<rect x="0" y="0" width="2400" height="3501" fill="#ffffff"/>
+<ellipse cx="120" cy="50" rx="19.9" ry="19.9" fill="#ffffff" stroke="#2b2b2b" stroke-width="3"/>
+<line x1="120" y1="69.9" x2="120" y2="124.5" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linecap="butt"/>
+<line x1="84.3" y1="88.8" x2="155.7" y2="88.8" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linecap="butt"/>
+<line x1="120" y1="124.5" x2="90.6" y2="170.7" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linecap="butt"/>
+<line x1="120" y1="124.5" x2="149.4" y2="170.7" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linecap="butt"/>
+<text x="6.3" y="220.4" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">User (GUI)</text>
+<rect x="330" y="30" width="300" height="205" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
+<text x="350.9" y="120.1" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">REST API &amp;</text>
+<text x="412.2" y="176.2" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Policy</text>
+<rect x="740" y="30" width="320" height="205" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
+<text x="791.4" y="120.1" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Central AI</text>
+<text x="760.7" y="176.2" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Orchestrator</text>
+<rect x="1070" y="30" width="240" height="205" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
+<text x="1089" y="92" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Evidence</text>
+<text x="1096.7" y="148.1" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Package</text>
+<text x="1110.8" y="204.3" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Builder</text>
+<rect x="1320" y="30" width="160" height="205" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
+<text x="1355.3" y="120.1" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Run</text>
+<text x="1341.2" y="176.2" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Store</text>
+<rect x="1629" y="30" width="262" height="205" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
+<text x="1652.6" y="120.1" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Specialist</text>
+<text x="1682" y="176.2" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Agents</text>
+<rect x="2095" y="30" width="300" height="205" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
+<text x="2197.7" y="92" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">LLM</text>
+<text x="2109.5" y="148.1" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Assessment</text>
+<text x="2183.6" y="204.3" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Layer</text>
+<polygon points="1790,935 2187,935 2215,963 2215,1211 1790,1211" fill="#ffffff" stroke="#2b2b2b" stroke-width="2.2" stroke-linejoin="miter"/>
+<polyline points="2187,935 2187,963 2215,963" fill="none" stroke="#2b2b2b" stroke-width="2.2" stroke-linejoin="miter"/>
+<text x="1806" y="989" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Evidence package:</text>
+<text x="1806" y="1037.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">news, classifications,</text>
+<text x="1806" y="1086.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">official releases,</text>
+<text x="1806" y="1135.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">candles, Fear &amp;</text>
+<text x="1806" y="1184.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Greed</text>
+<line x1="120" y1="245" x2="120" y2="3461" fill="none" stroke="#2b2b2b" stroke-width="2.4" stroke-dasharray="12 9" stroke-linecap="butt"/>
+<line x1="480" y1="235" x2="480" y2="3461" fill="none" stroke="#2b2b2b" stroke-width="2.4" stroke-dasharray="12 9" stroke-linecap="butt"/>
+<line x1="900" y1="235" x2="900" y2="3461" fill="none" stroke="#2b2b2b" stroke-width="2.4" stroke-dasharray="12 9" stroke-linecap="butt"/>
+<line x1="1190" y1="235" x2="1190" y2="3205.8" fill="none" stroke="#2b2b2b" stroke-width="2.4" stroke-dasharray="12 9" stroke-linecap="butt"/>
+<line x1="1400" y1="235" x2="1400" y2="3205.8" fill="none" stroke="#2b2b2b" stroke-width="2.4" stroke-dasharray="12 9" stroke-linecap="butt"/>
+<line x1="1760" y1="235" x2="1760" y2="3205.8" fill="none" stroke="#2b2b2b" stroke-width="2.4" stroke-dasharray="12 9" stroke-linecap="butt"/>
+<line x1="2245" y1="235" x2="2245" y2="3205.8" fill="none" stroke="#2b2b2b" stroke-width="2.4" stroke-dasharray="12 9" stroke-linecap="butt"/>
+<rect x="660" y="1261" width="1705" height="762.4" fill="none" stroke="#2b2b2b" stroke-width="2.8"/>
+<polyline points="660,1317 756.2,1317 774.2,1299 774.2,1261" fill="#ffffff" stroke="#2b2b2b" stroke-width="2.8" stroke-linejoin="miter"/>
+<text x="676" y="1304" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="bold" fill="#1a1a1a">par</text>
+<line x1="660" y1="1490.6" x2="2365" y2="1490.6" fill="none" stroke="#2b2b2b" stroke-width="2.4" stroke-dasharray="16 9" stroke-linecap="butt"/>
+<line x1="660" y1="1668.2" x2="2365" y2="1668.2" fill="none" stroke="#2b2b2b" stroke-width="2.4" stroke-dasharray="16 9" stroke-linecap="butt"/>
+<line x1="660" y1="1845.8" x2="2365" y2="1845.8" fill="none" stroke="#2b2b2b" stroke-width="2.4" stroke-dasharray="16 9" stroke-linecap="butt"/>
+<rect x="676" y="2211" width="1674" height="297.2" fill="none" stroke="#2b2b2b" stroke-width="2.8"/>
+<polyline points="676,2267 794.4,2267 812.4,2249 812.4,2211" fill="#ffffff" stroke="#2b2b2b" stroke-width="2.8" stroke-linejoin="miter"/>
+<text x="692" y="2254" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="bold" fill="#1a1a1a">loop</text>
+<rect x="660" y="2073.4" width="1705" height="458.8" fill="none" stroke="#2b2b2b" stroke-width="2.8"/>
+<polyline points="660,2129.4 756.2,2129.4 774.2,2111.4 774.2,2073.4" fill="#ffffff" stroke="#2b2b2b" stroke-width="2.8" stroke-linejoin="miter"/>
+<text x="676" y="2116.4" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="bold" fill="#1a1a1a">opt</text>
+<rect x="660" y="2729.8" width="1705" height="248.4" fill="none" stroke="#2b2b2b" stroke-width="2.8"/>
+<polyline points="660,2785.8 756.2,2785.8 774.2,2767.8 774.2,2729.8" fill="#ffffff" stroke="#2b2b2b" stroke-width="2.8" stroke-linejoin="miter"/>
+<text x="676" y="2772.8" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="bold" fill="#1a1a1a">opt</text>
+<rect x="1180" y="947" width="20" height="153.6" fill="#ffffff" stroke="#2b2b2b" stroke-width="2.4"/>
+<rect x="1750" y="1381.8" width="20" height="88.8" fill="#ffffff" stroke="#2b2b2b" stroke-width="2.4"/>
+<rect x="1750" y="1559.4" width="20" height="88.8" fill="#ffffff" stroke="#2b2b2b" stroke-width="2.4"/>
+<rect x="1750" y="1737" width="20" height="88.8" fill="#ffffff" stroke="#2b2b2b" stroke-width="2.4"/>
+<rect x="1750" y="1914.6" width="20" height="88.8" fill="#ffffff" stroke="#2b2b2b" stroke-width="2.4"/>
+<rect x="2235" y="2399.4" width="20" height="88.8" fill="#ffffff" stroke="#2b2b2b" stroke-width="2.4"/>
+<rect x="2235" y="2869.4" width="20" height="88.8" fill="#ffffff" stroke="#2b2b2b" stroke-width="2.4"/>
+<rect x="1390" y="3117.8" width="20" height="56" fill="#ffffff" stroke="#2b2b2b" stroke-width="2.4"/>
+<rect x="890" y="665.8" width="20" height="2582.8" fill="#ffffff" stroke="#2b2b2b" stroke-width="2.4"/>
+<rect x="470" y="384.6" width="20" height="3044.4" fill="#ffffff" stroke="#2b2b2b" stroke-width="2.4"/>
+<polyline points="130,392.6 443,392.6" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linejoin="miter"/>
+<polygon points="440,404.6 470,392.6 440,380.6" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="1" stroke-linejoin="miter"/>
+<polyline points="490,673.8 863,673.8" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linejoin="miter"/>
+<polygon points="860,685.8 890,673.8 860,661.8" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="1" stroke-linejoin="miter"/>
+<polyline points="910,955 1153,955" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linejoin="miter"/>
+<polygon points="1150,967 1180,955 1150,943" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="1" stroke-linejoin="miter"/>
+<polyline points="1180,1092.6 910,1092.6" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-dasharray="14 9" stroke-linejoin="miter"/>
+<polyline points="940,1080.6 910,1092.6 940,1104.6" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linejoin="miter"/>
+<polyline points="910,1389.8 1723,1389.8" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linejoin="miter"/>
+<polygon points="1720,1401.8 1750,1389.8 1720,1377.8" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="1" stroke-linejoin="miter"/>
+<polyline points="1750,1462.6 910,1462.6" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-dasharray="14 9" stroke-linejoin="miter"/>
+<polyline points="940,1450.6 910,1462.6 940,1474.6" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linejoin="miter"/>
+<polyline points="910,1567.4 1723,1567.4" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linejoin="miter"/>
+<polygon points="1720,1579.4 1750,1567.4 1720,1555.4" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="1" stroke-linejoin="miter"/>
+<polyline points="1750,1640.2 910,1640.2" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-dasharray="14 9" stroke-linejoin="miter"/>
+<polyline points="940,1628.2 910,1640.2 940,1652.2" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linejoin="miter"/>
+<polyline points="910,1745 1723,1745" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linejoin="miter"/>
+<polygon points="1720,1757 1750,1745 1720,1733" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="1" stroke-linejoin="miter"/>
+<polyline points="1750,1817.8 910,1817.8" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-dasharray="14 9" stroke-linejoin="miter"/>
+<polyline points="940,1805.8 910,1817.8 940,1829.8" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linejoin="miter"/>
+<polyline points="910,1922.6 1723,1922.6" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linejoin="miter"/>
+<polygon points="1720,1934.6 1750,1922.6 1720,1910.6" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="1" stroke-linejoin="miter"/>
+<polyline points="1750,1995.4 910,1995.4" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-dasharray="14 9" stroke-linejoin="miter"/>
+<polyline points="940,1983.4 910,1995.4 940,2007.4" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linejoin="miter"/>
+<polyline points="910,2407.4 2208,2407.4" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linejoin="miter"/>
+<polygon points="2205,2419.4 2235,2407.4 2205,2395.4" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="1" stroke-linejoin="miter"/>
+<polyline points="2235,2480.2 910,2480.2" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-dasharray="14 9" stroke-linejoin="miter"/>
+<polyline points="940,2468.2 910,2480.2 940,2492.2" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linejoin="miter"/>
+<polyline points="910,2877.4 2208,2877.4" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linejoin="miter"/>
+<polygon points="2205,2889.4 2235,2877.4 2205,2865.4" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="1" stroke-linejoin="miter"/>
+<polyline points="2235,2950.2 910,2950.2" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-dasharray="14 9" stroke-linejoin="miter"/>
+<polyline points="940,2938.2 910,2950.2 940,2962.2" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linejoin="miter"/>
+<polyline points="910,3125.8 1363,3125.8" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linejoin="miter"/>
+<polygon points="1360,3137.8 1390,3125.8 1360,3113.8" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="1" stroke-linejoin="miter"/>
+<polyline points="890,3240.6 490,3240.6" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-dasharray="14 9" stroke-linejoin="miter"/>
+<polyline points="520,3228.6 490,3240.6 520,3252.6" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linejoin="miter"/>
+<polyline points="470,3421 130,3421" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-dasharray="14 9" stroke-linejoin="miter"/>
+<polyline points="160,3409 130,3421 160,3433" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linejoin="miter"/>
+<polyline points="490,428.6 556,428.6 556,516.2 517,516.2" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linejoin="miter"/>
+<polygon points="520,504.2 490,516.2 520,528.2" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="1" stroke-linejoin="miter"/>
+<polyline points="890,709.8 824,709.8 824,797.4 863,797.4" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linejoin="miter"/>
+<polygon points="860,809.4 890,797.4 860,785.4" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="1" stroke-linejoin="miter"/>
+<polyline points="910,2582.2 976,2582.2 976,2669.8 937,2669.8" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linejoin="miter"/>
+<polygon points="940,2657.8 910,2669.8 940,2681.8" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="1" stroke-linejoin="miter"/>
+<rect x="136.5" y="282" width="339" height="103.6" fill="#ffffff" stroke="none"/>
+<text x="145.9" y="323" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">change timeframe</text>
+<text x="141.5" y="371.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">or “Run all agents”</text>
+<rect x="565" y="420.6" width="319" height="103.6" fill="#ffffff" stroke="none"/>
+<text x="570" y="461.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">check permission</text>
+<text x="570" y="510.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">(manual run)</text>
+<rect x="543.8" y="563.2" width="292.3" height="103.6" fill="#ffffff" stroke="none"/>
+<text x="616.6" y="604.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">start run</text>
+<text x="548.8" y="653" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">(manual trigger)</text>
+<rect x="538.2" y="701.8" width="276.8" height="103.6" fill="#ffffff" stroke="none"/>
+<text x="543.2" y="742.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">freeze analysis</text>
+<text x="632.2" y="791.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">timeframe</text>
+<rect x="912.1" y="844.4" width="265.7" height="103.6" fill="#ffffff" stroke="none"/>
+<text x="917.1" y="885.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">build evidence</text>
+<text x="969.4" y="934.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">package</text>
+<rect x="959.9" y="982" width="170.1" height="103.6" fill="#ffffff" stroke="none"/>
+<text x="964.9" y="1023" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">evidence</text>
+<text x="969.4" y="1071.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">package</text>
+<rect x="1785" y="1328" width="225.7" height="54.8" fill="#ffffff" stroke="none"/>
+<text x="1790" y="1369" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">News Agent</text>
+<rect x="1411.3" y="1328" width="325.7" height="54.8" fill="#ffffff" stroke="none"/>
+<text x="1416.3" y="1369" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">analyse(package)</text>
+<rect x="923" y="1400.8" width="343.4" height="54.8" fill="#ffffff" stroke="none"/>
+<text x="928" y="1441.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">deterministic result</text>
+<rect x="1785" y="1505.6" width="439.1" height="54.8" fill="#ffffff" stroke="none"/>
+<text x="1790" y="1546.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Market Sentiment Agent</text>
+<rect x="1411.3" y="1505.6" width="325.7" height="54.8" fill="#ffffff" stroke="none"/>
+<text x="1416.3" y="1546.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">analyse(package)</text>
+<rect x="923" y="1578.4" width="343.4" height="54.8" fill="#ffffff" stroke="none"/>
+<text x="928" y="1619.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">deterministic result</text>
+<rect x="1785" y="1683.2" width="236.8" height="54.8" fill="#ffffff" stroke="none"/>
+<text x="1790" y="1724.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Macro Agent</text>
+<rect x="1411.3" y="1683.2" width="325.7" height="54.8" fill="#ffffff" stroke="none"/>
+<text x="1416.3" y="1724.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">analyse(package)</text>
+<rect x="923" y="1756" width="343.4" height="54.8" fill="#ffffff" stroke="none"/>
+<text x="928" y="1797" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">deterministic result</text>
+<rect x="1785" y="1860.8" width="390.2" height="54.8" fill="#ffffff" stroke="none"/>
+<text x="1790" y="1901.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Market Analyst Agent</text>
+<rect x="1411.3" y="1860.8" width="325.7" height="54.8" fill="#ffffff" stroke="none"/>
+<text x="1416.3" y="1901.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">analyse(package)</text>
+<rect x="923" y="1933.6" width="343.4" height="54.8" fill="#ffffff" stroke="none"/>
+<text x="928" y="1974.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">deterministic result</text>
+<rect x="935" y="2296.8" width="599.1" height="103.6" fill="#ffffff" stroke="none"/>
+<text x="940" y="2337.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">LLM assessment of agent result</text>
+<text x="940" y="2386.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">(per-call guard, data-class policy)</text>
+<rect x="1689.5" y="2418.4" width="532.5" height="54.8" fill="#ffffff" stroke="none"/>
+<text x="1694.5" y="2459.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">finding (no decision authority)</text>
+<rect x="985" y="2574.2" width="473.5" height="103.6" fill="#ffffff" stroke="none"/>
+<text x="990" y="2615.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">deterministic integration</text>
+<text x="990" y="2664" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">(direction + basis, D1–D6)</text>
+<rect x="935" y="2815.6" width="501.4" height="54.8" fill="#ffffff" stroke="none"/>
+<text x="940" y="2856.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">LLM integrated assessment</text>
+<rect x="1665" y="2888.4" width="557" height="54.8" fill="#ffffff" stroke="none"/>
+<text x="1670" y="2929.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">integrated finding (finding only)</text>
+<rect x="935" y="3015.2" width="294.6" height="103.6" fill="#ffffff" stroke="none"/>
+<text x="940" y="3056.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">store immutable</text>
+<text x="940" y="3105" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">run record</text>
+<rect x="601.6" y="3178.8" width="176.7" height="54.8" fill="#ffffff" stroke="none"/>
+<text x="606.6" y="3219.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">run result</text>
+<rect x="149.8" y="3261.6" width="312.4" height="152.4" fill="#ffffff" stroke="none"/>
+<text x="154.8" y="3302.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">deterministic and</text>
+<text x="202.6" y="3351.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">LLM results</text>
+<text x="200.4" y="3400.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">side by side</text>
+<rect x="935" y="2224" width="463.6" height="54.8" fill="#ffffff" stroke="none"/>
+<text x="940" y="2265" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">[for each specialist agent]</text>
+<rect x="935" y="2086.4" width="790.3" height="103.6" fill="#ffffff" stroke="none"/>
+<text x="940" y="2127.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">[owner account AND component authorised</text>
+<text x="940" y="2176.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">AND mode LLM-based AND manual trigger]</text>
+<rect x="935" y="2742.8" width="777" height="54.8" fill="#ffffff" stroke="none"/>
+<text x="940" y="2783.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">[Orchestrator LLM-based, same conditions]</text>
+<polygon points="1790,935 2187,935 2215,963 2215,1211 1790,1211" fill="#ffffff" stroke="#2b2b2b" stroke-width="2.2" stroke-linejoin="miter"/>
+<polyline points="2187,935 2187,963 2215,963" fill="none" stroke="#2b2b2b" stroke-width="2.2" stroke-linejoin="miter"/>
+<text x="1806" y="989" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Evidence package:</text>
+<text x="1806" y="1037.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">news, classifications,</text>
+<text x="1806" y="1086.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">official releases,</text>
+<text x="1806" y="1135.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">candles, Fear &amp;</text>
+<text x="1806" y="1184.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Greed</text>
+<polygon points="1020,3255.8 2340,3255.8 2370,3285.8 2370,3344.6 1020,3344.6" fill="#ffffff" stroke="#2b2b2b" stroke-width="2.2" stroke-linejoin="miter"/>
+<polyline points="2340,3255.8 2340,3285.8 2370,3285.8" fill="none" stroke="#2b2b2b" stroke-width="2.2" stroke-linejoin="miter"/>
+<text x="1040" y="3313.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Scheduled and event-driven runs are always deterministic (Release 1).</text>
+</svg>
