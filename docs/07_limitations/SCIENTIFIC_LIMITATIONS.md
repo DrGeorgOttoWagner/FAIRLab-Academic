@@ -56,5 +56,9 @@ Publication vs first observation; endogeneity of news to prices; one two-month r
 ## 5. Limitations of the engineering contribution
 
 - The multi-agent architecture, the integrated direction (D1–D6) and the LLM-based assessments are functionally verified but **not scientifically evaluated**; the integrated direction is an operational research heuristic, not a validated prediction or trading strategy (D-174; [R] §7).
-- The external LLM provider basis rests on the owner's documented assessment of the published provider terms for private DEV use (D-179); open rights questions on publisher content remain unresolved, and the corresponding data classes stay denied (D-144, D-151).
+- The external LLM provider basis rests on the owner's documented assessment of the published provider terms (D-179); in Release 1.0 the provider is used only in Owner-started runs, on Academic PROD through the isolated Owner AI Worker, never for the Academic Evaluator; Bring Your Own AI is switched off and was not tested; open rights questions on publisher content remain unresolved, and the corresponding data classes stay denied (D-144, D-151).
 - Mixed evidence horizons, especially on the 1-minute and 5-minute timeframes, are a documented limitation of the integrated direction (D-174).
+- The Macro Agent's confidence and uncertainty are coarse rule-based levels, not calibrated probabilities and not validated predictive performance, and they are not adjusted for a news-only basis.
+- The live news-impact snapshot of the application is computed from the 400 most recent news items of all research targets and can count fewer items than an agent analysis (accepted for Release 1.0, FA-D2; improvement deferred to R2).
+- Live classification and the agents use an operational Method B artefact that is distinct from the official experimental artefact, with bit-identical learned parameters; the official artefact is absent from the Academic PROD ML store (accepted for Release 1.0, FA-D1; [Method B](../11_methods/METHOD_B.md)).
+- Displayed percentages round half to even on exact ties, like the official tables (for example 10/32 = 31.25 % is shown as 31.2 %).

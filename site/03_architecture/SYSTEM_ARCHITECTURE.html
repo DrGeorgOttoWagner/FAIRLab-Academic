@@ -785,6 +785,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../11_methods/END_TO_END_PIPELINE.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    End-to-end pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../11_methods/METHOD_A.html" class="md-nav__link">
         
   
@@ -1388,10 +1416,21 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#33-releases-and-their-state-2026-12-03" class="md-nav__link">
+  <a href="#33-academic-prod-deployment-r10" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3.3 Releases and their state (2026-12-03)
+        3.3 Academic PROD deployment (R1.0)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34-releases-and-their-state-2026-12-09" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4 Releases and their state (2026-12-09)
       
     </span>
   </a>
@@ -2405,10 +2444,21 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#33-releases-and-their-state-2026-12-03" class="md-nav__link">
+  <a href="#33-academic-prod-deployment-r10" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3.3 Releases and their state (2026-12-03)
+        3.3 Academic PROD deployment (R1.0)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34-releases-and-their-state-2026-12-09" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4 Releases and their state (2026-12-09)
       
     </span>
   </a>
@@ -2493,7 +2543,7 @@
 
 
 <h1 id="system-architecture">System architecture<a class="headerlink" href="#system-architecture" title="Permanent link">&para;</a></h1>
-<p>Sources: [ARCH]; [ADR]; [MS]; [IFC]; [GOV]; [H]; [I]; [S10]; [P] §10; [DL] D-012, D-014, D-033, D-041, D-046, D-062, D-073, D-075, D-076, D-100, D-102, D-121, D-132, D-164, D-181. Source keys are defined in <a href="../14_governance/SOURCE_KEYS.html">Source keys</a>. This document describes the system at the level of context, environments, deployment, trust boundaries and evidence protection. Component-level structure is described in <code>SOFTWARE_ARCHITECTURE.md</code>. No proprietary implementation detail, host detail or credential is reproduced.</p>
+<p>Sources: [ARCH]; [ADR]; [MS]; [IFC]; [GOV]; [H]; [I]; [S10]; [P] §10; [DL] D-012, D-014, D-033, D-041, D-046, D-062, D-073, D-075, D-076, D-100, D-102, D-121, D-132, D-164, D-181, D-185 – D-187, D-186, D-194, OD-P5; [RM]; [FA]. Source keys are defined in <a href="../14_governance/SOURCE_KEYS.html">Source keys</a>. This document describes the system at the level of context, environments, deployment, trust boundaries and evidence protection. Component-level structure is described in <code>SOFTWARE_ARCHITECTURE.md</code>. No proprietary implementation detail, host detail or credential is reproduced.</p>
 <h2 id="1-architectural-drivers">1. Architectural drivers<a class="headerlink" href="#1-architectural-drivers" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2535,7 +2585,7 @@
 <td>D-041</td>
 </tr>
 <tr>
-<td>Reuse of the author's prior work (FinTechAdvisor)</td>
+<td>Reuse of the author's prior work (prior work)</td>
 <td>Reuse of existing mechanisms with minimal adapters; reused components identified as prior work</td>
 <td>D-039, D-040, D-052</td>
 </tr>
@@ -2543,26 +2593,29 @@
 </table>
 <h2 id="2-system-context">2. System context<a class="headerlink" href="#2-system-context" title="Permanent link">&para;</a></h2>
 <pre class="mermaid"><code>flowchart LR
-  OWN["Owner / researcher (DEV, private)"]
-  EVA["Academic evaluator (Academic PROD, planned)"]
+  OWN["Owner / researcher (DEV private; Academic PROD through the portal)"]
+  EVA["Academic Evaluator (Academic PROD, through the FAIRLab Research Portal)"]
   subgraph FL["FAIRLab"]
     APP["Core application: web UI, API, policies, background loops, stores"]
     MLS["ML service: Methods A/B/C, benchmark, experiment workflow (isolated network)"]
+    WRK["Owner AI Worker (Academic PROD only; isolated container)"]
   end
   NEWS["News and calendar providers (official press feeds, GDELT metadata, release schedules)"]
   MKT["Public market data (Binance spot candles)"]
   FG["Crypto Fear &amp; Greed Index (alternative.me)"]
   HUB["Pinned artefact hosts (datasets and model at fixed revisions)"]
-  LLM["External LLM provider (optional; private DEV only; owner-initiated)"]
+  LLM["External LLM provider: the Owner's private AI resources (optional; Owner only; manual runs)"]
   OWN --&gt;|"authenticated session, 2FA"| APP
-  EVA -.-&gt;|"Academic User account (planned)"| APP
+  EVA --&gt;|"authenticated session; own deterministic runs, published results"| APP
   APP --&gt;|"internal, token-protected"| MLS
   MLS --&gt;|"audited egress gate, pinned acquisitions only"| HUB
   APP --&gt; NEWS
   APP --&gt; MKT
   APP --&gt; FG
-  APP -.-&gt;|"scoped, default-deny, manual only"| LLM</code></pre>
-<p>The context reflects the architecture documents [ARCH] and the final release state verified in [H] and [I]. The external LLM provider is optional and is used only in the private DEV environment, only for owner-initiated manual runs, and only with data classes that have been explicitly decided (§6).</p>
+  APP -.-&gt;|"DEV: scoped, default-deny, manual only"| LLM
+  APP -.-&gt;|"Academic PROD: signed, manual Owner runs only"| WRK
+  WRK -.-&gt;|"scoped, default-deny, budgeted"| LLM</code></pre>
+<p>The context reflects the architecture documents [ARCH], the release state verified in [H] and [I], and Release 1.0 ([RM], [FA]). The external LLM provider is optional and is used only for manual runs started by the Owner, and only with data classes that have been explicitly decided (§6). In DEV the application calls it directly; on Academic PROD it is reached only through the isolated Owner AI Worker (§3.3). The Academic Evaluator never uses it, and scheduled and event-driven runs never call a model.</p>
 <p>Related large diagrams: <a href="diagrams/system_context.svg">system context (SVG)</a>, <a href="diagrams/uml_deployment.svg">deployment (SVG)</a>.</p>
 <h2 id="3-environments-and-deployment">3. Environments and deployment<a class="headerlink" href="#3-environments-and-deployment" title="Permanent link">&para;</a></h2>
 <h3 id="31-environment-model">3.1 Environment model<a class="headerlink" href="#31-environment-model" title="Permanent link">&para;</a></h3>
@@ -2581,16 +2634,16 @@
 <tr>
 <td><strong>FAIRLab DEV</strong> (private)</td>
 <td>Development, experimentation, validation; producer of the official experiment</td>
-<td><strong>Implemented</strong> and in use; release <code>f473a49</code> passed the functional test ([H] §1); current candidate: see <a href="../14_governance/RELEASE_AND_STATUS.html">status</a></td>
-<td>Owner only, through an encrypted tunnel; temporary validation accounts only with owner approval (D-073)</td>
-<td>Normal Mode and Academic Presentation Mode; full administration; optional LLM-based execution (owner-only, manual); all scientific evidence of R1 produced and frozen here</td>
+<td><strong>Implemented</strong> and in use; runs Release 1.0 (<code>2abed49</code>), technically qualified; the earlier release <code>f473a49</code> passed the functional test ([H] §1); see <a href="../14_governance/RELEASE_AND_STATUS.html">status</a></td>
+<td>Owner only, through an encrypted tunnel; temporary validation and role-test accounts only with owner approval (D-073)</td>
+<td>Normal Mode and Academic Presentation Mode; full administration; optional LLM-based execution (owner-only, manual); technical confirmation (OD-X6) on; all scientific evidence of R1 produced and frozen here</td>
 </tr>
 <tr>
 <td><strong>Academic R1 PROD</strong></td>
-<td>Frozen academic release for Task 2 evaluation</td>
-<td><strong>Planned, not deployed</strong> (D-132)</td>
-<td>Individual Academic User accounts (planned, D-185 to D-187; D-132 foresaw read-only Evaluator accounts only); HTTPS with authentication; future academic portal https://fairlab.georgottowagner.com</td>
-<td>Permanent academic presentation; no Normal Mode, no presentation settings, no Administrator or Researcher accounts, no application administration, no live LLM execution, no operational mutation controls (D-132); results visible only after the publication decision G-7 (D-121)</td>
+<td>Academic release for the Task 2 evaluation</td>
+<td><strong>Operational</strong>: Release 1.0 (<code>2abed49</code>) deployed on 2026-12-09 from a recorded image with its source commit; technically qualified; the formal R1.0 freeze needs separate Owner approval ([RM])</td>
+<td>Through the FAIRLab Research Portal https://fairlab.georgottowagner.com only, over HTTPS with authenticated access; the Owner account and an individual Academic Evaluator account (D-185 to D-187; D-132 foresaw read-only Evaluator accounts only)</td>
+<td>Same source and role model as DEV; own databases, accounts, credentials, stored analyses, provider configuration and runtime settings (technical confirmation OD-X6 off); Academic Evaluator: interactive, own deterministic runs, published EXP-01 and EXP-02 (D-186), no administration and no LLM-based analysis; Owner LLM assessments only through the isolated Owner AI Worker; academic activity record; EXT-01 and EXT-02 not published in the application (OD-P5); Bring Your Own AI switched off (§3.3)</td>
 </tr>
 <tr>
 <td>Academic R2 PROD</td>
@@ -2601,7 +2654,7 @@
 </tr>
 </tbody>
 </table>
-<p><em>Note (2026-12-03): the access conditions stated for Academic R1 PROD are superseded by D-185 to D-187. Planned instead: an interactive Academic User role, content limited by source rights, and optional own-key AI. None of this is operational before qualification.</em></p>
+<p><em>Note: the access conditions originally set by D-132 (permanent read-only presentation, Evaluator-only access, no live LLM execution) are superseded by D-185 to D-187 and the later Owner decisions listed in <a href="../02_requirements/REQUIREMENTS_ENGINEERING.html#310-requirements-from-r1-governance-decisions">requirements §3.10</a>. The <code>ACADEMIC_USER</code> role is defined in the common role model but not used in the evaluation instance; own-key AI (Bring Your Own AI) is implemented but switched off, not authorised for R1.0 and not tested in the independent acceptance. DEV and Academic PROD are never synchronised: databases, accounts, credentials, stored analyses, provider configuration and runtime settings stay isolated.</em></p>
 <h3 id="32-dev-deployment-as-implemented">3.2 DEV deployment (as implemented)<a class="headerlink" href="#32-dev-deployment-as-implemented" title="Permanent link">&para;</a></h3>
 <p>The DEV deployment runs on a private cloud server (cloud-first execution, D-046; the owner's workstation is not a runtime dependency) and consists of two services [ARCH]:</p>
 <table>
@@ -2626,7 +2679,53 @@
 </tbody>
 </table>
 <p>Stage 10 of the experiment workflow (the market-reaction comparison) is computed in the core application from the pinned scientific market-reaction run [ARCH; S10]. The deployed image of release <code>f473a49</code> was shown to be byte-identical to the tagged source commit (333 of 333 shipped files equal; [I] check 1.3).</p>
-<h3 id="33-releases-and-their-state-2026-12-03">3.3 Releases and their state (2026-12-03)<a class="headerlink" href="#33-releases-and-their-state-2026-12-03" title="Permanent link">&para;</a></h3>
+<h3 id="33-academic-prod-deployment-r10">3.3 Academic PROD deployment (R1.0)<a class="headerlink" href="#33-academic-prod-deployment-r10" title="Permanent link">&para;</a></h3>
+<p>Academic PROD is a separate instance of the same application source and role model, described here at component level; host, network and account details are not reproduced. Release 1.0 (commit <code>2abed49</code>) was deployed on 2026-12-09 from a recorded image with its source commit; only the application container was recreated, while the ML service, the Owner AI Worker, the reverse proxy and the tunnel stayed unchanged ([RM]; <a href="../06_verification/VERIFICATION_AND_VALIDATION.html#8-release-10-qualification-and-independent-acceptance">V&amp;V §8.1</a>).</p>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Responsibility</th>
+<th>Isolation and controls</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Application container</td>
+<td>API, web interface with the shared Overview, Central AI Orchestrator and agent pages for the Owner and the Academic Evaluator, role policies, background loops, stores</td>
+<td>Same controls as in DEV (§3.2): one access policy per route, server-side role checks; the Academic Evaluator's runs are deterministic and stored as its own PERSONAL runs</td>
+</tr>
+<tr>
+<td>ML service container</td>
+<td>Live classification (Methods B and C) and inference on the Evaluator's own texts</td>
+<td>Internal network only, token-protected. The official Method B artefact and its cross-validation report are absent from the Academic PROD ML store, so the Benchmark shows "not available in this environment"; live classification uses the operational artefact with bit-identical learned parameters (FA-D1)</td>
+</tr>
+<tr>
+<td>Owner AI Worker container</td>
+<td>Executes the Owner's manual LLM assessments with the Owner's private AI resources</td>
+<td>Separate container with its own credential store, signed and non-replayable requests, budgets and its own log; accepts only manual runs started by the Owner; never used by scheduled or event-driven runs or by the Academic Evaluator</td>
+</tr>
+<tr>
+<td>HTTPS reverse proxy</td>
+<td>Terminates HTTPS and forwards requests to the application</td>
+<td>Single entry point of the application</td>
+</tr>
+<tr>
+<td>Cloudflare tunnel</td>
+<td>Connects the reverse proxy to the public FAIRLab Research Portal https://fairlab.georgottowagner.com</td>
+<td>The application is reached through the portal with authenticated access only</td>
+</tr>
+<tr>
+<td>Data volumes</td>
+<td>Databases, stored analyses, research records, academic activity record</td>
+<td>Isolated from DEV and never synchronised; official records cannot be changed (§7)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Academic activity record.</strong> An append-only record of the Academic Evaluator's activity, kept separate from the security audit log. It holds no secrets, no entered texts and no IP addresses; only the Owner can view it. It is deleted manually, at the latest 12 months after the evaluation. Automatic page-refresh entries are recorded and are not manual Evaluator actions.</p>
+<p><strong>Publication controls.</strong> EXP-01 and EXP-02 are published interactively to the Academic Evaluator through publication approvals on the official experiment pins (D-186); approval to publish stays separate from the selection of an input run (ADR-04). EXT-01 and EXT-02 were executed and independently verified; they are supplementary research documented in this repository, and their detailed results are not published in the Evaluator application (OD-P5). The Owner retains authorised access. The Evaluator's own runs never enter the published scientific results.</p>
+<p><strong>Environment-specific runtime settings.</strong> Technical confirmation (OD-X6) is switched off on Academic PROD and on in DEV; Bring Your Own AI is switched off. These are runtime settings of one common implementation, not divergent code or role definitions.</p>
+<h3 id="34-releases-and-their-state-2026-12-09">3.4 Releases and their state (2026-12-09)<a class="headerlink" href="#34-releases-and-their-state-2026-12-09" title="Permanent link">&para;</a></h3>
 <table>
 <thead>
 <tr>
@@ -2663,13 +2762,23 @@
 </tr>
 <tr>
 <td>Release candidate <code>a9b88f0</code></td>
-<td>Corrects FR-06 and the data-class reference (DC-REF); final targeted check <strong>open</strong> on 2026-12-03</td>
-<td>—</td>
+<td>Corrects FR-06 and the data-class reference (DC-REF); final check closed on 2026-12-09 (R1-A20): FR-06 verified by its regression test and by a live Academic PROD run of Release 1.0 with a real Orchestrator LLM interpretation, labelled "LLM-assisted interpretation"; DC-REF accepted on its passed regression test, <strong>not exercised live</strong> through the data-classes card</td>
+<td><a href="../14_governance/RELEASE_AND_STATUS.html">Status</a></td>
+</tr>
+<tr>
+<td>First Academic PROD deployment line (M1, 2026-12-08) and <code>0264b64</code>, <code>62f6921</code></td>
+<td>Academic access, Owner AI Worker, D-194 policy and the unified agent pages; UAT corrections and the Macro and Market Analyst pages (M2)</td>
+<td><a href="../14_governance/RELEASE_AND_STATUS.html">Status</a></td>
+</tr>
+<tr>
+<td><strong>Release 1.0 (<code>2abed49</code>)</strong></td>
+<td>Deployed to Academic PROD on 2026-12-09 from a recorded image with its source commit; DEV runs the same commit; both technically qualified; R1.0 software phase closed by the Owner on 2026-12-09. The formal R1.0 freeze and the publication of this repository need separate Owner approval</td>
+<td>[RM]; [FA]; <a href="../06_verification/VERIFICATION_AND_VALIDATION.html#8-release-10-qualification-and-independent-acceptance">V&amp;V §8</a></td>
 </tr>
 <tr>
 <td>Academic R1 PROD</td>
-<td>Not deployed</td>
-<td>D-132</td>
+<td>Operational; runs Release 1.0 since 2026-12-09</td>
+<td>[RM]</td>
 </tr>
 </tbody>
 </table>
@@ -2685,7 +2794,7 @@
 <tbody>
 <tr>
 <td>TB-1 Users</td>
-<td>Owner/researcher browser; academic evaluator browser (Academic PROD only, planned)</td>
+<td>Owner/researcher browser; Academic Evaluator browser (Academic PROD only, through the FAIRLab Research Portal, tunnel and HTTPS reverse proxy)</td>
 <td>Authentication with Argon2id password hashing, TOTP two-factor authentication, server-side sessions with idle and absolute expiry, CSRF and origin checks (D-033; [ARCH])</td>
 </tr>
 <tr>
@@ -2706,12 +2815,22 @@
 <tr>
 <td>TB-5 External services</td>
 <td>Data providers, artefact hosts, optional LLM provider</td>
-<td>Provider rights gate; pinned revisions with hash checks; default-deny data-class policy for LLM transmission (§6)</td>
+<td>Provider rights gate; pinned revisions with hash checks; default-deny data-class policy for LLM transmission (§6); on Academic PROD the LLM provider is reached only through TB-7</td>
 </tr>
 <tr>
 <td>TB-6 Academic publication</td>
 <td>This documentation repository</td>
 <td>Selective, approved, non-proprietary content only (D-076)</td>
+</tr>
+<tr>
+<td>TB-7 Owner AI Worker (Academic PROD)</td>
+<td>The Owner's private AI resources and their credentials</td>
+<td>Separate container with its own credential store; the application can only send signed, non-replayable requests within budgets; manual Owner runs only; own log; unreachable for the Academic Evaluator and for scheduled or event-driven runs (D-164)</td>
+</tr>
+<tr>
+<td>TB-8 Academic activity record (Academic PROD)</td>
+<td>Record of the Academic Evaluator's activity</td>
+<td>Append-only, separate from the security audit log; no secrets, entered texts or IP addresses; Owner-only view; manual deletion at the latest 12 months after the evaluation; excluded from this repository</td>
 </tr>
 </tbody>
 </table>
@@ -2740,7 +2859,7 @@
 </tr>
 <tr>
 <td>Hard-denied classes (never sent, cannot be recorded)</td>
-<td>Publisher content (headlines, summaries, URLs, per-item publisher identities), research datasets and official experiment items, market data of other venues, raw market data, FinTechAdvisor code and configuration</td>
+<td>Publisher content (headlines, summaries, URLs, per-item publisher identities), research datasets and official experiment items, market data of other venues, raw market data, prior-work code and configuration</td>
 <td>D-144, D-145; [I] check 3.3</td>
 </tr>
 <tr>
@@ -2755,8 +2874,13 @@
 </tr>
 <tr>
 <td>Environments</td>
-<td>Private DEV only; Academic PROD has no live LLM execution</td>
-<td>D-165, D-132</td>
+<td>DEV: Owner-only manual execution. Academic PROD: Owner-only manual execution only through the isolated Owner AI Worker; never for the Academic Evaluator; Bring Your Own AI switched off</td>
+<td>D-165; D-132 (superseded); D-185; §3.3</td>
+</tr>
+<tr>
+<td>Decision authority</td>
+<td>LLM assessments explain only and never change a deterministic output; the integrated assessment is decided by fixed, versioned rules</td>
+<td>D-194; D-156</td>
 </tr>
 <tr>
 <td>Scientific evidence</td>
@@ -2802,6 +2926,11 @@
 <td>[ADR] ADR-04; [I] check 6.8</td>
 </tr>
 <tr>
+<td>Publication approvals</td>
+<td>EXP-01 and EXP-02 are visible to the Academic Evaluator only under recorded publication approvals on the official experiment pins; unchanged by the Release 1.0 deployment</td>
+<td>D-121; D-186; [RM]</td>
+</tr>
+<tr>
 <td>Frozen experiment records</td>
 <td>The 17 files of the official experiment are frozen; their hashes are re-checked</td>
 <td>[I] check 6.1</td>
@@ -2818,7 +2947,7 @@
 </tr>
 <tr>
 <td>Protected code paths</td>
-<td>Scientific code, the protocol bytes and the reused FinTechAdvisor copies unchanged across releases</td>
+<td>Scientific code, the protocol bytes and the reused prior-work copies unchanged across releases</td>
 <td>[I] check 2.3</td>
 </tr>
 <tr>

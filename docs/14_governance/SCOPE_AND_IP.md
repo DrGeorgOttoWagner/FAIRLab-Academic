@@ -16,7 +16,7 @@ Additional verification and demonstration of the original application may be arr
 
 Access to this repository is provided exclusively for authorized academic evaluation. All rights to proprietary software remain reserved, without prejudice to applicable third-party licences.
 
-> **Status note on the section above (owner-mandated text, decision D-076, reproduced unchanged).** The present documentation set contains **no source code excerpts**. It contains seven preview screenshots (see the [screenshot register](SCREENSHOT_REGISTER.md)). Approved, non-proprietary source excerpts for the machine-learning, deep-learning, preprocessing and statistics topics, and curated screenshots of the accepted release (see `09_screenshots/README.md`), are to be added only after separate approval and verification. Until then, the statements on source excerpts and screenshots describe the intended content of the release, not the content of this documentation set.
+> **Status note on the section above (owner-mandated text, decision D-076, reproduced unchanged).** The present documentation set contains **no source code excerpts**. It contains unmodified screenshots of FAIRLab Release 1.0 (see the [screenshot register](SCREENSHOT_REGISTER.md)). Approved, non-proprietary source excerpts are to be added only after separate approval and verification. Until then, the statements on source excerpts describe the intended content of the release, not the content of this documentation set. Controlled access to the academic release is provided through the operational [FAIRLab Research Portal](https://fairlab.georgottowagner.com) with authenticated access.
 
 
 ## Intentionally excluded content, and why

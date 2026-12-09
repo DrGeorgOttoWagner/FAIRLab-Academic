@@ -785,6 +785,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../11_methods/END_TO_END_PIPELINE.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    End-to-end pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../11_methods/METHOD_A.html" class="md-nav__link">
         
   
@@ -2263,7 +2291,7 @@
 <h1 id="use-cases-and-scenarios">Use cases and scenarios<a class="headerlink" href="#use-cases-and-scenarios" title="Permanent link">&para;</a></h1>
 <p><a href="../03_architecture/diagrams/uml_use_case.svg"><img alt="UML use cases" src="../03_architecture/diagrams/uml_use_case.svg" /></a></p>
 <p><a href="../03_architecture/diagrams/uml_use_case.svg">Open full size (SVG)</a></p>
-<p><em>UML use cases of FAIRLab R1. Own illustration. The planned Academic User role is not shown.</em></p>
+<p><em>UML use cases of FAIRLab R1. Own illustration. The Academic User role (<code>ACADEMIC_USER</code>) is defined in the common role model but not used in the Academic PROD evaluation instance; it is not shown.</em></p>
 <table>
 <thead>
 <tr>
@@ -2316,6 +2344,34 @@
 <td>Academic Presentation</td>
 <td>Methodology; results only after approval</td>
 <td>Evaluator test</td>
+</tr>
+<tr>
+<td>Sign in and get oriented</td>
+<td>Academic Evaluator</td>
+<td>Sign in through the FAIRLab Research Portal; read the welcome and onboarding dialog</td>
+<td>Scope of the role explained</td>
+<td>Independent Evaluator acceptance</td>
+</tr>
+<tr>
+<td>Run own analyses</td>
+<td>Academic Evaluator</td>
+<td>Choose a timeframe, run an agent or the team</td>
+<td>Deterministic result stored as the Evaluator's own personal run, kept apart from other users and from the published results; no LLM-based analysis</td>
+<td>Result-isolation qualification; independent Evaluator acceptance</td>
+</tr>
+<tr>
+<td>Review published research</td>
+<td>Academic Evaluator</td>
+<td>AI Research Lab, EXP-01 and EXP-02</td>
+<td>Published results with their limits; EXT-01 and EXT-02 not published in the application</td>
+<td>Independent Evaluator acceptance</td>
+</tr>
+<tr>
+<td>Classify own text</td>
+<td>Academic Evaluator</td>
+<td>Sentiment Intelligence, "Classify your own headline"</td>
+<td>NLP/ML/DL labels for the entered text; an illustration, never scientific evidence</td>
+<td>Independent Evaluator acceptance</td>
 </tr>
 <tr>
 <td>Decide what may leave the system</td>
@@ -2406,13 +2462,13 @@
 <tr>
 <td>N6</td>
 <td>Academic evaluation</td>
-<td>Academic Presentation</td>
-<td>Evaluator test</td>
+<td>Academic Presentation, Academic Evaluator role, publication approvals</td>
+<td>Evaluator test; Release 1.0 qualification and independent Evaluator acceptance (GO within the tested scope)</td>
 </tr>
 </tbody>
 </table>
 <p><strong>Not claimed:</strong> complete traceability of every detailed requirement. The <a href="REQUIREMENTS_ENGINEERING.html">requirements document</a> marks what is open.</p>
-<p><strong>Later requirements.</strong> The academic portal (Academic User role, optional own key) came afterwards. It is separate from this list and not yet qualified.</p>
+<p><strong>Later requirements.</strong> Academic PROD access through the FAIRLab Research Portal, the interactive Academic Evaluator role, the deterministic orchestration policy (D-194), the isolated Owner AI Worker, the academic activity record and the publication policy came afterwards. They are listed in <a href="REQUIREMENTS_ENGINEERING.html#310-requirements-from-r1-governance-decisions">§3.10 of the requirements</a> and qualified in Release 1.0 (<a href="../06_verification/VERIFICATION_AND_VALIDATION.html#8-release-10-qualification-and-independent-acceptance">V&amp;V §8</a>). Bring Your Own AI is implemented but switched off: not authorised for R1.0 and not tested in the independent acceptance.</p>
 
 
 

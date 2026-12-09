@@ -785,6 +785,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../11_methods/END_TO_END_PIPELINE.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    End-to-end pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../11_methods/METHOD_A.html" class="md-nav__link">
         
   
@@ -2631,11 +2659,11 @@
 <tbody>
 <tr>
 <td>A: <code>rule-news-sentiment/1.2</code></td>
-<td>Module sha256 <code>f9401475…a1ba9772</code> (unchanged; FinTechAdvisor prior work)</td>
+<td>Module sha256 <code>f9401475…a1ba9772</code> (unchanged; prior work)</td>
 </tr>
 <tr>
 <td>B: <code>tfidf-lr/1.0</code></td>
-<td>Identity = model version + artefact sha256 + prediction-equivalence evidence (the artefact bytes differ across process lifetimes; §3)</td>
+<td>Identity = model version + artefact sha256 + prediction-equivalence evidence (the artefact bytes differ across process lifetimes; §3). Official experimental artefact <code>EXP-20261130T192501Z-2403df</code> (<code>b965a5bb…</code>); the operational artefact used for live classification is <code>EXP-20261129T043153Z-bd2f47</code> (<code>818a1dd7…</code>), with bit-identical learned parameters (<a href="../11_methods/METHOD_B.html">Method B</a>)</td>
 </tr>
 <tr>
 <td>C: FinBERT</td>
@@ -2779,9 +2807,14 @@
 <td>Data-class reference corrected (DC-REF); not re-checked separately</td>
 </tr>
 <tr>
-<td><strong>Current candidate</strong></td>
+<td>Former candidate</td>
 <td>Commit <code>a9b88f0</code>; image <code>sha256:78c6e31e…</code></td>
-<td>FR-06 corrected; final check <strong>open</strong>. See <a href="../14_governance/RELEASE_AND_STATUS.html">status</a></td>
+<td>FR-06 corrected; superseded by Release 1.0</td>
+</tr>
+<tr>
+<td><strong>Release 1.0</strong></td>
+<td>Commit <code>2abed49</code>; Academic PROD application image <code>sha256:7fbe2a25…</code>; ML image <code>sha256:46c43b32…ce355</code> (unchanged since the scientific baseline); Owner AI Worker image <code>sha256:8a854118…</code></td>
+<td>Deployed 2026-12-09 to Academic PROD and DEV from one common source; scientific fingerprint (23 entries) equal to its baseline in both environments; see <a href="../06_verification/VERIFICATION_AND_VALIDATION.html#8-release-10-qualification-and-independent-acceptance">V&amp;V §8</a> and <a href="../14_governance/RELEASE_AND_STATUS.html">status</a></td>
 </tr>
 </tbody>
 </table>
@@ -2856,7 +2889,7 @@
 </tr>
 </tbody>
 </table>
-<p>Further verification and a demonstration of the original application are possible only through controlled access to the academic release (D-073; README).</p>
+<p>Further verification and a demonstration of the original application are possible only through authenticated access to the operational academic application through the <a href="https://fairlab.georgottowagner.com">FAIRLab Research Portal</a> (D-073; README).</p>
 
 
 

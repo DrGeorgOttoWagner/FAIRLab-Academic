@@ -19,10 +19,16 @@
 | [IFC] | Information flow and contracts v1.1 |
 | [GOV] | LLM data governance matrix v1.0 |
 | [MS] | Release 1.0 minimal scope ("Extend, Not Replace") v1.1 |
-| [DL] | Project decision log, entries D-001 … D-190 |
+| [DL] | Project decision log, entries D-001 … D-194, and the final-acceptance decisions FA-D1, FA-D2 (2026-12-09) |
 | D-184 | Approval of Tables 13 to 21 for academic documentation (2026-12-02) |
 | D-185 to D-187 | Academic PROD access, roles and repositories (2026-12-02 and 03) |
 | D-188 | Scope of the final check (2026-12-03) |
 | D-189 | Checksum clarification for Tables 13 to 21 (2026-12-03) |
 | D-190 | Screenshots shown in full (2026-12-03) |
+| D-186 (application) | Reference of the two publication approvals that publish EXP-01 and EXP-02 to the Academic Evaluator (recorded 2026-12-06) |
+| D-194 | Deterministic orchestration policy for the Central AI Orchestrator |
+| OD-P5 | Publication policy for EXT-01 and EXT-02 (2026-12-08) |
+| FA-D1, FA-D2 | Owner decisions of 2026-12-09: Method B operational binding kept; live news-snapshot limitation accepted |
+| [RM] | Release manifest of Release 1.0 (2026-12-09) |
+| [FA] | Final independent-acceptance corrections report (2026-12-09) |
 | [B] | Approved scientific bibliography v1.1 (D-082) |

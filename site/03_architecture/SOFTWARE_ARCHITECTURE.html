@@ -785,6 +785,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../11_methods/END_TO_END_PIPELINE.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    End-to-end pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../11_methods/METHOD_A.html" class="md-nav__link">
         
   
@@ -2493,7 +2521,7 @@
 
 
 <h1 id="software-architecture">Software architecture<a class="headerlink" href="#software-architecture" title="Permanent link">&para;</a></h1>
-<p>Sources: [ARCH]; [ADR]; [MS]; [IFC]; [5A]; [GOV]; [H]; [I]; [P]; [DL] D-027, D-039, D-040, D-052, D-062, D-090, D-100, D-102, D-131, D-152 – D-158, D-164, D-173, D-174, D-177, D-181. Source keys are defined in <a href="../14_governance/SOURCE_KEYS.html">Source keys</a>. The description is functional; it does not disclose source code, thresholds, prompts or other proprietary implementation details.</p>
+<p>Sources: [ARCH]; [ADR]; [MS]; [IFC]; [5A]; [GOV]; [H]; [I]; [P]; [DL] D-027, D-039, D-040, D-052, D-062, D-090, D-100, D-102, D-131, D-152 – D-158, D-164, D-173, D-174, D-177, D-181, D-185 – D-187, D-186, D-194, OD-P5; [RM]; [FA]. Source keys are defined in <a href="../14_governance/SOURCE_KEYS.html">Source keys</a>. The description is functional; it does not disclose source code, thresholds, prompts or other proprietary implementation details.</p>
 <h2 id="1-architectural-principles">1. Architectural principles<a class="headerlink" href="#1-architectural-principles" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2521,7 +2549,7 @@
 </tr>
 <tr>
 <td>Reuse of existing mechanisms</td>
-<td>Reuse FinTechAdvisor's modular mechanisms with minimal adapters; no new plugin framework</td>
+<td>Reuse the prior work's modular mechanisms with minimal adapters; no new plugin framework</td>
 <td>D-039, D-040</td>
 </tr>
 <tr>
@@ -2566,6 +2594,9 @@
     DP["Data-class policy and scoped data filter"]
     OG["Owner gate and authorisation records"]
     PI["LLM provider interface"]
+    WK["Owner AI Worker client (Academic PROD)"]
+    PUB["Run pins and publication approvals"]
+    ACT["Academic activity record"]
   end
   NA --&gt; MA
   NA --&gt; LC
@@ -2577,9 +2608,11 @@
   EV --&gt; AG --&gt; ORC
   SCH --&gt; AG
   AG -.-&gt;|"optional, manual, owner-only"| DP --&gt; OG --&gt; PI
+  PI -.-&gt;|"Academic PROD: signed requests"| WK
   IMP --&gt; MR --&gt; S10
   ENG --&gt; S10 --&gt; RL
-  MR --&gt; EXT --&gt; RL</code></pre>
+  MR --&gt; EXT --&gt; RL
+  PUB --&gt; RL</code></pre>
 <p>Related large diagram: <a href="diagrams/uml_component.svg">component diagram (SVG)</a>.</p>
 <table>
 <thead>
@@ -2595,13 +2628,13 @@
 <td>Acquisition</td>
 <td>News acquisition</td>
 <td>Polling of rights-cleared providers (official press feeds, GDELT metadata and others as enabled), normalisation, de-duplication into story clusters, attribution, per-provider health and back-off</td>
-<td>Reused FinTechAdvisor news pipeline with FAIRLab provider registry and rights gate (D-026)</td>
+<td>Reused prior-work news pipeline with FAIRLab provider registry and rights gate (D-026)</td>
 </tr>
 <tr>
 <td></td>
 <td>Market data</td>
 <td>Binance spot candles for seven timeframes; one-minute bars for the market-reaction study</td>
-<td>Reused FinTechAdvisor candle store, chart and asset engine (D-036, D-038)</td>
+<td>Reused prior-work candle store, chart and asset engine (D-036, D-038)</td>
 </tr>
 <tr>
 <td></td>
@@ -2619,7 +2652,7 @@
 <td>Classification</td>
 <td>Method A</td>
 <td>Deterministic headline scoring at admission of each news item</td>
-<td>FinTechAdvisor prior work, unchanged in scientific behaviour [P] §3, §9</td>
+<td>Prior work, unchanged in scientific behaviour [P] §3, §9</td>
 </tr>
 <tr>
 <td></td>
@@ -2685,13 +2718,31 @@
 <td></td>
 <td>LLM provider interface</td>
 <td>Provider-neutral reasoning interface</td>
-<td>Reused FinTechAdvisor/TradingAgents provider abstraction (D-032; ADR-16)</td>
+<td>Reused prior-work/TradingAgents provider abstraction (D-032; ADR-16)</td>
+</tr>
+<tr>
+<td></td>
+<td>Owner AI Worker client</td>
+<td>On Academic PROD, the provider interface reaches the Owner's private AI resources only through the isolated Owner AI Worker (separate container with its own credential store, budgets and log); the client sends signed, non-replayable requests for manual runs started by the Owner; never used by scheduled or event-driven runs or by the Academic Evaluator</td>
+<td>FAIRLab-specific</td>
+</tr>
+<tr>
+<td></td>
+<td>Run pins and publication approvals</td>
+<td>Run pins select the input of the official experiment (ADR-04); publication approvals on the official experiment pins decide which results the Academic Evaluator sees: EXP-01 and EXP-02 (D-186); EXT-01 and EXT-02 are not published in the application (OD-P5)</td>
+<td>FAIRLab-specific (D-109, D-115, D-121)</td>
 </tr>
 <tr>
 <td>Platform</td>
 <td>Authentication, RBAC, feature registry, audit</td>
-<td>Argon2id and TOTP, sessions, role policies, features per role, security audit</td>
+<td>Argon2id and TOTP, sessions, role policies, features per role, security audit; one role model for DEV and Academic PROD, including <code>ACADEMIC_EVALUATOR</code> and <code>ACADEMIC_USER</code></td>
 <td>FAIRLab-specific security layer (D-033) on the reused frontend (D-027)</td>
+</tr>
+<tr>
+<td></td>
+<td>Academic activity record</td>
+<td>Append-only record of the Academic Evaluator's activity, separate from the security audit; no secrets, entered texts or IP addresses; viewable by the Owner only; deleted manually, at the latest 12 months after the evaluation</td>
+<td>FAIRLab-specific</td>
 </tr>
 </tbody>
 </table>
@@ -2732,7 +2783,7 @@
 <tr>
 <td><strong>Market Analyst Agent</strong> (designated Market Validation Agent in earlier documents)</td>
 <td>Closed candles of the selected and higher timeframes</td>
-<td>Multi-timeframe technical assessment (indicators, structure, levels) through reused FinTechAdvisor engines; direction with a qualifier (full alignment, partial alignment, single timeframe), or conflicting, neutral or insufficient; optional technical confirmation (OD-X6) as a functional heuristic</td>
+<td>Multi-timeframe technical assessment (indicators, structure, levels) through reused prior-work engines; direction with a qualifier (full alignment, partial alignment, single timeframe), or conflicting, neutral or insufficient; optional technical confirmation (OD-X6) as a functional heuristic</td>
 <td>Separate finding</td>
 <td>FAIRLab-computed market values, FAIRLab instructions; cross-domain labels withheld (technical only) [H] §4; D-172</td>
 </tr>
@@ -2790,6 +2841,7 @@
 </tr>
 </tbody>
 </table>
+<p><strong>Deterministic orchestration policy (D-194).</strong> The integrated assessment and its decision authority are deterministic: fixed, versioned rules (the directional rules D1–D6, active on Academic PROD since 2026-12-08). Optional LLM assessments explain only and never change a deterministic output. Runs recorded before the policy keep their original state ("abstained, policy pending") and are not relabelled.</p>
 <p>Properties (D-152 – D-155, D-173, D-174): no voting, no weights, no new thresholds; Fear &amp; Greed agreement never counts as corroboration and is never a veto; macro tone is non-directional; "corroborated" means corroboration by news sentiment, not independent confirmation by all four specialists; abstention for insufficient evidence is preserved; no retrospective backfill. The integrated direction is an <strong>operational research heuristic, not a scientifically validated prediction or trading strategy</strong> (D-174). Directional markers are labelled as research output, not a recommendation or trading instruction (D-171, D-172).</p>
 <h3 id="42-decision-authority">4.2 Decision authority<a class="headerlink" href="#42-decision-authority" title="Permanent link">&para;</a></h3>
 <table>
@@ -2806,7 +2858,7 @@
 </tr>
 <tr>
 <td>LLM-based assessments (all five components)</td>
-<td>Findings only, <strong>without decision authority</strong>; shown next to the deterministic result and marked as agreeing or disagreeing with it; never overwrite the deterministic signal (D-156)</td>
+<td>Findings only, <strong>without decision authority</strong>; they explain and never change a deterministic output; shown next to the deterministic result and marked as agreeing or disagreeing with it (D-156, D-194)</td>
 </tr>
 <tr>
 <td>Trading</td>
@@ -2834,7 +2886,7 @@
 <tbody>
 <tr>
 <td>Manual run by the owner account (team run, single-agent run, timeframe-triggered run)</td>
-<td>Per component: deterministic or LLM-based, as configured; each model call is checked individually against authorisation and data-class policy</td>
+<td>Per component: deterministic or LLM-based, as configured; each model call is checked individually against authorisation and data-class policy; on Academic PROD every model call goes through the isolated Owner AI Worker</td>
 <td>D-167, D-172 (B-7), D-177; [H] §3.3</td>
 </tr>
 <tr>
@@ -2848,7 +2900,12 @@
 <td>D-164; [H] §3.11; [I] check 3.4</td>
 </tr>
 <tr>
-<td>Academic Presentation Mode and Evaluator</td>
+<td>Manual run by the Academic Evaluator (own agent or team run, timeframe-triggered run)</td>
+<td>Deterministic only; stored as the Evaluator's own PERSONAL run, isolated from other users and from the published results; the Owner's AI resources are never used, and Bring Your Own AI is switched off</td>
+<td>D-185 – D-187; [FA]</td>
+</tr>
+<tr>
+<td>Academic Presentation Mode (functional test on DEV)</td>
 <td>No run starts</td>
 <td>[H] §3.5, §3.9</td>
 </tr>
@@ -2863,7 +2920,7 @@
   participant S as News / Sentiment / Macro agents
   participant M as Market Analyst agent
   participant O as Central AI Orchestrator
-  participant G as Governance (policy, owner gate)
+  participant G as Governance (policy, owner gate; Owner AI Worker on Academic PROD)
   U-&gt;&gt;C: select timeframe or start run
   C-&gt;&gt;C: candle of this timeframe closed since last analysis?
   alt no new candle
@@ -2917,7 +2974,7 @@
 </tr>
 <tr>
 <td><strong>FAIRLab-specific (this project)</strong></td>
-<td>ML service integration of Methods B and C; SEntFiN benchmark construction; Method B training pipeline; evaluation harness (metrics, paired bootstrap, exact McNemar with Holm, κ, majority baseline); market-reaction measurement, coverage-aware baseline, base rates and flags; stage-10 comparison; extension analyses EXT-01 and EXT-02; Sentiment Intelligence and AI Research Lab; computational-sentiment section of the Market Sentiment Agent; integrated direction policy D1–D6; data-class policy, scoped data filter and owner gate; security layer (authentication, 2FA, RBAC); Academic Presentation Mode and Evaluator scope; run pins, publication approvals and evidence seal</td>
+<td>ML service integration of Methods B and C; SEntFiN benchmark construction; Method B training pipeline; evaluation harness (metrics, paired bootstrap, exact McNemar with Holm, κ, majority baseline); market-reaction measurement, coverage-aware baseline, base rates and flags; stage-10 comparison; extension analyses EXT-01 and EXT-02; Sentiment Intelligence and AI Research Lab; computational-sentiment section of the Market Sentiment Agent; integrated direction policy D1–D6 and the deterministic orchestration policy (D-194); data-class policy, scoped data filter and owner gate; Owner AI Worker and its client; security layer (authentication, 2FA, RBAC); Academic Presentation Mode, Academic Evaluator scope and personal runs; academic activity record; run pins, publication approvals and evidence seal</td>
 <td>Methodology documented in full in this repository; implementation not disclosed</td>
 </tr>
 </tbody>
@@ -2986,7 +3043,7 @@
 </tr>
 </tbody>
 </table>
-<p>The corrections were delivered in several candidates. The current candidate and its open checks are listed in one place: <a href="../14_governance/RELEASE_AND_STATUS.html">Release identity and status</a>.</p>
+<p>The corrections were delivered in several candidates; the final check of FR-06 and DC-REF was closed on 2026-12-09 (R1-A20): FR-06 verified by its regression test and by a live Academic PROD run of Release 1.0 with a real Orchestrator LLM interpretation, labelled "LLM-assisted interpretation"; DC-REF accepted on its passed regression test, <strong>not exercised live</strong> through the data-classes card. Release 1.0 (<code>2abed49</code>) and its open items are listed in one place: <a href="../14_governance/RELEASE_AND_STATUS.html">Release identity and status</a>.</p>
 
 
 

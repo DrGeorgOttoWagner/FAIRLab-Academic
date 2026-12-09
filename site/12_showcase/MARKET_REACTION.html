@@ -785,6 +785,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../11_methods/END_TO_END_PIPELINE.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    End-to-end pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../11_methods/METHOD_A.html" class="md-nav__link">
         
   
@@ -2194,12 +2222,31 @@
 
 
 <h1 id="market-reaction">Market Reaction<a class="headerlink" href="#market-reaction" title="Permanent link">&para;</a></h1>
-<div class="admonition note">
-<p class="admonition-title">No picture yet, and why</p>
-<p>The Market Reaction page of the available build shows a <strong>development run</strong> and says so. Development results are never published as evidence.</p>
-<p><strong>Needed for a picture:</strong> the accepted release, with this page showing the scientific run <code>c366c5de…</code>. If the page keeps showing the development run, use the EXP-02 view in AI Research Lab, Research Results.</p>
-</div>
-<p>The official numbers are on the <a href="../05_results/EXP-02_RESULTS.html">EXP-02 page</a>.</p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_08-01_market_reaction_objective_visual_summary.jpg"><img alt="Market Reaction: research objective and visual summary" src="../assets/screenshots/r1/FAIRLab_R1.0_08-01_market_reaction_objective_visual_summary.jpg" /></a></p>
+<p><em>Market Reaction: research objective, visual summary and market-reaction statistics of the official experiment EXP-02. Owner view. Screenshot on Academic PROD, FAIRLab Release 1.0 (<code>2abed49</code>), 2026-12-09. Shown in full, unedited.</em></p>
+<p><strong>What you see</strong></p>
+<ul>
+<li>Research objective and the scientific run on the FAIRLAB BTC News Dataset v1.0</li>
+<li>Notice: observed association, not causation; event time = first observed by GDELT; exploratory confidence intervals</li>
+<li>Median return per window (5, 15, 30, 60, 240 min) by event group against the baseline without observed news</li>
+<li>Direction agreement with the sign of the return (60 min) against the unconditional base rate</li>
+<li>Statistics table: 274 of 274 events complete (222 distinct first-observed times)</li>
+</ul>
+<p>The page shows the official experiment <strong>EXP-02</strong>. The official numbers are on the <a href="../05_results/EXP-02_RESULTS.html">EXP-02 page</a>.</p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_08-02_market_reaction_statistics_baseline_direction_agreement.jpg"><img alt="Market Reaction: statistics, baseline and direction agreement" src="../assets/screenshots/r1/FAIRLab_R1.0_08-02_market_reaction_statistics_baseline_direction_agreement.jpg" /></a></p>
+<p><em>Statistics by Fear &amp; Greed and sentiment, events without flagged items, direction agreement with base rates, and the comparison by sentiment method. Owner view.</em></p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_08-03_market_reaction_method_a_highlighted.jpg"><img alt="Market Reaction: Method A highlighted" src="../assets/screenshots/r1/FAIRLab_R1.0_08-03_market_reaction_method_a_highlighted.jpg" /></a></p>
+<p><em>Comparison by sentiment method with Method A highlighted. Methods A, B and C are always shown side by side; the selection only highlights one and colours the news markers on the Overview. Owner view.</em></p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_08-07_market_reaction_price_report_exclusion_240min.jpg"><img alt="Market Reaction: price-report exclusion at 240 minutes" src="../assets/screenshots/r1/FAIRLab_R1.0_08-07_market_reaction_price_report_exclusion_240min.jpg" /></a></p>
+<p><em>Window 240 min with price-report headlines excluded from the positive and negative classes: Method A positive, without price-report headlines, 31.2 %, n 32. Owner view.</em></p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_08-08_market_reaction_base_rates_historical_events.jpg"><img alt="Market Reaction: base rates and historical news events" src="../assets/screenshots/r1/FAIRLab_R1.0_08-08_market_reaction_base_rates_historical_events.jpg" /></a></p>
+<p><em>Direction agreement by method against the unconditional base rates, then the historical news events with filters, quality flags and the CSV export with reproducibility manifest. Owner view.</em></p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_08-13_market_reaction_event_level_inspection_dialog.jpg"><img alt="Market Reaction: event-level inspection dialog" src="../assets/screenshots/r1/FAIRLab_R1.0_08-13_market_reaction_event_level_inspection_dialog.jpg" /></a></p>
+<p><em>Inspection of one event: source, first-observed time, rights basis, sentiment assessment and observed market reaction per window. Owner view; the EXT-01 column is supplementary research.</em></p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_08-12_market_reaction_methodology_provenance_limitations.jpg"><img alt="Market Reaction: research methodology, provenance and limitations" src="../assets/screenshots/r1/FAIRLab_R1.0_08-12_market_reaction_methodology_provenance_limitations.jpg" /></a></p>
+<p><em>Research Methodology &amp; Provenance: dataset, news source, market data, baseline, direction agreement, uncertainty, limitations and reproducibility. Above it, the EXT-02 case studies of the Owner view.</em></p>
+<p><strong>Rounding.</strong> Displayed percentages round half to even on exact ties, like the official tables: 10/32 = 31.25 % is shown as 31.2 %.</p>
+<p><strong>Owner and Academic Evaluator.</strong> EXP-02 is published to the Academic Evaluator. The supplementary EXT-01 and EXT-02 views on this page are Owner only in the app; they are documented in <a href="../05_results/EXT-01_RESULTS.html">EXT-01</a> and <a href="../05_results/EXT-02_RESULTS.html">EXT-02</a>.</p>
 <table>
 <thead>
 <tr>
@@ -2214,7 +2261,7 @@
 </tr>
 <tr>
 <td>Functions</td>
-<td>Event windows, baseline, flags, single articles.</td>
+<td>Event windows, baseline, direction agreement, comparison by method, price-report exclusion, flags, single articles, CSV export.</td>
 </tr>
 <tr>
 <td>Input</td>
@@ -2226,7 +2273,7 @@
 </tr>
 <tr>
 <td>Known limits</td>
-<td>Describes; does not explain causes.</td>
+<td>Describes; does not explain causes. Small classes give wide intervals; no hypothesis tests on subgroups.</td>
 </tr>
 </tbody>
 </table>

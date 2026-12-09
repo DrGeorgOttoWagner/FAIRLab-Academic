@@ -55,8 +55,8 @@
 <ellipse cx="1218" cy="1800" rx="570" ry="88" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
 <text x="1002.3" y="1811.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Inspect Market Reaction</text>
 <ellipse cx="1218" cy="2000" rx="570" ry="88" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
-<text x="967.9" y="1987.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">View academic presentation</text>
-<text x="1121.3" y="2036" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">(read-only)</text>
+<text x="931.2" y="1987.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Evaluate: published results, own</text>
+<text x="886.8" y="2036" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">deterministic runs, own-text inference</text>
 <line x1="277" y1="180" x2="648" y2="200" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linecap="butt"/>
 <line x1="277" y1="580" x2="648" y2="400" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linecap="butt"/>
 <line x1="277" y1="580" x2="648" y2="600" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linecap="butt"/>
@@ -82,16 +82,17 @@
 <text x="2094.1" y="1268" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«external»</text>
 <text x="2043.1" y="1322.5" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">External LLM</text>
 <text x="2103.2" y="1378.6" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">runtime</text>
-<text x="2090.8" y="1437" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">(DEV only)</text>
+<text x="2073.0" y="1437" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">(Owner only)</text>
 <line x1="1995" y1="1287.4" x2="1788" y2="1000" fill="none" stroke="#2b2b2b" stroke-width="2.8" stroke-linecap="butt"/>
-<polygon points="1985,1557.8 2360,1557.8 2390,1587.8 2390,1988.2 1985,1988.2" fill="#ffffff" stroke="#2b2b2b" stroke-width="2.2" stroke-linejoin="miter"/>
+<polygon points="1985,1557.8 2360,1557.8 2390,1587.8 2390,2037 1985,2037" fill="#ffffff" stroke="#2b2b2b" stroke-width="2.2" stroke-linejoin="miter"/>
 <polyline points="2360,1557.8 2360,1587.8 2390,1587.8" fill="none" stroke="#2b2b2b" stroke-width="2.2" stroke-linejoin="miter"/>
 <text x="2005" y="1615.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Researcher: views</text>
 <text x="2005" y="1664.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">and deterministic</text>
 <text x="2005" y="1713.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">runs only.</text>
 <text x="2005" y="1762.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">LLM-based</text>
 <text x="2005" y="1811" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">execution: owner</text>
-<text x="2005" y="1859.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">account, DEV only.</text>
-<text x="2005" y="1908.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Evaluator: read-only</text>
-<text x="2005" y="1957.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">academic views.</text>
+<text x="2005" y="1859.8" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">account; PROD via</text>
+<text x="2005" y="1908.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Owner AI Worker.</text>
+<text x="2005" y="1957.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Evaluator: own</text>
+<text x="2005" y="2006.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">deterministic runs.</text>
 </svg>

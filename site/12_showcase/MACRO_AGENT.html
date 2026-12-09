@@ -785,6 +785,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../11_methods/END_TO_END_PIPELINE.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    End-to-end pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../11_methods/METHOD_A.html" class="md-nav__link">
         
   
@@ -2194,12 +2222,29 @@
 
 
 <h1 id="macro-agent">Macro Agent<a class="headerlink" href="#macro-agent" title="Permanent link">&para;</a></h1>
-<p><a href="../assets/screenshots/macro_agent.png"><img alt="Macro Agent: policy tone from official texts" src="../assets/screenshots/macro_agent.png" /></a></p>
-<p><em>Macro Agent: policy tone from official texts. Screenshot by the Owner, 2026-12-03. Preview from the rehearsal build <code>7a0a7ab-plus-e680ad9-llm</code>, not the accepted release. Shown in full, unedited.</em></p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_05-02_macro_release_list_detailed_evidence_uncertainty.jpg"><img alt="Macro Agent: release list, detailed evidence, confidence and uncertainty" src="../assets/screenshots/r1/FAIRLab_R1.0_05-02_macro_release_list_detailed_evidence_uncertainty.jpg" /></a></p>
+<p><em>Macro Agent: macro releases on the chart, latest analysis with detailed evidence, confidence and limitations. Owner view. Screenshot on Academic PROD, FAIRLab Release 1.0 (<code>2abed49</code>), 2026-12-09. Shown in full, unedited.</em></p>
 <p><strong>What you see</strong></p>
 <ul>
-<li>Left: policy tone</li>
-<li>Right: no real LLM-based analysis stored yet</li>
+<li>Macro releases: released (on the chart) and scheduled, not yet observed</li>
+<li>Main conclusion: rule-based policy tone hawkish, guidance none, news-based (no official macroeconomic data)</li>
+<li>Detailed evidence: lexicon score, internal uncertainty (rule checks), data surprises unavailable, affected markets</li>
+<li>Why no official Fed text was used: no FOMC statement or minutes in the 14 days before the analysis; the latest known policy context is shown for orientation only</li>
+<li>Heuristic confidence and limitations</li>
+</ul>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_05-01_macro_identity_analysis_chart_release_markers.jpg"><img alt="Macro Agent: identity, analysis and chart with release markers" src="../assets/screenshots/r1/FAIRLab_R1.0_05-01_macro_identity_analysis_chart_release_markers.jpg" /></a></p>
+<p><em>Identity and status, deterministic analysis (Hawkish) and the chart with FOMC, CPI, PPI and EMP release markers. No LLM-based analysis of this agent is stored. Owner view.</em></p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_05-04_macro_economic_calendar_this_week_methodology.jpg"><img alt="Macro Agent: Economic Calendar and methodology" src="../assets/screenshots/r1/FAIRLab_R1.0_05-04_macro_economic_calendar_this_week_methodology.jpg" /></a></p>
+<p><em>Economic Calendar for this week, then the scientific methodology and agent responsibilities. Owner view.</em></p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_05-05_macro_published_evidence_limitations.jpg"><img alt="Macro Agent: published evidence and limitations" src="../assets/screenshots/r1/FAIRLab_R1.0_05-05_macro_published_evidence_limitations.jpg" /></a></p>
+<p><em>Approved aggregate information, approved historical results, the EXP-02 macro-release sensitivity view, publication status and limitations. Owner view.</em></p>
+<p><strong>Release markers.</strong> The chart marks FOMC decisions, CPI, PPI and the Employment Situation (EMP). BLS schedule data are available from November 2026. Markers use the official scheduled time; the sources state no observed publication time. Scheduled events are never treated as observed.</p>
+<p><strong>Confidence and uncertainty.</strong> Heuristic confidence and internal uncertainty are coarse rule-based levels: confidence follows the number of lexicon and data-surprise signals and the internal consistency checks. They are not calibrated probabilities, and they are not adjusted for a news-only basis. This is an accepted limitation of R1.0.</p>
+<p><strong>Owner and Academic Evaluator</strong></p>
+<ul>
+<li>Both roles use the same page: the operational analysis first, then <strong>Scientific methodology and published evidence</strong> (official, read-only).</li>
+<li>The Academic Evaluator can run this agent deterministically. The run is stored as the Evaluator's personal run, separate from other users and from the published results.</li>
+<li>LLM-based analysis is Owner only, started by hand through the isolated Owner AI Worker. It is never available to the Evaluator; Bring Your Own AI is switched off.</li>
 </ul>
 <table>
 <thead>
@@ -2211,23 +2256,23 @@
 <tbody>
 <tr>
 <td>Purpose</td>
-<td>Reads official central-bank texts.</td>
+<td>Reads official central-bank texts and the release calendar.</td>
 </tr>
 <tr>
 <td>Functions</td>
-<td>FOMC statements and minutes, release calendar.</td>
+<td>FOMC statements and minutes, release calendar, macro-release flags; news-based reading when no official text is available.</td>
 </tr>
 <tr>
 <td>Input</td>
-<td>Official texts, calendar</td>
+<td>Official texts, calendar, macro news</td>
 </tr>
 <tr>
 <td>Output</td>
-<td>Policy tone</td>
+<td>Policy tone, guidance</td>
 </tr>
 <tr>
 <td>Known limits</td>
-<td>Tone has no market direction.</td>
+<td>Tone has no market direction. Release values and consensus forecasts are not shown, because no authorised source provides them.</td>
 </tr>
 </tbody>
 </table>

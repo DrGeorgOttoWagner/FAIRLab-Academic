@@ -31,7 +31,9 @@
 <text x="2087.3" y="91.8" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#555555">«external»</text>
 <text x="2091.3" y="151.2" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">External</text>
 <text x="2040" y="212.2" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">LLM runtime</text>
-<text x="2098.3" y="275.5" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">DEV only</text>
+<text x="2072.6" y="275.5" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">Owner only;</text>
+<text x="2092.2" y="329.2" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">PROD via</text>
+<text x="2042.1" y="382.9" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">isolated worker</text>
 <rect x="40" y="489.7" width="805" height="440.7" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
 <text x="309.2" y="551.5" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#555555">«component»</text>
 <text x="164.6" y="610.9" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">Research Subsystem &amp;</text>
@@ -54,7 +56,7 @@
 <text x="1447.5" y="727.9" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">•</text>
 <text x="1475.1" y="727.9" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">Market Analyst</text>
 <rect x="940" y="755.8" width="985" height="154.7" fill="#ece3cf" stroke="#2b2b2b" stroke-width="3"/>
-<text x="1058.3" y="817.6" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#555555">«reused FTA» used by Market Analyst</text>
+<text x="1076.7" y="817.6" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#555555">«prior work» used by Market Analyst</text>
 <text x="1122.7" y="876.9" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">Technical-analysis engine</text>
 <rect x="2020" y="489.7" width="340" height="440.7" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
 <text x="2056.7" y="551.5" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#555555">«component»</text>
@@ -67,14 +69,14 @@
 <text x="151.6" y="1126.6" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">News Acquisition</text>
 <text x="80" y="1189.9" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">RSS/Atom, GDELT adapters</text>
 <rect x="60" y="1217.8" width="600" height="215.7" fill="#ece3cf" stroke="#2b2b2b" stroke-width="3"/>
-<text x="220.6" y="1279.6" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#555555">«reused FTA»</text>
+<text x="239.0" y="1279.6" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#555555">«prior work»</text>
 <text x="90.5" y="1339" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">News event model and</text>
 <text x="133.6" y="1400" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">deduplication base</text>
 <rect x="760" y="1005.4" width="1160" height="448" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
 <text x="1206.7" y="1067.2" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#555555">«component»</text>
 <text x="1081.5" y="1126.6" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">Classification Service</text>
 <rect x="780" y="1156.1" width="361.3" height="277.4" fill="#ece3cf" stroke="#2b2b2b" stroke-width="3"/>
-<text x="821.3" y="1213.9" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#555555">«reused FTA»</text>
+<text x="839.7" y="1213.9" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#555555">«prior work»</text>
 <text x="846.8" y="1273.3" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#1a1a1a">Method A</text>
 <text x="856.7" y="1336.6" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">rule-based</text>
 <rect x="1159.3" y="1156.1" width="361.3" height="277.4" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
@@ -116,7 +118,7 @@
 <rect x="40" y="1510.8" width="64" height="37.4" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="2.4"/>
 <text x="122" y="1545.3" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">FAIRLab-specific</text>
 <rect x="527" y="1510.8" width="64" height="37.4" fill="#ece3cf" stroke="#2b2b2b" stroke-width="2.4"/>
-<text x="609" y="1545.3" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">«reused FTA»</text>
+<text x="609" y="1545.3" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">«prior work»</text>
 <rect x="957.8" y="1510.8" width="64" height="37.4" fill="#ffffff" stroke="#2b2b2b" stroke-width="2.4" stroke-dasharray="10 7"/>
 <text x="1039.8" y="1545.3" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#1a1a1a">external</text>
 <polyline points="1266.3,1529.9 1330.3,1529.9" fill="none" stroke="#2b2b2b" stroke-width="2.6" stroke-dasharray="10 7" stroke-linejoin="miter"/>

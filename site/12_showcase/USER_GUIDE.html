@@ -785,6 +785,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../11_methods/END_TO_END_PIPELINE.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    End-to-end pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../11_methods/METHOD_A.html" class="md-nav__link">
         
   
@@ -1662,10 +1690,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#5-who-may-do-what" class="md-nav__link">
+  <a href="#5-investigate-the-market-reaction" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5. Who may do what
+        5. Investigate the market reaction
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-who-may-do-what" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Who may do what
       
     </span>
   </a>
@@ -2321,10 +2360,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#5-who-may-do-what" class="md-nav__link">
+  <a href="#5-investigate-the-market-reaction" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5. Who may do what
+        5. Investigate the market reaction
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-who-may-do-what" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Who may do what
       
     </span>
   </a>
@@ -2350,9 +2400,10 @@
 
 <h1 id="illustrated-user-guide">Illustrated user guide<a class="headerlink" href="#illustrated-user-guide" title="Permanent link">&para;</a></h1>
 <p>Everything shown is research output. Nothing is investment advice.</p>
+<p><em>All screenshots: Owner view on Academic PROD, FAIRLab Release 1.0 (<code>2abed49</code>), 2026-12-09, unmodified. The Academic Evaluator uses the same pages without LLM-based analysis; see <a href="#6-who-may-do-what">6. Who may do what</a>.</em></p>
 <h2 id="1-start-on-the-overview">1. Start on the Overview<a class="headerlink" href="#1-start-on-the-overview" title="Permanent link">&para;</a></h2>
-<p><a href="../assets/screenshots/overview.png"><img alt="Overview" src="../assets/screenshots/overview.png" /></a></p>
-<p><em>Overview. Screenshot by the Owner, 2026-12-03; preview from the rehearsal build <code>7a0a7ab-plus-e680ad9-llm</code>, not the accepted release.</em></p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_01-01_overview_live_market_5m_top.jpg"><img alt="Overview: live market on 5m, timeframe buttons" src="../assets/screenshots/r1/FAIRLab_R1.0_01-01_overview_live_market_5m_top.jpg" /></a></p>
+<p><em>Overview, live market on 5m. Choose the timeframe with the buttons 1m to 1W. Owner view.</em></p>
 <table>
 <thead>
 <tr>
@@ -2375,7 +2426,7 @@
 </tr>
 <tr>
 <td>Markers on the chart</td>
-<td>Research events and assessments</td>
+<td>Research events, assessments and macro releases</td>
 </tr>
 <tr>
 <td>Volume, RSI</td>
@@ -2384,20 +2435,24 @@
 </tbody>
 </table>
 <p><strong>Changing the timeframe</strong> starts a new analysis only if a candle of that timeframe has closed since the last one. A finished result keeps its own timeframe.</p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_01-04_overview_indicators_display_panel.jpg"><img alt="Overview: indicators panel, display only" src="../assets/screenshots/r1/FAIRLab_R1.0_01-04_overview_indicators_display_panel.jpg" /></a></p>
+<p><em>Indicators (display only): overlays and panels such as EMA, support and resistance, Fibonacci, MACD, ATR and ADX. Hiding an indicator changes neither the calculation nor the evidence. Owner view.</em></p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_01-05_overview_marker_detail_market_analyst.jpg"><img alt="Overview: marker detail of the latest stored direction" src="../assets/screenshots/r1/FAIRLab_R1.0_01-05_overview_marker_detail_market_analyst.jpg" /></a></p>
+<p><em>"Open the latest stored direction" opens the marker detail: findings per timeframe, ATR as value and % of price, limitations. Owner view.</em></p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_01-09_overview_historical_analysis_selected_news_event.jpg"><img alt="Overview: historical analysis by date and news event" src="../assets/screenshots/r1/FAIRLab_R1.0_01-09_overview_historical_analysis_selected_news_event.jpg" /></a></p>
+<p><em>Historical Analysis: enter a date and time, or step with Previous news / Next news; Market Reaction analysis opens the measured windows. Owner view.</em></p>
 <h2 id="2-run-the-team">2. Run the team<a class="headerlink" href="#2-run-the-team" title="Permanent link">&para;</a></h2>
-<p><a href="../assets/screenshots/orchestrator.png"><img alt="Central AI Orchestrator" src="../assets/screenshots/orchestrator.png" /></a></p>
-<p><em>Central AI Orchestrator. Screenshot by the Owner, 2026-12-03; preview from the rehearsal build <code>7a0a7ab-plus-e680ad9-llm</code>, not the accepted release.</em></p>
 <ol>
 <li>Open <strong>AI Orchestration</strong>.</li>
 <li>Choose the timeframe of the next run.</li>
 <li>Press <strong>Run all agents</strong>.</li>
-<li>Read the <strong>left</strong> box first: it comes from fixed rules and decides.</li>
-<li>The <strong>right</strong> box, if present, is an LLM reading. It decides nothing. The page says when it is older.</li>
+<li>Read the <strong>left</strong> box first: it comes from fixed, versioned rules and decides (D-194).</li>
+<li>The <strong>right</strong> box, if present, is an LLM reading from a manual Owner run. It explains and decides nothing. The page says when it is older.</li>
 </ol>
-<p>If the rules have too little evidence, or the direction rule is switched off, the Orchestrator <strong>abstains</strong>.</p>
+<p>If the rules have too little evidence, the Orchestrator <strong>abstains</strong>. Runs recorded before the deterministic policy keep their original state ("abstained, policy pending").</p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_02-03_orchestrator_activity_center_latest_run.jpg"><img alt="Central AI Orchestrator: Agent Activity Center for the latest run" src="../assets/screenshots/r1/FAIRLab_R1.0_02-03_orchestrator_activity_center_latest_run.jpg" /></a></p>
+<p><em>Agent Activity Center for the latest run: progress and duration per agent, execution timeline and agent detail. Owner view.</em></p>
 <h2 id="3-read-one-agent">3. Read one agent<a class="headerlink" href="#3-read-one-agent" title="Permanent link">&para;</a></h2>
-<p><a href="../assets/screenshots/market_analyst_agent.png"><img alt="Market Analyst Agent" src="../assets/screenshots/market_analyst_agent.png" /></a></p>
-<p><em>Market Analyst Agent. Screenshot by the Owner, 2026-12-03; preview from the rehearsal build <code>7a0a7ab-plus-e680ad9-llm</code>, not the accepted release.</em></p>
 <table>
 <thead>
 <tr>
@@ -2420,7 +2475,7 @@
 </tr>
 <tr>
 <td>Shown result</td>
-<td>Team run or single run</td>
+<td>Latest team run or latest individual run</td>
 </tr>
 <tr>
 <td>Run agent now</td>
@@ -2428,9 +2483,14 @@
 </tr>
 </tbody>
 </table>
+<p>Below the operational analysis, each agent page has a section <strong>Scientific methodology and published evidence</strong> (official, read-only).</p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_03-04_news_agent_chart_historical_dataset_events.jpg"><img alt="News Agent: chart with the historical dataset events" src="../assets/screenshots/r1/FAIRLab_R1.0_03-04_news_agent_chart_historical_dataset_events.jpg" /></a></p>
+<p><em>News Agent: switch the chart to the historical dataset (274 events) and pick an event from the list. Owner view.</em></p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_03-05_news_agent_dataset_event_detail_dialog.jpg"><img alt="News Agent: detail dialog of a dataset event" src="../assets/screenshots/r1/FAIRLab_R1.0_03-05_news_agent_dataset_event_detail_dialog.jpg" /></a></p>
+<p><em>Inspect opens the event: first-observed time, rights basis, sentiment assessment and observed market reaction. Owner view.</em></p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_05-04_macro_economic_calendar_this_week_methodology.jpg"><img alt="Macro Agent: Economic Calendar" src="../assets/screenshots/r1/FAIRLab_R1.0_05-04_macro_economic_calendar_this_week_methodology.jpg" /></a></p>
+<p><em>Macro Agent, Economic Calendar: filter by day, impact, country and category; countdown and risk window per release. Owner view.</em></p>
 <h2 id="4-look-at-the-research">4. Look at the research<a class="headerlink" href="#4-look-at-the-research" title="Permanent link">&para;</a></h2>
-<p><a href="../assets/screenshots/ai_research_lab.png"><img alt="AI Research Lab, Benchmark" src="../assets/screenshots/ai_research_lab.png" /></a></p>
-<p><em>AI Research Lab, Benchmark. Screenshot by the Owner, 2026-12-03; preview from the rehearsal build <code>7a0a7ab-plus-e680ad9-llm</code>, not the accepted release.</em></p>
 <table>
 <thead>
 <tr>
@@ -2441,7 +2501,7 @@
 <tbody>
 <tr>
 <td>Live Classification</td>
-<td>Current headlines read by Methods A, B and C</td>
+<td>Current headlines read by Methods A, B and C; classify your own headline</td>
 </tr>
 <tr>
 <td>Datasets</td>
@@ -2453,7 +2513,7 @@
 </tr>
 <tr>
 <td>Benchmark</td>
-<td>EXP-01</td>
+<td>EXP-01 on SEntFiN E1 and E2</td>
 </tr>
 <tr>
 <td>Experiments</td>
@@ -2465,7 +2525,20 @@
 </tr>
 </tbody>
 </table>
-<h2 id="5-who-may-do-what">5. Who may do what<a class="headerlink" href="#5-who-may-do-what" title="Permanent link">&para;</a></h2>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_07-02_live_classification_table_classify_own_headline.jpg"><img alt="AI Research Lab: classify your own headline" src="../assets/screenshots/r1/FAIRLab_R1.0_07-02_live_classification_table_classify_own_headline.jpg" /></a></p>
+<p><em>Classify your own headline: up to 20 headlines, one per line. Uses the operational models activated for live use, not official results; nothing is stored. Owner view.</em></p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_07-12_benchmark_exp01_e2_sensitivity.jpg"><img alt="AI Research Lab: Benchmark with the population switched to E2" src="../assets/screenshots/r1/FAIRLab_R1.0_07-12_benchmark_exp01_e2_sensitivity.jpg" /></a></p>
+<p><em>Benchmark: switch the evaluation population to SEntFiN E2 (sensitivity, n = 1,588). Owner view.</em></p>
+<h2 id="5-investigate-the-market-reaction">5. Investigate the market reaction<a class="headerlink" href="#5-investigate-the-market-reaction" title="Permanent link">&para;</a></h2>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_08-03_market_reaction_method_a_highlighted.jpg"><img alt="Market Reaction: highlight a method" src="../assets/screenshots/r1/FAIRLab_R1.0_08-03_market_reaction_method_a_highlighted.jpg" /></a></p>
+<p><em>Highlight a method: Methods A, B and C stay side by side; the selection highlights one and colours the news markers on the Overview. Owner view.</em></p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_08-06_market_reaction_price_report_exclusion_60min.jpg"><img alt="Market Reaction: price-report exclusion at 60 minutes" src="../assets/screenshots/r1/FAIRLab_R1.0_08-06_market_reaction_price_report_exclusion_60min.jpg" /></a></p>
+<p><em>Exclude price-report headlines from the positive and negative classes (60 min); the neutral and unclassified groups stay unchanged. Owner view.</em></p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_08-08_market_reaction_base_rates_historical_events.jpg"><img alt="Market Reaction: historical news events" src="../assets/screenshots/r1/FAIRLab_R1.0_08-08_market_reaction_base_rates_historical_events.jpg" /></a></p>
+<p><em>Historical news events: filter by period, window, sentiment, expected impact, Fear &amp; Greed and quality flag; export CSV with the reproducibility manifest. Owner view.</em></p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_08-13_market_reaction_event_level_inspection_dialog.jpg"><img alt="Market Reaction: event-level inspection" src="../assets/screenshots/r1/FAIRLab_R1.0_08-13_market_reaction_event_level_inspection_dialog.jpg" /></a></p>
+<p><em>Inspect opens one event with its observed market reaction per window. Owner view; the EXT-01 column is supplementary research.</em></p>
+<h2 id="6-who-may-do-what">6. Who may do what<a class="headerlink" href="#6-who-may-do-what" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
@@ -2479,7 +2552,7 @@
 <tr>
 <td>Owner</td>
 <td>Yes</td>
-<td>Yes, by hand, on DEV</td>
+<td>Yes, started by hand, through the isolated Owner AI Worker</td>
 <td>Yes</td>
 </tr>
 <tr>
@@ -2496,18 +2569,19 @@
 </tr>
 <tr>
 <td>Academic Evaluator</td>
-<td>No</td>
+<td>Own deterministic agent and team runs; published results; inference on own texts</td>
 <td>No</td>
 <td>No</td>
 </tr>
 <tr>
 <td>Academic User</td>
-<td><strong>Planned</strong></td>
-<td>Own key <strong>planned</strong></td>
-<td>No</td>
+<td>Role defined; not used in the evaluation instance</td>
+<td>n/a</td>
+<td>n/a</td>
 </tr>
 </tbody>
 </table>
+<p>The Owner's private AI resources are used on Academic PROD only through the Owner AI Worker, and only for manual runs started by the Owner. Scheduled and event-driven runs never use it. The Academic Evaluator never uses it, and Bring Your Own AI is switched off.</p>
 <p>See also <a href="ACADEMIC_ACCESS.html">Academic access</a> and <a href="../02_requirements/USE_CASES.html">Use cases</a>.</p>
 
 

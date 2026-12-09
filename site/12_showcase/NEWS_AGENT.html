@@ -785,6 +785,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../11_methods/END_TO_END_PIPELINE.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    End-to-end pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../11_methods/METHOD_A.html" class="md-nav__link">
         
   
@@ -2194,13 +2222,29 @@
 
 
 <h1 id="news-agent">News Agent<a class="headerlink" href="#news-agent" title="Permanent link">&para;</a></h1>
-<p><a href="../assets/screenshots/news_agent.png"><img alt="News Agent: status and the two analyses side by side" src="../assets/screenshots/news_agent.png" /></a></p>
-<p><em>News Agent: status and the two analyses side by side. Screenshot by the Owner, 2026-12-03. Preview from the rehearsal build <code>7a0a7ab-plus-e680ad9-llm</code>, not the accepted release. Shown in full, unedited.</em></p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_03-02_news_agent_identity_deterministic_and_llm_analysis.jpg"><img alt="News Agent: identity and status, deterministic and LLM-based analysis" src="../assets/screenshots/r1/FAIRLab_R1.0_03-02_news_agent_identity_deterministic_and_llm_analysis.jpg" /></a></p>
+<p><em>News Agent: identity and status, deterministic analysis (left) and LLM-based analysis (right). Owner view. Screenshot on Academic PROD, FAIRLab Release 1.0 (<code>2abed49</code>), 2026-12-09. Shown in full, unedited.</em></p>
 <p><strong>What you see</strong></p>
 <ul>
-<li>Status, mode and timeframe of the shown result</li>
-<li>Left: counts and categories, no impact judgement</li>
-<li>Right: LLM-based reading of one official press item</li>
+<li>Status, execution mode, timeframe and shown result (latest team run or latest individual run); <strong>Run agent now</strong></li>
+<li>Left: counts and categories (134 stories from 200 items); no impact judgement</li>
+<li>Right: an older LLM-based reading of one official SEC press item from a manual Owner run; not comparable with the deterministic baseline, no decision authority</li>
+<li>Below: the chart with live news or the historical research dataset</li>
+</ul>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_03-04_news_agent_chart_historical_dataset_events.jpg"><img alt="News Agent: chart with the historical dataset events" src="../assets/screenshots/r1/FAIRLab_R1.0_03-04_news_agent_chart_historical_dataset_events.jpg" /></a></p>
+<p><em>Chart with the 274 events of the FAIRLab BTC News Dataset; marker colour is the expected market impact of the rule model. Owner view.</em></p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_03-05_news_agent_dataset_event_detail_dialog.jpg"><img alt="News Agent: detail dialog of a dataset event" src="../assets/screenshots/r1/FAIRLab_R1.0_03-05_news_agent_dataset_event_detail_dialog.jpg" /></a></p>
+<p><em>Detail dialog of one dataset event: first-observed time, rights basis, sentiment assessment and the observed market reaction per window. Owner view.</em></p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_03-08_news_agent_sources_and_scientific_methodology.jpg"><img alt="News Agent: enabled sources and scientific methodology" src="../assets/screenshots/r1/FAIRLab_R1.0_03-08_news_agent_sources_and_scientific_methodology.jpg" /></a></p>
+<p><em>End of the live news table with the enabled sources, then "Scientific methodology and published evidence": methodology, agent responsibilities, evidence counts and coverage. Owner view.</em></p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_03-09_news_agent_published_evidence_and_limitations.jpg"><img alt="News Agent: published evidence and limitations" src="../assets/screenshots/r1/FAIRLab_R1.0_03-09_news_agent_published_evidence_and_limitations.jpg" /></a></p>
+<p><em>Categories, approved historical results, approved experimental evidence, publication status and limitations. Owner view.</em></p>
+<p><strong>Sources.</strong> 23 enabled providers: 17 publisher RSS feeds; Federal Reserve, ECB, SEC and GOV.UK; Google News and GDELT. Every item names its original publisher. Not every source contributes items at every time.</p>
+<p><strong>Owner and Academic Evaluator</strong></p>
+<ul>
+<li>Both roles use the same page: the operational analysis first, then <strong>Scientific methodology and published evidence</strong> (official, read-only).</li>
+<li>The Academic Evaluator can run this agent deterministically. The run is stored as the Evaluator's personal run, separate from other users and from the published results.</li>
+<li>LLM-based analysis is Owner only, started by hand through the isolated Owner AI Worker. It is never available to the Evaluator; Bring Your Own AI is switched off.</li>
 </ul>
 <table>
 <thead>
@@ -2216,7 +2260,7 @@
 </tr>
 <tr>
 <td>Functions</td>
-<td>Relevance, themes, story clusters, coverage gaps.</td>
+<td>Relevance, themes, story clusters, coverage gaps; live news and the frozen research dataset on the chart.</td>
 </tr>
 <tr>
 <td>Input</td>
@@ -2228,7 +2272,7 @@
 </tr>
 <tr>
 <td>Known limits</td>
-<td>Gives no market direction. Headlines are not checked for truth.</td>
+<td>Gives no market direction. Headlines are not checked for truth. Article texts are not reproduced.</td>
 </tr>
 </tbody>
 </table>

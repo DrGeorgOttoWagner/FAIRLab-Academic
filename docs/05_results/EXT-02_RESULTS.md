@@ -5,8 +5,9 @@ Sources: [X] (supplementary tables; verified record); [R] §6 (binding rule chai
 | Item | Value |
 |---|---|
 | Status | **Supplementary, illustrative case studies outside the official experiment.** Specified after the official protocol (D-110); authorised for execution (D-128) in a pinned, previously qualified image (D-129); six cases illustrate and do not generalise |
+| Publication | Executed and independently verified. Supplementary research, documented here in FAIRLab-Academic; the detailed results are **not published in the Academic Evaluator application**, where the Owner retains authorised access (publication policy OD-P5, 2026-12-08) |
 | Record | EXT-02 record `f91590d0…` on the SCIENTIFIC run `c366c5de…` |
-| Verification | The complete technical section was reproduced byte-equal with the original FinTechAdvisor engines and with an independent re-implementation of the indicators (golden parity, 271 checks, 0 failures); case selection and rule were recomputed; a point-in-time mutation test confirmed that future bars do not change the snapshot [X-L §2; R §6.1] |
+| Verification | The complete technical section was reproduced byte-equal with the original prior-work engines and with an independent re-implementation of the indicators (golden parity, 271 checks, 0 failures); case selection and rule were recomputed; a point-in-time mutation test confirmed that future bars do not change the snapshot [X-L §2; R §6.1] |
 | Content restrictions | No headline or article content; per case only event id, event time and its type, method classes, technical context, rule outcome, observed reaction and data-quality limitations (D-129) |
 
 ## 1. Purpose
@@ -16,7 +17,7 @@ To illustrate whether the market's technical state at `t0` helps to read an appa
 ## 2. Selection and method
 
 - **Outcome-blind selection**, recorded on 2026-11-30 before any EXT-02 output: from the 274 events of the official SCIENTIFIC run, eligible events have all five windows complete and none of `CO_TIMED`, `OVERLAP_W` (60 min), `PRE_EVENT_NEWS` (60 min), `MACRO_RELEASE`, `COVERAGE_GAP`, `PRICE_REPORT`; strata are the Method A tone classes; the first two eligible events per stratum in (t0, item id) order are selected; never by return or agreement. The selected cases equal those expected in D-128.
-- **Technical state** from 1,000 closed candles per timeframe (daily, 4-hour, 1-hour) ending at or before `t0` (status OK in all six cases), computed by the unchanged FinTechAdvisor technical-analysis engines.
+- **Technical state** from 1,000 closed candles per timeframe (daily, 4-hour, 1-hour) ending at or before `t0` (status OK in all six cases), computed by the unchanged prior-work technical-analysis engines.
 
 ## 3. Rule chain (from the pinned implementation and the verified record; not modified or re-executed) [R §6.1]
 

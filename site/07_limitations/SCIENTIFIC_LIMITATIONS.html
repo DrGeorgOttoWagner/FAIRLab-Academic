@@ -892,6 +892,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../11_methods/END_TO_END_PIPELINE.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    End-to-end pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../11_methods/METHOD_A.html" class="md-nav__link">
         
   
@@ -2563,8 +2591,12 @@
 <h2 id="5-limitations-of-the-engineering-contribution">5. Limitations of the engineering contribution<a class="headerlink" href="#5-limitations-of-the-engineering-contribution" title="Permanent link">&para;</a></h2>
 <ul>
 <li>The multi-agent architecture, the integrated direction (D1–D6) and the LLM-based assessments are functionally verified but <strong>not scientifically evaluated</strong>; the integrated direction is an operational research heuristic, not a validated prediction or trading strategy (D-174; [R] §7).</li>
-<li>The external LLM provider basis rests on the owner's documented assessment of the published provider terms for private DEV use (D-179); open rights questions on publisher content remain unresolved, and the corresponding data classes stay denied (D-144, D-151).</li>
+<li>The external LLM provider basis rests on the owner's documented assessment of the published provider terms (D-179); in Release 1.0 the provider is used only in Owner-started runs, on Academic PROD through the isolated Owner AI Worker, never for the Academic Evaluator; Bring Your Own AI is switched off and was not tested; open rights questions on publisher content remain unresolved, and the corresponding data classes stay denied (D-144, D-151).</li>
 <li>Mixed evidence horizons, especially on the 1-minute and 5-minute timeframes, are a documented limitation of the integrated direction (D-174).</li>
+<li>The Macro Agent's confidence and uncertainty are coarse rule-based levels, not calibrated probabilities and not validated predictive performance, and they are not adjusted for a news-only basis.</li>
+<li>The live news-impact snapshot of the application is computed from the 400 most recent news items of all research targets and can count fewer items than an agent analysis (accepted for Release 1.0, FA-D2; improvement deferred to R2).</li>
+<li>Live classification and the agents use an operational Method B artefact that is distinct from the official experimental artefact, with bit-identical learned parameters; the official artefact is absent from the Academic PROD ML store (accepted for Release 1.0, FA-D1; <a href="../11_methods/METHOD_B.html">Method B</a>).</li>
+<li>Displayed percentages round half to even on exact ties, like the official tables (for example 10/32 = 31.25 % is shown as 31.2 %).</li>
 </ul>
 
 

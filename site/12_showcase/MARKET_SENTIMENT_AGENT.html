@@ -785,6 +785,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../11_methods/END_TO_END_PIPELINE.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    End-to-end pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../11_methods/METHOD_A.html" class="md-nav__link">
         
   
@@ -2194,13 +2222,49 @@
 
 
 <h1 id="market-sentiment-agent">Market Sentiment Agent<a class="headerlink" href="#market-sentiment-agent" title="Permanent link">&para;</a></h1>
-<p><a href="../assets/screenshots/market_sentiment_agent.png"><img alt="Market Sentiment Agent for Methods A, B and C" src="../assets/screenshots/market_sentiment_agent.png" /></a></p>
-<p><em>Market Sentiment Agent for Methods A, B and C. Screenshot by the Owner, 2026-12-03. Preview from the rehearsal build <code>7a0a7ab-plus-e680ad9-llm</code>, not the accepted release. Shown in full, unedited.</em></p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_04-02_market_sentiment_methods_abc_distributions_agreement.jpg"><img alt="Market Sentiment Agent: Methods A, B and C, label distributions and agreement" src="../assets/screenshots/r1/FAIRLab_R1.0_04-02_market_sentiment_methods_abc_distributions_agreement.jpg" /></a></p>
+<p><em>Market Sentiment Agent: latest analysis with Methods A, B and C, label distributions and agreement. Owner view. Screenshot on Academic PROD, FAIRLab Release 1.0 (<code>2abed49</code>), 2026-12-09. Shown in full, unedited.</em></p>
 <p><strong>What you see</strong></p>
 <ul>
-<li>Status, mode and timeframe</li>
-<li>Left: rule band and direction of the classifications</li>
-<li>Right: the LLM reports insufficient evidence</li>
+<li>Fear &amp; Greed as daily context on the chart, never plotted as a value per candle</li>
+<li>Main conclusion: methods disagree (2 of 3 agree); rule-based band Mixed (5.0 on 0 to 10)</li>
+<li>Counts per method (positive / neutral / negative) with coverage and balance; common-item population and agreement per item</li>
+<li>No method is preferred; scores are method-specific and uncalibrated</li>
+<li>Limitations, including: Method B is an exploratory-trained operational model, not an official result</li>
+</ul>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_04-01_market_sentiment_identity_deterministic_and_llm_analysis.jpg"><img alt="Market Sentiment Agent: identity, deterministic and LLM-based analysis" src="../assets/screenshots/r1/FAIRLab_R1.0_04-01_market_sentiment_identity_deterministic_and_llm_analysis.jpg" /></a></p>
+<p><em>Identity and status; deterministic analysis (Mixed) and an LLM-based analysis from a manual Owner run that disagrees with its deterministic baseline and has no decision authority. Owner view.</em></p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_04-03_market_sentiment_dimensions_fear_greed_news_impact.jpg"><img alt="Market Sentiment Agent: sentiment dimensions, Fear &amp; Greed and the news-impact aggregate" src="../assets/screenshots/r1/FAIRLab_R1.0_04-03_market_sentiment_dimensions_fear_greed_news_impact.jpg" /></a></p>
+<p><em>Label distribution per method, sentiment dimensions, Crypto Fear &amp; Greed and the live news-impact aggregate. Owner view.</em></p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_04-04_market_sentiment_methodology_approved_aggregates.jpg"><img alt="Market Sentiment Agent: methodology and approved aggregates" src="../assets/screenshots/r1/FAIRLab_R1.0_04-04_market_sentiment_methodology_approved_aggregates.jpg" /></a></p>
+<p><em>Scientific methodology, agent responsibilities, approved aggregate information and the EXP-01 benchmark values. Owner view.</em></p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_04-05_market_sentiment_published_evidence_limitations.jpg"><img alt="Market Sentiment Agent: published evidence and limitations" src="../assets/screenshots/r1/FAIRLab_R1.0_04-05_market_sentiment_published_evidence_limitations.jpg" /></a></p>
+<p><em>Approved historical results, approved experimental evidence, publication status and limitations. Owner view.</em></p>
+<p><strong>Two populations, two time frames</strong></p>
+<table>
+<thead>
+<tr>
+<th>Figure</th>
+<th>Population</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rule-based aggregate of the agent's analysis</td>
+<td>Stories in the 24 h before the analysis time; syndicated copies are grouped into one story</td>
+</tr>
+<tr>
+<td>Live news-impact snapshot (Market Sentiment panel)</td>
+<td>The last 24 h up to now, computed from the 400 most recent news items of all research targets; it can count fewer items than an agent analysis</td>
+</tr>
+</tbody>
+</table>
+<p>The 400-item limit of the live snapshot is an accepted limitation of R1.0 (FA-D2); its improvement is deferred to R2.</p>
+<p><strong>Owner and Academic Evaluator</strong></p>
+<ul>
+<li>Both roles use the same page: the operational analysis first, then <strong>Scientific methodology and published evidence</strong> (official, read-only).</li>
+<li>The Academic Evaluator can run this agent deterministically. The run is stored as the Evaluator's personal run, separate from other users and from the published results.</li>
+<li>LLM-based analysis is Owner only, started by hand through the isolated Owner AI Worker. It is never available to the Evaluator; Bring Your Own AI is switched off.</li>
 </ul>
 <table>
 <thead>
@@ -2228,7 +2292,7 @@
 </tr>
 <tr>
 <td>Known limits</td>
-<td>No method is preferred. Live results are not official evidence.</td>
+<td>No method is preferred. Live results are not official evidence. Linguistic tone is not a market forecast.</td>
 </tr>
 </tbody>
 </table>

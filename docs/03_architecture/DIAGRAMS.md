@@ -1,6 +1,6 @@
 # Architecture diagrams
 
-Own illustrations. Academic PROD is **planned and not deployed**.
+Own illustrations. Academic PROD is operational with FAIRLab Release 1.0 (commit `2abed49`); DEV runs the same commit. On Academic PROD, LLM-based assessments are Owner only and run through the isolated Owner AI Worker; they are never available to the Academic Evaluator.
 
 ## Simplified views
 
@@ -18,9 +18,9 @@ Own illustrations. Academic PROD is **planned and not deployed**.
 
 ## Detailed UML views
 
-### System architecture, overview; reused FinTechAdvisor components are marked
+### System architecture, overview; reused prior-work components are marked
 
-[![System architecture, overview; reused FinTechAdvisor components are marked](diagrams/uml_component_overview.svg)](diagrams/uml_component_overview.svg)
+[![System architecture, overview; reused prior-work components are marked](diagrams/uml_component_overview.svg)](diagrams/uml_component_overview.svg)
 
 [Open full size (SVG)](diagrams/uml_component_overview.svg)
 
@@ -36,9 +36,9 @@ Own illustrations. Academic PROD is **planned and not deployed**.
 
 [Open full size (SVG)](diagrams/system_context.svg)
 
-### Use cases and roles (R1 roles; the Academic User role is planned and not shown)
+### Use cases and roles (R1 roles; the Academic User role is defined but not used in the evaluation instance, and not shown)
 
-[![Use cases and roles (R1 roles; the Academic User role is planned and not shown)](diagrams/uml_use_case.svg)](diagrams/uml_use_case.svg)
+[![Use cases and roles (R1 roles; the Academic User role is defined but not used in the evaluation instance, and not shown)](diagrams/uml_use_case.svg)](diagrams/uml_use_case.svg)
 
 [Open full size (SVG)](diagrams/uml_use_case.svg)
 
@@ -54,9 +54,9 @@ Own illustrations. Academic PROD is **planned and not deployed**.
 
 [Open full size (SVG)](diagrams/uml_sequence_orchestration.svg)
 
-### Deployment overview: DEV implemented, Academic PROD planned
+### Deployment overview: DEV and Academic PROD (Release 1.0)
 
-[![Deployment overview: DEV implemented, Academic PROD planned](diagrams/uml_deployment_overview.svg)](diagrams/uml_deployment_overview.svg)
+[![Deployment overview: DEV and Academic PROD (Release 1.0)](diagrams/uml_deployment_overview.svg)](diagrams/uml_deployment_overview.svg)
 
 [Open full size (SVG)](diagrams/uml_deployment_overview.svg)
 

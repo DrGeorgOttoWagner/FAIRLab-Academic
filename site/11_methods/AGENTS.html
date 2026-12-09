@@ -790,6 +790,34 @@
   
   
     <li class="md-nav__item">
+      <a href="END_TO_END_PIPELINE.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    End-to-end pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="METHOD_A.html" class="md-nav__link">
         
   
@@ -949,6 +977,28 @@
     <span class="md-ellipsis">
       
         Optional LLM assessment
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#deterministic-decision-authority-d-194" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Deterministic decision authority (D-194)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#confidence-of-the-macro-agent" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Confidence of the Macro Agent
       
     </span>
   </a>
@@ -2277,6 +2327,28 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#deterministic-decision-authority-d-194" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Deterministic decision authority (D-194)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#confidence-of-the-macro-agent" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Confidence of the Macro Agent
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#what-was-not-tested" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2340,7 +2412,7 @@
 <td>Market Analyst Agent</td>
 <td>Closed candles, up to three timeframes</td>
 <td>Technical direction</td>
-<td>Uses engines reused from FinTechAdvisor</td>
+<td>Uses engines reused from the author's prior work</td>
 </tr>
 </tbody>
 </table>
@@ -2389,7 +2461,11 @@
 </table>
 <p>Fear &amp; Greed and macro tone are context only.</p>
 <h2 id="optional-llm-assessment">Optional LLM assessment<a class="headerlink" href="#optional-llm-assessment" title="Permanent link">&para;</a></h2>
-<p>An external language model can add its own reading. It is started by hand, by the owner account only, on DEV. It sees only released data, has no decision authority and changes nothing. Scheduled and event-driven runs never use it.</p>
+<p>An external language model can add its own reading. It is started by hand, by the Owner only; on Academic PROD it runs through an isolated Owner AI Worker (own credential store, signed requests, budgets, own log). It sees only released data, has no decision authority and changes nothing. Scheduled and event-driven runs never use it. The Academic Evaluator can never use the Owner's private AI resources; Bring Your Own AI is implemented but switched off in Release 1.0 and was not tested in the independent acceptance.</p>
+<h2 id="deterministic-decision-authority-d-194">Deterministic decision authority (D-194)<a class="headerlink" href="#deterministic-decision-authority-d-194" title="Permanent link">&para;</a></h2>
+<p>The Orchestrator's integrated assessment follows the fixed, versioned rules D1–D6 above (active on Academic PROD since 2026-12-08). LLM output explains and never changes a deterministic output. Runs recorded before the policy keep their original state (abstained, policy pending).</p>
+<h2 id="confidence-of-the-macro-agent">Confidence of the Macro Agent<a class="headerlink" href="#confidence-of-the-macro-agent" title="Permanent link">&para;</a></h2>
+<p>The Macro Agent's confidence and uncertainty are coarse rule-based levels: confidence follows the number of lexicon and data-surprise signals and internal consistency checks; uncertainty counts those checks. They are not calibrated probabilities, not validated predictive performance, and are not adjusted for a news-only basis. A refinement is a research direction for R2.</p>
 <h2 id="what-was-not-tested">What was not tested<a class="headerlink" href="#what-was-not-tested" title="Permanent link">&para;</a></h2>
 <p>The agents, the rule table and the LLM assessments were checked for <strong>function</strong>. Whether they help analysts was <strong>not</strong> evaluated. They take no part in the experiments.</p>
 <p>More: <a href="../03_architecture/SOFTWARE_ARCHITECTURE.html">Software architecture</a>.</p>

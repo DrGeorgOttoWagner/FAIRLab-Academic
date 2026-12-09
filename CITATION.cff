@@ -1,7 +1,28 @@
 cff-version: 1.2.0
-title: "FAIRLab-Academic: documentation of FAIRLab Release 1"
-message: "Proposal, not approved. Author name to be completed by the Owner."
+title: "FAIRLab-Academic: Scientific and Engineering Documentation of FAIRLab Release 1.0 (Financial AI Research Laboratory)"
+message: "If you refer to this work, please cite it as below (author: Dr.-Ing. Georg-Otto Wagner). All rights reserved; no licence is granted."
 type: software
-version: "1.0-candidate"
 authors:
-  - name: "TO BE COMPLETED"
+  - given-names: "Georg-Otto"
+    family-names: "Wagner"
+    affiliation: "IU International University of Applied Sciences, M.Sc. Applied Artificial Intelligence"
+version: "1.1.0"
+date-released: "2026-12-09"
+url: "https://github.com/DrGeorgOttoWagner/FAIRLab-Academic"
+repository: "https://github.com/DrGeorgOttoWagner/FAIRLab-Academic"
+abstract: >-
+  Scientific and engineering documentation of FAIRLab Release 1.0, a research application for AI-supported analysis
+  of financial news: a comparison of rule-based NLP, TF-IDF with logistic regression and FinBERT against human labels
+  (EXP-01), a descriptive study of BTC/USDT market reaction after news events (EXP-02), two supplementary
+  investigations (EXT-01, EXT-02), and the requirements, architecture, verification and reproducibility of the
+  application. Developed for IU course DLMAIERAFT02 (AI in FinTech), Task 2. The application source code is not
+  part of this repository.
+keywords:
+  - financial sentiment analysis
+  - natural language processing
+  - machine learning
+  - FinBERT
+  - cryptocurrency market reaction
+  - multi-agent systems
+  - requirements engineering
+  - reproducibility

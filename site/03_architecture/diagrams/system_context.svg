@@ -73,9 +73,9 @@
 <polyline points="587,1390.3 963,1390.3" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
 <polygon points="960,1402.3 990,1390.3 960,1378.3" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="1" stroke-linejoin="miter"/>
 <polygon points="590,1378.3 560,1390.3 590,1402.3" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="1" stroke-linejoin="miter"/>
-<rect x="628.8" y="1277.7" width="292.3" height="103.6" fill="#ffffff" stroke="none"/>
-<text x="691.6" y="1318.7" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">read-only</text>
-<text x="633.8" y="1367.5" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">academic views</text>
+<rect x="571.1" y="1277.7" width="407.9" height="103.6" fill="#ffffff" stroke="none"/>
+<text x="678.3" y="1318.7" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">interactive,</text>
+<text x="576.1" y="1367.5" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">own deterministic runs</text>
 <rect x="1800" y="510.5" width="570" height="201" fill="#ffffff" stroke="#2b2b2b" stroke-width="3"/>
 <text x="1922.7" y="568.5" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«external system»</text>
 <text x="1921.4" y="623" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Binance public</text>
@@ -121,7 +121,7 @@
 <rect x="800" y="1745.1" width="820" height="201.7" fill="#ffffff" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="14 9"/>
 <text x="1047.7" y="1803.1" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«external system»</text>
 <text x="974.9" y="1857.6" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">External LLM runtime</text>
-<text x="936.5" y="1916" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">owner-only, optional, DEV only</text>
+<text x="849.9" y="1916" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Owner only; PROD via Owner AI Worker</text>
 <polyline points="1110,1505.1 1110,1718.1" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="14 9" stroke-linejoin="miter"/>
 <polygon points="1098,1715.1 1110,1745.1 1122,1715.1" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="1" stroke-linejoin="miter"/>
 <rect x="680.4" y="1573.3" width="414.6" height="103.6" fill="#ffffff" stroke="none"/>

@@ -35,8 +35,8 @@ Sources: [P] §3–§5, §10–§11; [S10]; [I]; [T-A1]; [T-A2]; [X-L]; [DL] D-0
 
 | Method | Identity |
 |---|---|
-| A: `rule-news-sentiment/1.2` | Module sha256 `f9401475…a1ba9772` (unchanged; FinTechAdvisor prior work) |
-| B: `tfidf-lr/1.0` | Identity = model version + artefact sha256 + prediction-equivalence evidence (the artefact bytes differ across process lifetimes; §3) |
+| A: `rule-news-sentiment/1.2` | Module sha256 `f9401475…a1ba9772` (unchanged; prior work) |
+| B: `tfidf-lr/1.0` | Identity = model version + artefact sha256 + prediction-equivalence evidence (the artefact bytes differ across process lifetimes; §3). Official experimental artefact `EXP-20261130T192501Z-2403df` (`b965a5bb…`); the operational artefact used for live classification is `EXP-20261129T043153Z-bd2f47` (`818a1dd7…`), with bit-identical learned parameters ([Method B](../11_methods/METHOD_B.md)) |
 | C: FinBERT | `ProsusAI/finbert` revision `0bc2ac10dda6929bcb1f77ccc43c7ec5c424f031`; `model.safetensors` sha256 `e5897858ff819aad7629b96ce521ae5477952d03634ef5dd30ed2d76357a9f00` (= Hub LFS hash); `config.json` `f6449ddd…1abe`; `tokenizer_config.json` `ffc7913f…b9d9`; `vocab.txt` `07eced37…38a3`; `special_tokens_map.json` `303df45a…00e3` |
 
 ### 1.5 Official experiment and records
@@ -75,7 +75,8 @@ The last two hashes were computed when this repository was prepared; the first t
 | Former candidate | Commit `3d054ee` | Corrections FR-01 … FR-10; replaced by later candidates |
 | Former candidate | Commit `a6d4b62`; image `sha256:21c6170b…` | Re-checked 2026-12-02: NOT READY (FR-06 only) |
 | Former candidate | Commit `e680ad9`; image `sha256:b397afe0…` | Data-class reference corrected (DC-REF); not re-checked separately |
-| **Current candidate** | Commit `a9b88f0`; image `sha256:78c6e31e…` | FR-06 corrected; final check **open**. See [status](../14_governance/RELEASE_AND_STATUS.md) |
+| Former candidate | Commit `a9b88f0`; image `sha256:78c6e31e…` | FR-06 corrected; superseded by Release 1.0 |
+| **Release 1.0** | Commit `2abed49`; Academic PROD application image `sha256:7fbe2a25…`; ML image `sha256:46c43b32…ce355` (unchanged since the scientific baseline); Owner AI Worker image `sha256:8a854118…` | Deployed 2026-12-09 to Academic PROD and DEV from one common source; scientific fingerprint (23 entries) equal to its baseline in both environments; see [V&V §8](../06_verification/VERIFICATION_AND_VALIDATION.md#8-release-10-qualification-and-independent-acceptance) and [status](../14_governance/RELEASE_AND_STATUS.md) |
 
 ### 1.8 Software environment of the official run [T-A1]
 
@@ -114,4 +115,4 @@ Each official run manifest contains: all dataset and model hashes; the Method B 
 | Apply FinBERT at the pinned revision to the reconstructed benchmark and compare the aggregate metrics | Recompute the Experiment B tables, EXT-01 or EXT-02 (frozen event dataset and implementation not distributed) |
 | Verify the official aggregates for internal consistency (for example, confusion-matrix totals against supports and predicted-class counts) | Verify the evidence seal or the records directly |
 
-Further verification and a demonstration of the original application are possible only through controlled access to the academic release (D-073; README).
+Further verification and a demonstration of the original application are possible only through authenticated access to the operational academic application through the [FAIRLab Research Portal](https://fairlab.georgottowagner.com) (D-073; README).

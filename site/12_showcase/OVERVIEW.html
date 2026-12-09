@@ -785,6 +785,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../11_methods/END_TO_END_PIPELINE.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    End-to-end pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../11_methods/METHOD_A.html" class="md-nav__link">
         
   
@@ -2194,15 +2222,25 @@
 
 
 <h1 id="overview">Overview<a class="headerlink" href="#overview" title="Permanent link">&para;</a></h1>
-<p><a href="../assets/screenshots/overview.png"><img alt="Overview with the BTC/USDT chart and the analysis markers" src="../assets/screenshots/overview.png" /></a></p>
-<p><em>Overview with the BTC/USDT chart and the analysis markers. Screenshot by the Owner, 2026-12-03. Preview from the rehearsal build <code>7a0a7ab-plus-e680ad9-llm</code>, not the accepted release. Shown in full, unedited.</em></p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_01-02_overview_live_market_4h_markers.jpg"><img alt="Overview: BTC/USDT live market on 4H with research news, team assessments and macro releases" src="../assets/screenshots/r1/FAIRLab_R1.0_01-02_overview_live_market_4h_markers.jpg" /></a></p>
+<p><em>Overview, live market on 4H with the analysis markers. Owner view. Screenshot on Academic PROD, FAIRLab Release 1.0 (<code>2abed49</code>), 2026-12-09. Shown in full, unedited.</em></p>
 <p><strong>What you see</strong></p>
 <ul>
-<li>Left: menu with all components</li>
-<li>Top: live market or historical analysis</li>
-<li>1m to 1W: seven timeframes</li>
-<li>Below the price chart: volume and RSI</li>
-<li>Status of the running team analysis</li>
+<li>Left: menu with all components; top right: theme, system status, <strong>Release 1.0</strong></li>
+<li>Live Market / Historical Analysis; 1m to 1W: seven timeframes</li>
+<li>Markers: research news events (numbered circles), team assessments, macro releases (FOMC, CPI, PPI, EMP), hollow replay arrows of the technical rule</li>
+<li>Below the price chart: volume and RSI; <strong>Indicators (display only)</strong> adds overlays and panels</li>
+<li>Legend: filled marker = technical direction corroborated by news sentiment; outlined = technical only; purple square = abstained (policy pending)</li>
+<li>Bottom: the live news ticker</li>
+</ul>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_01-09_overview_historical_analysis_selected_news_event.jpg"><img alt="Overview: historical analysis at a selected news event" src="../assets/screenshots/r1/FAIRLab_R1.0_01-09_overview_historical_analysis_selected_news_event.jpg" /></a></p>
+<p><em>Overview, Historical Analysis at a chosen date and news event of the frozen dataset (274 events, 2026-09-28 to 2026-11-27). Owner view.</em></p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_01-05_overview_marker_detail_market_analyst.jpg"><img alt="Overview: marker detail of a stored Market Analyst direction" src="../assets/screenshots/r1/FAIRLab_R1.0_01-05_overview_marker_detail_market_analyst.jpg" /></a></p>
+<p><em>Overview, marker detail of a stored Market Analyst direction: findings per timeframe, ATR as value and % of price, ADX with one decimal, limitations. Owner view.</em></p>
+<p><strong>Owner and Academic Evaluator</strong></p>
+<ul>
+<li>Both roles use the same page.</li>
+<li>The Academic Evaluator's own analyses are deterministic and stored as the Evaluator's personal runs, separate from other users and from the published results. LLM-based analysis is not available to the Evaluator.</li>
 </ul>
 <table>
 <thead>
@@ -2218,7 +2256,7 @@
 </tr>
 <tr>
 <td>Functions</td>
-<td>Seven timeframes. A new analysis starts when a candle has closed since the last one.</td>
+<td>Seven timeframes; live and historical analysis; previous/next news; marker detail; display-only indicators. A new analysis starts when a candle has closed since the last one.</td>
 </tr>
 <tr>
 <td>Input</td>
@@ -2230,7 +2268,7 @@
 </tr>
 <tr>
 <td>Known limits</td>
-<td>Shows research labels, not advice.</td>
+<td>Shows research labels, not advice. A marker next to a price move shows an association in time, never a cause.</td>
 </tr>
 </tbody>
 </table>

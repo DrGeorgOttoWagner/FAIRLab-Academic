@@ -13,7 +13,7 @@ Sources: [P] §10–§11; [S10]; [H]; [I]; [X-L]; [R] header, §9, §11 row 24; 
 | **1. Internal reproducibility** | FAIRLab on the private research server | Re-execution of the frozen configuration (level a); manifests and hashes | Requires the private platform and data | [P] §10 |
 | **2. Independent recomputation within the project** | Separate verification process with independent code, in a separate verification environment | Recomputation of all metrics, statistics and tables from the persisted predictions (level b); independent reference models for Methods B and C (level c); recomputation of the market-reaction baseline and measures from public bars; recomputation of the extension records | Performed for the project; reported as evidence; not repeatable by third parties without the data | [P] §10 |
 | **3. Functional acceptance testing** | Owner user acceptance testing and a final Human Operator Acceptance Test (HOAT) of the deployed release | Functional behaviour, roles, data governance, LLM gating, presentation, integrity of scientific evidence before and after testing | Establishes function, not analytical effectiveness | [H] |
-| *Limited external verification* | Evaluators, through this repository and controlled access to the academic release | Inspection of documentation, configurations and official aggregates | The complete application is **not executable** from the academic repository | [P] §10 |
+| *Limited external verification* | Evaluators, through this repository and authenticated access to the operational academic application (Academic PROD, Release 1.0) | Inspection of documentation, configurations and official aggregates | The complete application is **not executable** from the academic repository | [P] §10 |
 
 ## 3. Scientific verification of the official experiment
 
@@ -58,11 +58,11 @@ Both records remained PASS after the limitation assessment [X-L §4].
 | Scheduled and event-driven runs | Several event-driven team runs during the test made **zero** model calls, including while all five components were configured as LLM-based |
 | Scientific evidence integrity | **PASS before and after the HOAT** (§6) |
 | Open exit criteria | Owner disposition of S3 items; owner acceptance itself |
-| Academic PROD prerequisite (not a defect) | No G-7 publication approval is recorded, so an Evaluator currently sees methodology only and no result |
+| Academic PROD prerequisite (not a defect) | At the time of this test no publication approval was recorded. Since 2026-12-06 EXP-01 and EXP-02 are published to the Academic Evaluator (D-186); EXT-01 and EXT-02 stay unpublished in the application (OD-P5), see §8 |
 
 Results by functional area ([H] §3): overview and dashboard consistency; four agents and orchestrator; deterministic and LLM-based execution with persistent authorisations and mode switching; unified component configuration and model selection; technical indicators and all seven timeframes, live and historical; AI Research Lab with official results; Market Reaction; administration and multi-provider news acquisition; Academic Presentation Mode and the Evaluator role; role-based access with server-side enforcement; scheduler and system health; data-governance enforcement — all **PASS**, with the defects listed. Not tested in this round (supported by automated tests and code reading): selected revocation and re-login scenarios, deliberately not performed to avoid further authorisation changes on DEV.
 
-**After this test.** Corrections followed in the candidates `3d054ee`, `a6d4b62`, `e680ad9` and `a9b88f0`. The targeted re-check of `a6d4b62` ended **NOT READY**, because of FR-06 only. The final check of `a9b88f0` is **open**. The current candidate and its open checks are listed in one place: [Release identity and status](../14_governance/RELEASE_AND_STATUS.md).
+**After this test.** Corrections followed in the candidates `3d054ee`, `a6d4b62`, `e680ad9` and `a9b88f0`. The targeted re-check of `a6d4b62` ended **NOT READY**, because of FR-06 only. Release 1.0 (`2abed49`) superseded these candidates; its qualification and the independent acceptance are in §8. Status and the open release items: [Release identity and status](../14_governance/RELEASE_AND_STATUS.md).
 
 ## 5. Reproducibility qualification of level (a)
 
@@ -77,7 +77,7 @@ The identity and integrity check of DEV release `f473a49` ran read-only, before 
 | # | Check | Result |
 |---|---|---|
 | 1 | **Identity:** the deployed image is the tagged commit; all 333 shipped files byte-equal to the commit; the protocol bytes (`b6b25ec3…`) are identical in the image | PASS |
-| 2 | **Diff scope:** changes since earlier candidates confined to non-scientific areas; protected paths (scientific code, protocol, reused FinTechAdvisor copies, research modules, dependency lock) unchanged; the official direction rule of the market agent unchanged | PASS |
+| 2 | **Diff scope:** changes since earlier candidates confined to non-scientific areas; protected paths (scientific code, protocol, reused prior-work copies, research modules, dependency lock) unchanged; the official direction rule of the market agent unchanged | PASS |
 | 3 | **Data governance (code):** policy-eligible, default-deny and hard-denied classes as decided; scheduled and event runs never call a model; governance mutations owner-only; no code-relay sign-in route | PASS |
 | 4 | **Commit hygiene:** accepted committer identity; no tool co-author or branding trailers | PASS |
 | 5 | **Routes:** 143 routes, two added (both read-only); public routes unchanged | PASS |
@@ -96,3 +96,41 @@ Observations recorded without findings: the extension store's file hash changed 
 | Displayed scientific values equal the verified references in Normal and Academic Mode [H §3.6; I] | That the scientific conclusions are correct beyond their stated claim boundaries |
 | Scientific evidence was not altered by operational and LLM-based activity [I] | External reproducibility (requires controlled access to data and platform) |
 | Real model calls occurred and were recorded with provenance [H §4] | Quality, faithfulness or calibration of LLM outputs |
+
+## 8. Release 1.0 qualification and independent acceptance
+
+*Final state of 2026-12-09. Release 1.0 = application commit `2abed49`, deployed to Academic PROD and DEV from one common source with isolated data, accounts and configuration.*
+
+### 8.1 Software qualification (technical)
+
+| Item | Result |
+|---|---|
+| Full regression suite on `2abed49` | 1,948 passed, 180 skipped, 1 failed: an outdated test expectation of a corrected label (FA-F-04); the expectation was corrected in `03bd8a2` (test file only) and the module passes |
+| Qualification on isolated copies | a copy with Academic PROD data and a copy with DEV data, for the Owner and the Academic Evaluator, light and dark theme: all corrections PASS; regression of the Orchestrator consistency (UAT-M1-01), the run notes (UAT-M1-02), the Macro and Market Analyst pages (M2), the EXT access policy (OD-P5), result isolation and access control PASS. Differences that follow from legitimately different publication approvals or environment configuration were documented as expected differences |
+| Post-deployment checks, Academic PROD (2026-12-09) | only the application container recreated; accounts, credentials, two-factor authentication, roles, recovery codes, settings, all activity records, stored analyses, publication approvals (D-186), run pins and the Method B model binding unchanged; the Owner AI Worker, ML service, reverse proxy and tunnel unchanged; deployed web files identical to the source commit |
+| Scientific integrity | the 23-entry scientific fingerprint (official experiment files, governance record, pinned market-reaction run) equals its baseline in DEV and in Academic PROD; the official-results integrity check at start-up passed |
+
+### 8.2 Independent Academic Evaluator acceptance
+
+An independent acceptance test was run by a separate project agent (CC#1) with the Academic Evaluator account on Academic PROD. It covered the Overview, the Central AI Orchestrator, the four specialist agents, the six AI Research Lab sections, Market Reaction, the Evaluator's access restrictions and representative comparisons with the official scientific results.
+
+| Round | Result |
+|---|---|
+| First test (2026-12-09) | **CONDITIONAL GO**, no P0 blocker; three P1 and seven further presentation findings (FA-P1-1…3, FA-F-01…07) |
+| Corrections | presentation only (no algorithm, result, permission, publication approval or model binding changed); qualified as in §8.1 and deployed as Release 1.0 |
+| Independent retest | **GO** within the tested scope: 9 findings fully passed; 1 finding (ATR and ADX in the chart-marker detail, FA-F-01) partially independently verified |
+
+The corrections addressed: the absence states of EXT-01/02 for the Evaluator (not published instead of "not executed"); the Method B membership in the Benchmark and the wording of the live-classification models; ATR and ADX readings; the order of "completed" and the new result after a manual run; the labels of the Macro Agent's heuristic confidence and the news populations; the news-source attribution; role-specific provider guidance; round-half-to-even display rounding.
+
+### 8.3 Accepted limitations and deferred observations
+
+| Item | Disposition |
+|---|---|
+| Method B operational artefact differs from the official experimental artefact (identical learned parameters); official artefact absent from the Academic PROD ML store | accepted for Release 1.0 (Owner decision FA-D1); see [Method B](../11_methods/METHOD_B.md) |
+| The live news-impact snapshot is computed from the 400 most recent news items of all targets | accepted for Release 1.0 (FA-D2); improvement deferred to R2 |
+| Macro confidence and uncertainty are heuristic | documented; a calibrated measure is a research direction for R2 |
+| Bring Your Own AI | implemented, switched off, not tested in the independent acceptance |
+| Deferred to R2 (not blockers) | the user menu does not close with Escape; further refinement of internal status codes and identifiers; unknown routes redirect to the Overview; cosmetic items; methodological changes requiring algorithm, training or calibration changes |
+
+**What this establishes.** Release 1.0 functions as specified for both roles in both environments, and the scientific evidence was preserved unchanged. As in §7, it does not establish the analytical effectiveness of the agents or LLM assessments.
+

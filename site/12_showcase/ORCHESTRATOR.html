@@ -785,6 +785,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../11_methods/END_TO_END_PIPELINE.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    End-to-end pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../11_methods/METHOD_A.html" class="md-nav__link">
         
   
@@ -2194,14 +2222,39 @@
 
 
 <h1 id="central-ai-orchestrator">Central AI Orchestrator<a class="headerlink" href="#central-ai-orchestrator" title="Permanent link">&para;</a></h1>
-<p><a href="../assets/screenshots/orchestrator.png"><img alt="Central AI Orchestrator: fixed-rule assessment (left) and LLM-based assessment (right)" src="../assets/screenshots/orchestrator.png" /></a></p>
-<p><em>Central AI Orchestrator: fixed-rule assessment (left) and LLM-based assessment (right). Screenshot by the Owner, 2026-12-03. Preview from the rehearsal build <code>7a0a7ab-plus-e680ad9-llm</code>, not the accepted release. Shown in full, unedited.</em></p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_02-01_orchestrator_integrated_assessment.jpg"><img alt="Central AI Orchestrator: deterministic integrated assessment (left) and LLM-based integrated assessment (right)" src="../assets/screenshots/r1/FAIRLab_R1.0_02-01_orchestrator_integrated_assessment.jpg" /></a></p>
+<p><em>Central AI Orchestrator: deterministic integrated assessment (left) and LLM-based integrated assessment (right). Owner view. Screenshot on Academic PROD, FAIRLab Release 1.0 (<code>2abed49</code>), 2026-12-09. Shown in full, unedited.</em></p>
 <p><strong>What you see</strong></p>
 <ul>
-<li>Triggers: hourly, major news, macro releases, manual start</li>
-<li>Left: in this build the direction rule is off, so the Orchestrator abstains</li>
-<li>Right: an older LLM assessment; it has no decision authority</li>
+<li>Mode: automatic (scheduled and event-driven); triggers: hourly schedule, major research-target news, scheduled high-impact macro releases, manual start</li>
+<li>Timeframe of the next run and <strong>Run all agents</strong></li>
+<li>Left: the deterministic integrated assessment (here Neutral, technical); it decides</li>
+<li>Right: an LLM-based assessment from a manual Owner run; it disagrees with the deterministic result and has no decision authority</li>
+<li>Below: the chart with the team assessments</li>
 </ul>
+<p><strong>Decision authority (D-194)</strong></p>
+<ul>
+<li>The integrated assessment and its direction are deterministic: fixed, versioned rules (directional rules D1 to D6, active on Academic PROD since 2026-12-08).</li>
+<li>An optional LLM assessment only explains. It never changes a deterministic output.</li>
+<li>LLM assessments are Owner only, started by hand, through the isolated Owner AI Worker (own credential store, signed and non-replayable requests, budgets, own log). Scheduled and event-driven runs never use it.</li>
+<li>Runs recorded before the policy keep their original state ("abstained, policy pending").</li>
+</ul>
+<p><strong>Owner and Academic Evaluator</strong></p>
+<ul>
+<li>Both roles use the same page: the operational analysis first, then the approved research evidence and the methodology.</li>
+<li>The Academic Evaluator can start its own deterministic team runs. They are stored as the Evaluator's personal runs, separate from other users and from the published results.</li>
+<li>The Evaluator never uses the Owner's private AI resources; Bring Your Own AI is switched off.</li>
+</ul>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_02-02_orchestrator_chart_agent_cards.jpg"><img alt="Central AI Orchestrator: chart and the four agent cards" src="../assets/screenshots/r1/FAIRLab_R1.0_02-02_orchestrator_chart_agent_cards.jpg" /></a></p>
+<p><em>Chart and the four agent cards of the latest team run: status, confidence, execution mode, timeframe, short result. Owner view.</em></p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_02-03_orchestrator_activity_center_latest_run.jpg"><img alt="Central AI Orchestrator: Agent Activity Center for the latest run" src="../assets/screenshots/r1/FAIRLab_R1.0_02-03_orchestrator_activity_center_latest_run.jpg" /></a></p>
+<p><em>Agent Activity Center for the latest run: duration per agent, execution timeline and agent detail. Owner view.</em></p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_02-07_orchestrator_detailed_result_market_analyst.jpg"><img alt="Central AI Orchestrator: detailed result of the Market Analyst Agent" src="../assets/screenshots/r1/FAIRLab_R1.0_02-07_orchestrator_detailed_result_market_analyst.jpg" /></a></p>
+<p><em>AI Orchestration Results: per-agent data sources and coverage, with the Market Analyst detail opened. The Owner view also shows the sharing status for academic evaluators.</em></p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_02-08_orchestrator_historical_run_event_driven_1h.jpg"><img alt="Central AI Orchestrator: historical event-driven run on 1H" src="../assets/screenshots/r1/FAIRLab_R1.0_02-08_orchestrator_historical_run_event_driven_1h.jpg" /></a></p>
+<p><em>An earlier run chosen in the Activity Center: event-driven team run on 1H after major research-target news. All agents ran deterministically; the LLM step shows "Deterministic fallback". Owner view.</em></p>
+<p><a href="../assets/screenshots/r1/FAIRLab_R1.0_02-09_orchestrator_approved_research_evidence_methodology.jpg"><img alt="Central AI Orchestrator: run history, approved historical results and methodology" src="../assets/screenshots/r1/FAIRLab_R1.0_02-09_orchestrator_approved_research_evidence_methodology.jpg" /></a></p>
+<p><em>Run history, approved historical results (EXP-01 and EXP-02 official; EXT-01 and EXT-02 supplementary) and how the AI Orchestration works. Owner view; EXT detailed results are not published in the Academic Evaluator application.</em></p>
 <table>
 <thead>
 <tr>
@@ -2216,7 +2269,7 @@
 </tr>
 <tr>
 <td>Functions</td>
-<td>Fixed rule table D1 to D6; explicit abstention; optional LLM finding beside it.</td>
+<td>Fixed rule table D1 to D6; explicit abstention; optional LLM explanation beside it; activity center; run history.</td>
 </tr>
 <tr>
 <td>Input</td>
@@ -2228,11 +2281,11 @@
 </tr>
 <tr>
 <td>Known limits</td>
-<td>Not a validated prediction.</td>
+<td>Not a validated prediction. No majority voting and no combined score; news impact and news sentiment read the same news and count as one cluster.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Read more:</strong> <a href="../02_requirements/REQUIREMENTS_ENGINEERING.html">Requirements</a>, <a href="../03_architecture/SOFTWARE_ARCHITECTURE.html">Software architecture</a>, <a href="../11_methods/index.html">AI methods</a>.</p>
+<p><strong>Read more:</strong> <a href="../02_requirements/REQUIREMENTS_ENGINEERING.html">Requirements</a>, <a href="../03_architecture/SOFTWARE_ARCHITECTURE.html">Software architecture</a>, <a href="../11_methods/index.html">AI methods</a>, <a href="../11_methods/AGENTS.html">Agents</a>.</p>
 
 
 

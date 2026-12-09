@@ -785,6 +785,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../11_methods/END_TO_END_PIPELINE.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    End-to-end pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../11_methods/METHOD_A.html" class="md-nav__link">
         
   
@@ -2195,9 +2223,8 @@
 
 <h1 id="administration-and-ai-governance">Administration and AI governance<a class="headerlink" href="#administration-and-ai-governance" title="Permanent link">&para;</a></h1>
 <div class="admonition note">
-<p class="admonition-title">No picture yet, and why</p>
-<p>Administration needs the Owner's sign-in, and most of its views show accounts or settings.</p>
-<p><strong>Needed for a picture:</strong> the accepted release and only the <strong>component table</strong> in AI Runtime &amp; Routing (component, mode, last run). Without users, e-mail addresses, sign-in details, the audit log or server data.</p>
+<p class="admonition-title">No picture, and why</p>
+<p>Administration needs the Owner's sign-in, and most of its views show accounts, settings or system operations. It is outside the scope of the R1.0 screenshot package.</p>
 </div>
 <table>
 <thead>
@@ -2213,7 +2240,7 @@
 </tr>
 <tr>
 <td>Functions</td>
-<td>Roles, two-factor sign-in, audit log, data classes.</td>
+<td>Roles, two-factor sign-in, audit log, data classes, academic activity record (Owner only).</td>
 </tr>
 <tr>
 <td>Input</td>
@@ -2229,6 +2256,15 @@
 </tr>
 </tbody>
 </table>
+<p><strong>Academic activity record.</strong> An append-only record of the Academic Evaluator's activity, separate from the security audit log.</p>
+<ul>
+<li>It holds no secrets, no entered texts and no IP addresses.</li>
+<li>Only the Owner can view it.</li>
+<li>It is deleted manually, at the latest 12 months after the evaluation.</li>
+<li>Automatic page-refresh entries are recorded; they are not manual Evaluator actions.</li>
+</ul>
+<p><strong>AI governance.</strong> LLM-based analyses run only on a manual Owner start, through the isolated Owner AI Worker. Scheduled and event-driven runs never use it. Bring Your Own AI is implemented but switched off. See <a href="ACADEMIC_ACCESS.html">Academic access</a>.</p>
+<p>The Academic Evaluator has no administration or governance access.</p>
 <p><strong>Read more:</strong> <a href="../02_requirements/REQUIREMENTS_ENGINEERING.html">Requirements</a>, <a href="../03_architecture/SOFTWARE_ARCHITECTURE.html">Software architecture</a>, <a href="../11_methods/index.html">AI methods</a>.</p>
 
 

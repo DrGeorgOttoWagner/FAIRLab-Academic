@@ -36,6 +36,7 @@ nav:
       - Future: 15_future/FUTURE_RESEARCH.md
   - Methods:
       - Summary: 11_methods/README.md
+      - End-to-end pipeline: 11_methods/END_TO_END_PIPELINE.md
       - A · Rules: 11_methods/METHOD_A.md
       - B · TF-IDF: 11_methods/METHOD_B.md
       - C · FinBERT: 11_methods/METHOD_C.md

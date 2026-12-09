@@ -12,7 +12,7 @@ FAIRLab R1 is an academic prototype. This page lists **hypotheses**. No customer
 
 **Other products.** TradingView (charts), Bigdata.com (news analytics), MRKT (news monitoring) and QuantConnect (research) cover parts of the workflow. A desk review of public documentation found none that documents a comparison with human labels together with a market study based on first observation. Their abilities were not tested. FAIRLab claims neither to be first nor better.
 
-**Three separate steps:** academic use (planned), professional pilots (not started), commercial expansion (hypothesis).
+**Three separate steps:** academic use (in operation for the academic evaluation of Release 1.0), professional pilots (not started), commercial expansion (hypothesis).
 
 **Obstacles**
 

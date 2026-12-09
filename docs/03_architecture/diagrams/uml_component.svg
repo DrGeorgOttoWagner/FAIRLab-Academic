@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="2400" height="3401" viewBox="0 0 2400 3401">
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="2400" height="3431" viewBox="0 0 2400 3431">
 <title>FAIRLab R1 - UML component diagram</title>
-<rect x="0" y="0" width="2400" height="3401" fill="#ffffff"/>
+<rect x="0" y="0" width="2400" height="3431" fill="#ffffff"/>
 <rect x="120" y="30" width="2240" height="201.7" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
 <rect x="2318" y="44" width="30" height="38" fill="#ffffff" stroke="#2b2b2b" stroke-width="2"/>
 <rect x="2310" y="52" width="16" height="8" fill="#ffffff" stroke="#2b2b2b" stroke-width="2"/>
 <rect x="2310" y="66" width="16" height="8" fill="#ffffff" stroke="#2b2b2b" stroke-width="2"/>
 <text x="1118.8" y="88" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«component»</text>
 <text x="1144.2" y="142.5" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Web GUI</text>
-<text x="156.2" y="200.9" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Single-page application: Overview · AI Orchestration · 4 agent pages · AI Research Lab · Market Reaction · Administration</text>
+<text x="1240" y="198.9" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#1a1a1a">Single-page application: Overview · Orchestration · 4 agents · AI Research Lab · Market Reaction · Administration</text>
 <rect x="120" y="311.7" width="980" height="348.1" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
 <rect x="1058" y="325.7" width="30" height="38" fill="#ffffff" stroke="#2b2b2b" stroke-width="2"/>
 <rect x="1050" y="333.7" width="16" height="8" fill="#ffffff" stroke="#2b2b2b" stroke-width="2"/>
@@ -18,7 +18,7 @@
 <text x="140" y="482.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
 <text x="165.1" y="482.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Role and permission checks</text>
 <text x="140" y="531.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
-<text x="165.1" y="531.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">143 protected routes</text>
+<text x="165.1" y="531.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Protected API routes</text>
 <text x="140" y="580.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
 <text x="165.1" y="580.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">CSRF protection</text>
 <rect x="1200" y="311.7" width="1160" height="348.1" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
@@ -28,13 +28,12 @@
 <text x="1658.8" y="369.7" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«component»</text>
 <text x="1523.2" y="424.2" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Authentication &amp; RBAC</text>
 <text x="1220" y="482.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
-<text x="1245.1" y="482.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Argon2id passwords</text>
+<text x="1245.1" y="482.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Argon2id passwords, TOTP 2FA</text>
 <text x="1220" y="531.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
-<text x="1245.1" y="531.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">TOTP 2FA</text>
+<text x="1245.1" y="531.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Academic Presentation Mode</text>
 <text x="1220" y="580.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
-<text x="1245.1" y="580.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Academic Presentation Mode</text>
-<text x="1220" y="629" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
-<text x="1245.1" y="629" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Roles: ADMIN, RESEARCHER, ACADEMIC_EVALUATOR</text>
+<text x="1245.1" y="580.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Roles: ADMIN, RESEARCHER,</text>
+<text x="1245.1" y="629" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">ACADEMIC_USER, ACADEMIC_EVALUATOR</text>
 <rect x="120" y="739.8" width="500" height="460.2" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
 <rect x="578" y="753.8" width="30" height="38" fill="#ffffff" stroke="#2b2b2b" stroke-width="2"/>
 <rect x="570" y="761.8" width="16" height="8" fill="#ffffff" stroke="#2b2b2b" stroke-width="2"/>
@@ -60,7 +59,7 @@
 <text x="740" y="1008.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
 <text x="765.1" y="1008.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Decision authority</text>
 <rect x="740" y="1035.2" width="700" height="144.9" fill="#ece3cf" stroke="#2b2b2b" stroke-width="3"/>
-<text x="963.3" y="1093.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«reused FTA»</text>
+<text x="980.0" y="1093.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«prior work»</text>
 <text x="799.9" y="1147.7" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Orchestration engine base</text>
 <rect x="1560" y="739.8" width="800" height="460.2" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
 <rect x="2318" y="753.8" width="30" height="38" fill="#ffffff" stroke="#2b2b2b" stroke-width="2"/>
@@ -98,14 +97,15 @@
 <text x="998.3" y="1698.7" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«component»</text>
 <text x="884.3" y="1753.2" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Market Analyst Agent</text>
 <rect x="819" y="1781.6" width="601" height="201" fill="#ece3cf" stroke="#2b2b2b" stroke-width="3"/>
-<text x="992.8" y="1839.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«reused FTA»</text>
+<text x="1009.5" y="1839.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«prior work»</text>
 <text x="915" y="1894.1" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Technical-analysis</text>
 <text x="1045.4" y="1950.3" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">engine</text>
-<rect x="1560" y="1280.1" width="360" height="257.8" fill="#ffffff" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="14 9"/>
+<rect x="1560" y="1280.1" width="360" height="306.6" fill="#ffffff" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="14 9"/>
 <text x="1646.6" y="1338.1" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«external»</text>
 <text x="1595.6" y="1392.6" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">External LLM</text>
 <text x="1655.7" y="1448.7" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">runtime</text>
-<text x="1656.6" y="1507.1" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">DEV only</text>
+<text x="1633.3" y="1507.1" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Owner only;</text>
+<text x="1585.5" y="1555.9" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">PROD via worker</text>
 <rect x="2000" y="1280.1" width="360" height="306.6" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
 <text x="2058.8" y="1338.1" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«component»</text>
 <text x="2130.1" y="1392.6" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Data</text>
@@ -134,7 +134,7 @@
 <text x="140" y="2566.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
 <text x="165.1" y="2566.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Rights/usage eligibility</text>
 <rect x="140" y="2593.2" width="690" height="218.2" fill="#ece3cf" stroke="#2b2b2b" stroke-width="3"/>
-<text x="358.3" y="2651.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«reused FTA»</text>
+<text x="375.0" y="2651.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«prior work»</text>
 <text x="237" y="2705.7" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">News event model and</text>
 <text x="276.7" y="2761.8" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">deduplication base</text>
 <rect x="1020" y="2102.7" width="820" height="728.8" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
@@ -146,7 +146,7 @@
 <text x="1040" y="2273.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
 <text x="1065.1" y="2273.6" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Persistent queue and store</text>
 <rect x="1040" y="2300.4" width="780" height="144.9" fill="#ece3cf" stroke="#2b2b2b" stroke-width="3"/>
-<text x="1303.3" y="2358.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«reused FTA»</text>
+<text x="1320.0" y="2358.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«prior work»</text>
 <text x="1142.5" y="2412.9" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Method A: rule-based NLP</text>
 <rect x="1040" y="2463.3" width="780" height="348.1" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
 <text x="1325.5" y="2521.3" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«container»</text>
@@ -207,6 +207,13 @@
 <text x="1980" y="3082.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">•</text>
 <text x="2005.1" y="3082.4" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">Records protected</text>
 <text x="2005.1" y="3131.2" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">actions</text>
+<rect x="1960" y="3191.9" width="400" height="201.7" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="3"/>
+<rect x="2318" y="3205.9" width="30" height="38" fill="#ffffff" stroke="#2b2b2b" stroke-width="2"/>
+<rect x="2310" y="3213.9" width="16" height="8" fill="#ffffff" stroke="#2b2b2b" stroke-width="2"/>
+<rect x="2310" y="3227.9" width="16" height="8" fill="#ffffff" stroke="#2b2b2b" stroke-width="2"/>
+<text x="2038.8" y="3249.9" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#555555">«component»</text>
+<text x="2051.3" y="3304.4" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Academic</text>
+<text x="1991.3" y="3360.6" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#1a1a1a">Activity Record</text>
 <polyline points="700,231.7 700,311.7" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="13 9" stroke-linejoin="miter"/>
 <polyline points="688,281.7 700,311.7 712,281.7" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="miter"/>
 <polyline points="1100,485.8 1200,485.8" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="13 9" stroke-linejoin="miter"/>
@@ -245,7 +252,7 @@
 <rect x="120" y="3328.9" width="64" height="34" fill="#dbe6f1" stroke="#2b2b2b" stroke-width="2.4"/>
 <text x="202" y="3359.9" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">FAIRLab-specific</text>
 <rect x="576.6" y="3328.9" width="64" height="34" fill="#ece3cf" stroke="#2b2b2b" stroke-width="2.4"/>
-<text x="658.6" y="3359.9" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">«reused FTA»</text>
+<text x="658.6" y="3359.9" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">«prior work»</text>
 <rect x="982" y="3328.9" width="64" height="34" fill="#ffffff" stroke="#2b2b2b" stroke-width="2.4" stroke-dasharray="10 7"/>
 <text x="1064" y="3359.9" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1a1a1a">external system</text>
 <polyline points="1414.1,3345.9 1478.1,3345.9" fill="none" stroke="#2b2b2b" stroke-width="2.6" stroke-dasharray="10 7" stroke-linejoin="miter"/>

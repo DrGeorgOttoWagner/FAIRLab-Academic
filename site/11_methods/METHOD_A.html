@@ -11,7 +11,7 @@
       
       
       
-        <link rel="prev" href="index.html">
+        <link rel="prev" href="END_TO_END_PIPELINE.html">
       
       
         <link rel="next" href="METHOD_B.html">
@@ -770,6 +770,34 @@
     
   
     Summary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="END_TO_END_PIPELINE.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    End-to-end pipeline
   
 
     
@@ -2195,7 +2223,7 @@
 
 <h1 id="method-a-rule-based-nlp">Method A: rule-based NLP<a class="headerlink" href="#method-a-rule-based-nlp" title="Permanent link">&para;</a></h1>
 <p><strong>Idea.</strong> Count positive and negative terms in the headline. No training data.</p>
-<p><strong>Origin.</strong> Reused unchanged from FinTechAdvisor, the author's earlier private work (<code>rule-news-sentiment/1.2</code>). Only the behaviour is described; the word list and code are not published.</p>
+<p><strong>Origin.</strong> Reused unchanged from the author's prior work (<code>rule-news-sentiment/1.2</code>). Only the behaviour is described; the word list and code are not published.</p>
 <p><strong>Tone score</strong>, with <span class="arithmatex">\(P\)</span> positive terms, <span class="arithmatex">\(N\)</span> negative terms and <span class="arithmatex">\(H\)</span> hits in total:</p>
 <div class="arithmatex">\[ s = \frac{P - N}{H}, \qquad \text{limited to } [-1, 1] \]</div>
 <table>
@@ -2222,7 +2250,7 @@
 </table>
 <p><strong>Expected Market Impact (EMI).</strong> Phrase and entity rules give a second, separate judgement about the likely market direction. EMI is never compared with the human labels. Methods B and C have no EMI.</p>
 <p><strong>Strength and weakness on E1.</strong> A polar label was usually right, but most polar headlines were missed: negative precision 0.902, negative recall 0.278 (<a href="../05_results/EXP-01_RESULTS.html">Table 3</a>).</p>
-<p><strong>Limits.</strong> Rules miss context and unusual wording. The evaluation covers the scoring component only, not FinTechAdvisor as a whole.</p>
+<p><strong>Limits.</strong> Rules miss context and unusual wording. The evaluation covers the scoring component only, not the prior work as a whole.</p>
 <p>More: <a href="../04_methodology/RESEARCH_METHODOLOGY.html">Research methodology</a>, <a href="../07_limitations/SCIENTIFIC_LIMITATIONS.html">Limitations</a>. Related method family: Loughran and McDonald (2011), <a href="../10_references/REFERENCES.html">References</a>. Method A does not implement their word list.</p>
 
 

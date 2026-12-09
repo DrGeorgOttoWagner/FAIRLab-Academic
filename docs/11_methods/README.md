@@ -16,3 +16,5 @@ Four kinds of processing are kept apart.
 *Methods A, B and C: processing and evaluation. Source: protocol v1.2-rc5.*
 
 The three scores are not comparable with each other and are not probabilities of being correct.
+
+The complete research and machine-learning pipeline, from the research questions to the frozen evidence, is described in [End-to-end research and ML pipeline](END_TO_END_PIPELINE.md) (R1-A34).

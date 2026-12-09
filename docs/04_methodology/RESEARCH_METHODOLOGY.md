@@ -19,7 +19,7 @@ The project follows the six phases of CRISP-DM (Shearer, 2000) iteratively, from
 | Data preparation | SEntFiN parsing and eligibility (E1/E2); benchmark de-duplication; FPB-overlap removal; FPB preparation and cross-validation groups; frozen BTC event dataset; market-data alignment | Frozen populations with id hashes | [P] §5 |
 | Modelling | Method A reused unchanged; Method B trained by grouped cross-validation and frozen; Method C applied as pretrained | Frozen Method B artefact; pinned Method C | [P] §3, §6 |
 | Evaluation | Experiment A (classification benchmark, RQ1); Experiment B (market reaction, RQ2–RQ4); supplementary EXT-01 and EXT-02; independent verification within the project | Official record; results tables; verification reports | [P] §7–§8, §10–§11 |
-| Deployment | FAIRLab DEV (implemented); Academic R1 PROD (planned); academic documentation and report | Accepted DEV release; this repository | D-132; [H] |
+| Deployment | FAIRLab DEV and Academic PROD, both running Release 1.0 (`2abed49`) from one common source; academic documentation and report | Release 1.0 deployment and qualification records; this repository | D-132; [H]; [V&V §8](../06_verification/VERIFICATION_AND_VALIDATION.md#8-release-10-qualification-and-independent-acceptance) |
 
 **Iterations.** The scope was revised several times before the protocol was fixed (D-044 → D-048 → D-060/D-062), and the protocol passed through draft.1 and rc1 – rc5. The chronology and its consequences (not blind, not pre-registered) are documented in [`RESEARCH_OBJECTIVES_AND_QUESTIONS.md`](../01_research/RESEARCH_OBJECTIVES_AND_QUESTIONS.md) §6.
 
@@ -73,7 +73,7 @@ Benchmark vs FPB overlap: 0 at the threshold. FinBERT's further pretraining on R
 |---|---|---|---|
 | Identity | `rule-news-sentiment/1.2` | `tfidf-lr/1.0` + artefact sha256 | `ProsusAI/finbert` at revision `0bc2ac10…` |
 | Paradigm | Lexicon and hand-written rules (the method family discussed by Loughran & McDonald, 2011; no claim that Method A implements that lexicon) | Bag-of-n-grams vector space with a linear probabilistic classifier | Transfer learning with a pretrained transformer (BERT-base architecture: 12 layers, hidden size 768, 12 heads, vocabulary 30,522) fine-tuned by its authors for three-class financial sentiment |
-| What FAIRLab did | **Reused unchanged** (author's prior work, FinTechAdvisor); headline only, source reliability 0.5 | **Trained by FAIRLab** on the prepared FPB sentences | **Applied as pretrained**; not fine-tuned by FAIRLab; inference only |
+| What FAIRLab did | **Reused unchanged** (author's prior work); headline only, source reliability 0.5 | **Trained by FAIRLab** on the prepared FPB sentences | **Applied as pretrained**; not fine-tuned by FAIRLab; inference only |
 | Configuration | As implemented | TF-IDF: lowercase, Unicode accent stripping, 1–2-grams, sublinear tf, l2 norm, no stop-word list, no feature cap; grid `min_df` ∈ {1, 2, 3}. LR: `C` ∈ {0.01, 0.1, 1, 10, 100}, balanced class weights, lbfgs, max_iter 2000, random_state 42 | `max_length` 64 with truncation (no evaluated text is truncated: maximum token lengths E1 38, E2 37, BTC 46); CPU float32; deterministic algorithms; seed 42 |
 | Label | Tone class: negative < −0.1 ≤ neutral ≤ 0.1 < positive | argmax of the predicted probabilities | argmax of softmax; label by name from `id2label` |
 | Separate output | Expected Market Impact (EMI) class, reported as a separate dimension | — | — |
@@ -126,7 +126,7 @@ Per method on E1 (E2 as sensitivity analysis) [§7]: accuracy; balanced accuracy
 
 ### 7.3 Coverage-aware pseudo-event baseline [§8.1; T-A2 Table 15]
 - **Candidates:** 15-minute grid times τ in the acquisition range R = [2026-09-28T00:00Z, 2026-11-28T00:00Z) with verified GDELT coverage and no collected record within the closed exclusion interval [τ − w, τ + w]. Candidate counts: **1,694 / 1,165 / 945 / 747 / 294** for w = 5 / 15 / 30 / 60 / 240.
-- **Selected sample:** from the candidate pool, a **sample of 274 pseudo-events per window** is drawn with a fixed seed (no shortfall). **All baseline statistics refer to the selected 274-event sample, not to the candidate pool.**
+- **Selected sample:** from the candidate pool, a **sample of 274 pseudo-events per window** is drawn with the fixed seed 42 + w, where w is the window length in minutes (no shortfall). **All baseline statistics refer to the selected 274-event sample, not to the candidate pool.**
 - **Interpretation:** the baseline represents times "without observed eligible news", not "without news".
 
 ### 7.4 Base rates [§8.2; T Table 10]
@@ -172,7 +172,7 @@ Defined after the protocol (D-110), authorised for execution on the frozen offic
 Defined after the protocol (D-110), authorised (D-128), executed in a pinned, previously qualified image (D-129) [X; R §6.1]:
 - **Outcome-blind selection** (recorded on 2026-11-30 before any EXT-02 output): population = the 274 events; eligible = all five windows complete and none of `CO_TIMED`, `OVERLAP_W` (60 min), `PRE_EVENT_NEWS` (60 min), `MACRO_RELEASE`, `COVERAGE_GAP`, `PRICE_REPORT`; strata = Method A tone class; the **first two** eligible events per stratum in (t0, item id) order; never by return or agreement.
 - **Technical state:** 1,000 closed candles per timeframe (daily, 4-hour, 1-hour) ending at or before t0, from separately acquired historical Binance candles; only bars whose close time is at or before t0; a mutation test (appending future bars does not change the snapshot) was part of acceptance.
-- **Engines:** the unchanged FinTechAdvisor technical-analysis engines, reused through an adapter.
+- **Engines:** the unchanged prior-work technical-analysis engines, reused through an adapter.
 - **Rule chain** (from the pinned implementation and the verified record; not modified or re-executed) [R §6.1]:
   1. *Per-timeframe technical direction*: bullish, bearish or neutral for each of daily, 4-hour and 1-hour (the "ladder").
   2. *Multi-timeframe alignment*: conflicting if at least one timeframe is bullish and at least one bearish; bullish- or bearish-aligned if all agree; partially aligned if some are directional and the rest neutral; otherwise neutral.
@@ -184,7 +184,7 @@ Defined after the protocol (D-110), authorised (D-128), executed in a pinned, pr
 
 | Safeguard | Content | Limit |
 |---|---|---|
-| Training data predate the BTC window | FPB (2014), SEntFiN headlines (2011–2015) and FinBERT's pretraining and fine-tuning (2019) predate 2026-09-28 … 2026-11-28; Method A's scoring code is byte-identical to a FinTechAdvisor version whose earliest verified existence (2026-09-27T18:50:45Z, Git commit metadata) precedes the window | Excludes outcome knowledge in training data, not general financial-language priors |
+| Training data predate the BTC window | FPB (2014), SEntFiN headlines (2011–2015) and FinBERT's pretraining and fine-tuning (2019) predate 2026-09-28 … 2026-11-28; Method A's scoring code is byte-identical to a prior-work version whose earliest verified existence (2026-09-27T18:50:45Z, Git commit metadata) precedes the window | Excludes outcome knowledge in training data, not general financial-language priors |
 | Method B selection | Benchmark and BTC texts excluded from training, grid search and nested CV (hash intersection, FPB-overlap removal) | — |
 | Inference | All methods process benchmark and BTC texts at inference only, once per run | — |
 | Order of operations | BTC classes computed and hashed before the join with market measures; no class depends on a market measure | — |

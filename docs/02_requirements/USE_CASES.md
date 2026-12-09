@@ -4,7 +4,7 @@
 
 [Open full size (SVG)](../03_architecture/diagrams/uml_use_case.svg)
 
-*UML use cases of FAIRLab R1. Own illustration. The planned Academic User role is not shown.*
+*UML use cases of FAIRLab R1. Own illustration. The Academic User role (`ACADEMIC_USER`) is defined in the common role model but not used in the Academic PROD evaluation instance; it is not shown.*
 
 | Scenario | Who | Steps | Result | Checked by |
 |---|---|---|---|---|
@@ -14,6 +14,10 @@
 | Inspect a benchmark | Researcher | AI Research Lab, Benchmark | Values with intervals | Acceptance test |
 | Inspect an event | Researcher | Market Reaction, choose an event | Reaction in five windows | Acceptance test |
 | Present to an examiner | Owner | Academic Presentation | Methodology; results only after approval | Evaluator test |
+| Sign in and get oriented | Academic Evaluator | Sign in through the FAIRLab Research Portal; read the welcome and onboarding dialog | Scope of the role explained | Independent Evaluator acceptance |
+| Run own analyses | Academic Evaluator | Choose a timeframe, run an agent or the team | Deterministic result stored as the Evaluator's own personal run, kept apart from other users and from the published results; no LLM-based analysis | Result-isolation qualification; independent Evaluator acceptance |
+| Review published research | Academic Evaluator | AI Research Lab, EXP-01 and EXP-02 | Published results with their limits; EXT-01 and EXT-02 not published in the application | Independent Evaluator acceptance |
+| Classify own text | Academic Evaluator | Sentiment Intelligence, "Classify your own headline" | NLP/ML/DL labels for the entered text; an illustration, never scientific evidence | Independent Evaluator acceptance |
 | Decide what may leave the system | Owner | Administration, data classes | Recorded decision | Server tests; last re-check open |
 
 ## Requirements and how they were checked
@@ -31,8 +35,8 @@
 | N3 | Time correctness | Market data, research subsystem | Mutation and leakage tests |
 | N4 | Data governance | Data governance | Acceptance test |
 | N5 | Security | Authentication and roles | Server permission tests |
-| N6 | Academic evaluation | Academic Presentation | Evaluator test |
+| N6 | Academic evaluation | Academic Presentation, Academic Evaluator role, publication approvals | Evaluator test; Release 1.0 qualification and independent Evaluator acceptance (GO within the tested scope) |
 
 **Not claimed:** complete traceability of every detailed requirement. The [requirements document](REQUIREMENTS_ENGINEERING.md) marks what is open.
 
-**Later requirements.** The academic portal (Academic User role, optional own key) came afterwards. It is separate from this list and not yet qualified.
+**Later requirements.** Academic PROD access through the FAIRLab Research Portal, the interactive Academic Evaluator role, the deterministic orchestration policy (D-194), the isolated Owner AI Worker, the academic activity record and the publication policy came afterwards. They are listed in [§3.10 of the requirements](REQUIREMENTS_ENGINEERING.md#310-requirements-from-r1-governance-decisions) and qualified in Release 1.0 ([V&V §8](../06_verification/VERIFICATION_AND_VALIDATION.md#8-release-10-qualification-and-independent-acceptance)). Bring Your Own AI is implemented but switched off: not authorised for R1.0 and not tested in the independent acceptance.

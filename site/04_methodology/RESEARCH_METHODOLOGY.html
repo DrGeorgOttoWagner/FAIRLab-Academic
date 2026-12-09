@@ -1113,6 +1113,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../11_methods/END_TO_END_PIPELINE.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    End-to-end pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../11_methods/METHOD_A.html" class="md-nav__link">
         
   
@@ -2839,9 +2867,9 @@
 </tr>
 <tr>
 <td>Deployment</td>
-<td>FAIRLab DEV (implemented); Academic R1 PROD (planned); academic documentation and report</td>
-<td>Accepted DEV release; this repository</td>
-<td>D-132; [H]</td>
+<td>FAIRLab DEV and Academic PROD, both running Release 1.0 (<code>2abed49</code>) from one common source; academic documentation and report</td>
+<td>Release 1.0 deployment and qualification records; this repository</td>
+<td>D-132; [H]; <a href="../06_verification/VERIFICATION_AND_VALIDATION.html#8-release-10-qualification-and-independent-acceptance">V&amp;V §8</a></td>
 </tr>
 </tbody>
 </table>
@@ -2984,7 +3012,7 @@
 </tr>
 <tr>
 <td>What FAIRLab did</td>
-<td><strong>Reused unchanged</strong> (author's prior work, FinTechAdvisor); headline only, source reliability 0.5</td>
+<td><strong>Reused unchanged</strong> (author's prior work); headline only, source reliability 0.5</td>
 <td><strong>Trained by FAIRLab</strong> on the prepared FPB sentences</td>
 <td><strong>Applied as pretrained</strong>; not fine-tuned by FAIRLab; inference only</td>
 </tr>
@@ -3085,7 +3113,7 @@
 <h3 id="73-coverage-aware-pseudo-event-baseline-81-t-a2-table-15">7.3 Coverage-aware pseudo-event baseline [§8.1; T-A2 Table 15]<a class="headerlink" href="#73-coverage-aware-pseudo-event-baseline-81-t-a2-table-15" title="Permanent link">&para;</a></h3>
 <ul>
 <li><strong>Candidates:</strong> 15-minute grid times τ in the acquisition range R = [2026-09-28T00:00Z, 2026-11-28T00:00Z) with verified GDELT coverage and no collected record within the closed exclusion interval [τ − w, τ + w]. Candidate counts: <strong>1,694 / 1,165 / 945 / 747 / 294</strong> for w = 5 / 15 / 30 / 60 / 240.</li>
-<li><strong>Selected sample:</strong> from the candidate pool, a <strong>sample of 274 pseudo-events per window</strong> is drawn with a fixed seed (no shortfall). <strong>All baseline statistics refer to the selected 274-event sample, not to the candidate pool.</strong></li>
+<li><strong>Selected sample:</strong> from the candidate pool, a <strong>sample of 274 pseudo-events per window</strong> is drawn with the fixed seed 42 + w, where w is the window length in minutes (no shortfall). <strong>All baseline statistics refer to the selected 274-event sample, not to the candidate pool.</strong></li>
 <li><strong>Interpretation:</strong> the baseline represents times "without observed eligible news", not "without news".</li>
 </ul>
 <h3 id="74-base-rates-82-t-table-10">7.4 Base rates [§8.2; T Table 10]<a class="headerlink" href="#74-base-rates-82-t-table-10" title="Permanent link">&para;</a></h3>
@@ -3146,7 +3174,7 @@
 <p>Defined after the protocol (D-110), authorised (D-128), executed in a pinned, previously qualified image (D-129) [X; R §6.1]:
 - <strong>Outcome-blind selection</strong> (recorded on 2026-11-30 before any EXT-02 output): population = the 274 events; eligible = all five windows complete and none of <code>CO_TIMED</code>, <code>OVERLAP_W</code> (60 min), <code>PRE_EVENT_NEWS</code> (60 min), <code>MACRO_RELEASE</code>, <code>COVERAGE_GAP</code>, <code>PRICE_REPORT</code>; strata = Method A tone class; the <strong>first two</strong> eligible events per stratum in (t0, item id) order; never by return or agreement.
 - <strong>Technical state:</strong> 1,000 closed candles per timeframe (daily, 4-hour, 1-hour) ending at or before t0, from separately acquired historical Binance candles; only bars whose close time is at or before t0; a mutation test (appending future bars does not change the snapshot) was part of acceptance.
-- <strong>Engines:</strong> the unchanged FinTechAdvisor technical-analysis engines, reused through an adapter.
+- <strong>Engines:</strong> the unchanged prior-work technical-analysis engines, reused through an adapter.
 - <strong>Rule chain</strong> (from the pinned implementation and the verified record; not modified or re-executed) [R §6.1]:
   1. <em>Per-timeframe technical direction</em>: bullish, bearish or neutral for each of daily, 4-hour and 1-hour (the "ladder").
   2. <em>Multi-timeframe alignment</em>: conflicting if at least one timeframe is bullish and at least one bearish; bullish- or bearish-aligned if all agree; partially aligned if some are directional and the rest neutral; otherwise neutral.
@@ -3165,7 +3193,7 @@
 <tbody>
 <tr>
 <td>Training data predate the BTC window</td>
-<td>FPB (2014), SEntFiN headlines (2011–2015) and FinBERT's pretraining and fine-tuning (2019) predate 2026-09-28 … 2026-11-28; Method A's scoring code is byte-identical to a FinTechAdvisor version whose earliest verified existence (2026-09-27T18:50:45Z, Git commit metadata) precedes the window</td>
+<td>FPB (2014), SEntFiN headlines (2011–2015) and FinBERT's pretraining and fine-tuning (2019) predate 2026-09-28 … 2026-11-28; Method A's scoring code is byte-identical to a prior-work version whose earliest verified existence (2026-09-27T18:50:45Z, Git commit metadata) precedes the window</td>
 <td>Excludes outcome knowledge in training data, not general financial-language priors</td>
 </tr>
 <tr>

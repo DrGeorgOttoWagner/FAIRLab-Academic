@@ -785,6 +785,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../11_methods/END_TO_END_PIPELINE.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    End-to-end pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../11_methods/METHOD_A.html" class="md-nav__link">
         
   
@@ -1441,6 +1469,17 @@
     <span class="md-ellipsis">
       
         3.9 Academic presentation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#310-requirements-from-r1-governance-decisions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.10 Requirements from R1 governance decisions
       
     </span>
   </a>
@@ -2603,6 +2642,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#310-requirements-from-r1-governance-decisions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.10 Requirements from R1 governance decisions
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -2659,7 +2709,7 @@
 
 
 <h1 id="requirements-engineering">Requirements engineering<a class="headerlink" href="#requirements-engineering" title="Permanent link">&para;</a></h1>
-<p>Sources: [RS] (requirements specification v0.2 with change sets CS-02 to CS-04); [DL] decisions D-011 … D-187; [P]; [ADR]; [MS]; [GOV]; [H]; [I]; [S10]; [ARCH]. Source keys are defined in <a href="../14_governance/SOURCE_KEYS.html">Source keys</a>.</p>
+<p>Sources: [RS] (requirements specification v0.2 with change sets CS-02 to CS-04); [DL] decisions D-011 … D-194 and the final-acceptance decisions FA-D1, FA-D2; [RM]; [FA]; [P]; [ADR]; [MS]; [GOV]; [H]; [I]; [S10]; [ARCH]. Source keys are defined in <a href="../14_governance/SOURCE_KEYS.html">Source keys</a>.</p>
 <h2 id="0-basis-and-conventions">0. Basis and conventions<a class="headerlink" href="#0-basis-and-conventions" title="Permanent link">&para;</a></h2>
 <ul>
 <li><strong>Documented requirements only.</strong> Every requirement below is taken from the requirements specification [RS] or from a recorded decision [DL]. No requirement is inferred retrospectively from the implementation.</li>
@@ -2679,14 +2729,14 @@
 </thead>
 <tbody>
 <tr>
-<td>Project owner (student, developer, author; owner of the FinTechAdvisor prior work)</td>
+<td>Project owner (student, developer, author; owner of the prior work)</td>
 <td>Research, product direction, all approvals; FAIRLab research concept, objectives, requirements, architectural decisions and scientific direction originate from the owner</td>
 <td>[RS] §2; D-183</td>
 </tr>
 <tr>
 <td>IU examiner / academic evaluator</td>
-<td>Traceable, verifiable evidence; read-only access to the accepted academic release</td>
-<td>[RS] STK-003; D-073</td>
+<td>Traceable, verifiable evidence; individual, authenticated, interactive access to the operational Academic PROD instance through the FAIRLab Research Portal (Academic Evaluator role, §1.2; D-073 originally foresaw read-only access)</td>
+<td>[RS] STK-003; D-073; D-185 – D-187</td>
 </tr>
 <tr>
 <td>Target user: cryptocurrency and financial research analyst</td>
@@ -2731,9 +2781,14 @@
 <td>PLT-003; [H] §3.10</td>
 </tr>
 <tr>
-<td>Academic Evaluator</td>
-<td>Read-only academic presentation; no administrative, operational, run or LLM control; results only after publication approval (G-7)</td>
-<td>PLT-005; D-073; D-121; [H] §3.9–§3.10</td>
+<td>Academic Evaluator (<code>ACADEMIC_EVALUATOR</code>)</td>
+<td>Interactive access to the operational application on Academic PROD: own deterministic agent and team analyses, stored as the Evaluator's own PERSONAL runs and isolated from other users and from the published scientific results; NLP/ML/DL inference on own texts; the published research results (EXP-01 and EXP-02 under publication approval, §3.9). No administration or governance access and no LLM-based analysis (the Owner's AI resources are excluded; Bring Your Own AI is switched off). A welcome and onboarding dialog explains the scope. The Owner may access the Evaluator's analyses for authorised academic governance and evaluation documentation (§3.10)</td>
+<td>PLT-005; D-073 (read-only, superseded); D-121; D-185 – D-187; D-186; [H] §3.9–§3.10; [FA]</td>
+</tr>
+<tr>
+<td>Academic User (<code>ACADEMIC_USER</code>)</td>
+<td>Defined in the common role model (D-185 – D-187); not used in the Academic PROD evaluation instance of R1.0</td>
+<td>D-185 – D-187</td>
 </tr>
 </tbody>
 </table>
@@ -2759,7 +2814,7 @@
 <td>STK-003</td>
 </tr>
 <tr>
-<td>Demonstrate that no FinTechAdvisor proprietary asset is included without approval</td>
+<td>Demonstrate that no proprietary prior-work asset is included without approval</td>
 <td>STK-004</td>
 </tr>
 <tr>
@@ -2832,7 +2887,7 @@
 <td>DATA-013</td>
 <td>Expose per-provider status, last success, errors, statistics and freshness, with retry and back-off</td>
 <td>[RS] CS-03</td>
-<td>Implemented; display defect FR-03 (S4) open ([H] §5)</td>
+<td>Implemented; display defect FR-03 (S4) ([H] §5) corrected in a later release candidate (<code>3d054ee</code>)</td>
 </tr>
 <tr>
 <td>—</td>
@@ -2948,7 +3003,7 @@
 <td>D-131</td>
 <td>Technical confirmation (OD-X6) in the market agent as a functional heuristic only, with no claim of predictive value</td>
 <td>D-131, D-163</td>
-<td>Implemented ([H] entry condition EN-9: enabled)</td>
+<td>Implemented; environment-specific runtime setting: enabled in DEV ([H] entry condition EN-9), switched off in Academic PROD (§3.10)</td>
 </tr>
 <tr>
 <td>D-155</td>
@@ -2966,7 +3021,7 @@
 <td>AGT-014, AGT-019</td>
 <td>Persist an observable execution trace; visualise only stored, real execution events</td>
 <td>[RS] CS-02/CS-04</td>
-<td>Implemented; timeline labelling defect FR-06 (S3) open ([H] §5)</td>
+<td>Implemented; timeline labelling defect FR-06 (S3) ([H] §5) corrected in <code>a9b88f0</code>; final check of FR-06 and DC-REF closed on 2026-12-09 (R1-A20): FR-06 verified by its regression test and by a live Academic PROD run of Release 1.0 with a real Orchestrator LLM interpretation, labelled "LLM-assisted interpretation"; DC-REF accepted on its passed regression test, <strong>not exercised live</strong> through the data-classes card (<a href="../14_governance/RELEASE_AND_STATUS.html">status</a>)</td>
 </tr>
 <tr>
 <td>D-099 (five-analyst team)</td>
@@ -3044,15 +3099,15 @@
 </tr>
 <tr>
 <td>D-138 … D-150, D-175, D-180</td>
-<td>Data classes for external transmission: default deny; decided classes by record or policy; hard-denied classes (publisher content, research data, other-venue market data, raw market data, FinTechAdvisor code and configuration) can never be sent</td>
+<td>Data classes for external transmission: default deny; decided classes by record or policy; hard-denied classes (publisher content, research data, other-venue market data, raw market data, prior-work code and configuration) can never be sent</td>
 <td>D-138 – D-150, D-175, D-180; [GOV]</td>
 <td>Implemented ([H] §3.12; [I] checks 3.1–3.3)</td>
 </tr>
 <tr>
 <td>D-165 … D-169</td>
-<td>Activation conditions: private DEV only; manual execution by the owner account only; per-component authorisation; model selection only among discovered models; staged activation of the five components</td>
+<td>Activation conditions: originally private DEV only; manual execution by the owner account only; per-component authorisation; model selection only among discovered models; staged activation of the five components</td>
 <td>D-165 – D-169</td>
-<td>Implemented ([H] §3.3, §3.4)</td>
+<td>Implemented ([H] §3.3, §3.4). The environment condition is extended for R1.0: on Academic PROD the Owner's private AI resources are used only through the isolated Owner AI Worker (§3.10, R-GOV-3); the Academic Evaluator never uses them</td>
 </tr>
 <tr>
 <td>D-177</td>
@@ -3070,13 +3125,13 @@
 <td>D-132</td>
 <td>Academic PROD has no live LLM execution</td>
 <td>D-132</td>
-<td><strong>Superseded by D-185</strong>: optional own-key AI for the Academic User, not yet qualified</td>
+<td><strong>Superseded</strong> by D-185 and the Owner AI Worker design (§3.10): Owner-only, manual LLM assessments through the isolated worker. Bring Your Own AI (own-key AI, D-185) is implemented but switched off: not authorised for R1.0 and not tested in the independent acceptance</td>
 </tr>
 <tr>
 <td>AGT-021 (original wording)</td>
 <td>Earlier provider policy</td>
 <td>[RS] CS-04</td>
-<td>Superseded by D-034, D-137, D-179 (private DEV, owner-only, manual use)</td>
+<td>Superseded by D-034, D-137, D-179 (owner-only, manual use; originally private DEV only, on Academic PROD through the Owner AI Worker, §3.10)</td>
 </tr>
 </tbody>
 </table>
@@ -3156,7 +3211,7 @@
 <td>—</td>
 <td>Wording: association, not causation; event time is the first GDELT observation, not publication</td>
 <td>[P] §8, §9</td>
-<td>Implemented; status-badge wording defect FR-04 (S3) open ([H] §3.7, §5)</td>
+<td>Implemented; status-badge wording defect FR-04 (S3) ([H] §3.7, §5) corrected in a later release candidate (<code>3d054ee</code>)</td>
 </tr>
 </tbody>
 </table>
@@ -3187,7 +3242,7 @@
 <td>SEC-015</td>
 <td>Security audit without secrets</td>
 <td>[RS] CS-04</td>
-<td>Implemented; audit-detail rendering defect FR-01 (S3) open ([H] §5)</td>
+<td>Implemented; audit-detail rendering defect FR-01 (S3) ([H] §5) corrected in a later release candidate (<code>3d054ee</code>)</td>
 </tr>
 <tr>
 <td>D-176</td>
@@ -3210,9 +3265,9 @@
 <tbody>
 <tr>
 <td>D-073, PLT-005</td>
-<td>Evaluators receive individual read-only accounts on a separate Academic PROD release only; never access to DEV</td>
+<td>Evaluators receive individual accounts on the separate Academic PROD instance only; never access to DEV</td>
 <td>D-073; [RS] CS-02</td>
-<td>Role implemented and tested on DEV ([H] §3.9); Academic PROD <strong>not deployed</strong> <strong>The Evaluator-only part is superseded by D-185 to D-187.</strong></td>
+<td>Implemented: Academic PROD is operational behind the FAIRLab Research Portal with authenticated access only (Release 1.0); the role is defined and qualified in both environments with DEV test accounts. The original read-only scope is superseded by D-185 to D-187: the Academic Evaluator works interactively within the limits of §1.2</td>
 </tr>
 <tr>
 <td>D-075, ADR-05</td>
@@ -3224,13 +3279,13 @@
 <td>D-121</td>
 <td>Official experiment results are visible to Evaluators only under a publication approval (G-7)</td>
 <td>D-121, D-122</td>
-<td>Implemented; <strong>no G-7 approval recorded yet</strong> ([H] §1)</td>
+<td>Implemented; publication approvals recorded on the official experiment pins of EXP-01 and EXP-02 (D-186, 2026-12-06); EXT-01 and EXT-02 are not published in the Evaluator application (OD-P5)</td>
 </tr>
 <tr>
 <td>D-132</td>
 <td>Academic PROD: permanent academic presentation, Evaluator-only access, no normal mode, no administration, no live LLM execution, no operational mutation controls; future portal https://fairlab.georgottowagner.com</td>
 <td>D-132</td>
-<td><strong>Superseded in part by D-185 to D-187</strong>: interactive <code>ACADEMIC_USER</code> role; own-key AI optional; implementation and qualification by WP-PORTAL pending</td>
+<td><strong>Superseded in part by D-185 to D-187</strong>: the portal https://fairlab.georgottowagner.com is operational (Release 1.0); the Academic Evaluator works interactively (§1.2); the Owner also uses Academic PROD, with Owner-only LLM assessments through the isolated Owner AI Worker; the <code>ACADEMIC_USER</code> role is defined but not used in the evaluation instance; Bring Your Own AI implemented but switched off</td>
 </tr>
 <tr>
 <td>UI-006</td>
@@ -3242,7 +3297,63 @@
 <td>D-161</td>
 <td>Attributed contextual Fear &amp; Greed display in Academic R1 PROD</td>
 <td>D-161</td>
-<td>Planned with Academic PROD</td>
+<td>Implemented on Academic PROD (Release 1.0): attributed daily context in the shared agent pages, never a directional input</td>
+</tr>
+</tbody>
+</table>
+<h3 id="310-requirements-from-r1-governance-decisions">3.10 Requirements from R1 governance decisions<a class="headerlink" href="#310-requirements-from-r1-governance-decisions" title="Permanent link">&para;</a></h3>
+<p>These requirements were set by Owner decisions after the requirements specification and are implemented in Release 1.0 (commit <code>2abed49</code>). Their qualification is summarised in <a href="../06_verification/VERIFICATION_AND_VALIDATION.html#8-release-10-qualification-and-independent-acceptance">V&amp;V §8</a>.</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requirement (summary)</th>
+<th>Source</th>
+<th>R1 status (evidence)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R-GOV-1</td>
+<td><strong>Environment independence.</strong> DEV and Academic PROD share one application source and one role and RBAC model; their databases, accounts, credentials, stored analyses, AI provider configuration and runtime settings are isolated and never synchronised. Runtime settings may differ by environment (for example technical confirmation OD-X6: on in DEV, off in Academic PROD)</td>
+<td>D-014; D-185 – D-187; Owner configuration-management decision (2026-12-08)</td>
+<td>Implemented; both environments run <code>2abed49</code> and were qualified independently; post-deployment checks confirmed accounts, settings and stored analyses unchanged ([RM])</td>
+</tr>
+<tr>
+<td>R-GOV-2</td>
+<td><strong>Deterministic decision authority (D-194).</strong> The integrated assessment of the Central AI Orchestrator and its decision authority are deterministic: fixed, versioned rules (directional rules D1–D6, active on Academic PROD since 2026-12-08). Optional LLM assessments explain only and never change a deterministic output. Runs recorded before the policy keep their original state ("abstained, policy pending")</td>
+<td>D-194; D-156; D-174</td>
+<td>Implemented; regression of the Orchestrator consistency passed in the Release 1.0 qualification</td>
+</tr>
+<tr>
+<td>R-GOV-3</td>
+<td><strong>Isolated Owner AI Worker.</strong> On Academic PROD the Owner's private AI resources are used only through an isolated Owner AI Worker: a separate container with its own credential store, signed and non-replayable requests, budgets and its own log. Only manual runs started by the Owner use it; scheduled and event-driven runs never do; the Academic Evaluator can never use it</td>
+<td>D-164; D-167; Owner AI Worker design (2026-12)</td>
+<td>Implemented; unchanged by the Release 1.0 deployment ([RM])</td>
+</tr>
+<tr>
+<td>R-GOV-4</td>
+<td><strong>Academic Evaluator scope.</strong> Interactive access as in §1.2: own deterministic agent and team analyses as isolated PERSONAL runs; NLP/ML/DL inference on own texts; published research results; no administration, governance or LLM-based analysis; welcome and onboarding dialog. The Owner may access the Evaluator's analyses for authorised academic governance and evaluation documentation</td>
+<td>D-185 – D-187; D-075; ADR-05</td>
+<td>Implemented; qualified for both roles; independent Evaluator acceptance GO within the tested scope ([FA])</td>
+</tr>
+<tr>
+<td>R-GOV-5</td>
+<td><strong>Academic activity record.</strong> An append-only record of the Academic Evaluator's activity, separate from the security audit log, without secrets, entered texts or IP addresses; viewable by the Owner only; deleted manually, at the latest 12 months after the evaluation. Automatic page-refresh entries are recorded and are not manual Evaluator actions</td>
+<td>D-185 – D-187; academic access decisions (2026-12)</td>
+<td>Implemented; all activity records unchanged by the Release 1.0 deployment ([RM])</td>
+</tr>
+<tr>
+<td>R-GOV-6</td>
+<td><strong>Publication policy.</strong> EXP-01 and EXP-02 are published interactively to the Academic Evaluator under publication approvals on the official experiment pins. EXT-01 and EXT-02 (executed and independently verified supplementary research) are documented in this repository; their detailed results are not published in the Evaluator application, and the Owner retains authorised access</td>
+<td>D-121; D-186; OD-P5</td>
+<td>Implemented; the EXT access policy passed the Release 1.0 regression</td>
+</tr>
+<tr>
+<td>R-GOV-7</td>
+<td><strong>Bring Your Own AI.</strong> Own-key AI access for academic users is implemented but switched off</td>
+<td>D-185</td>
+<td>Not authorised for R1.0 and not tested in the independent acceptance; no availability is claimed</td>
 </tr>
 </tbody>
 </table>
@@ -3265,7 +3376,7 @@
 </tr>
 <tr>
 <td><strong>Provenance</strong></td>
-<td>Frozen datasets with content hash (DATA-008); model identity per prediction (SW-004); contribution register FTA prior work / third party / new (PROV-001); immutable FTA baseline committed unchanged first (PROV-002, PROV-004); every reported metric traceable to a run (STK-003)</td>
+<td>Frozen datasets with content hash (DATA-008); model identity per prediction (SW-004); contribution register prior work / third party / new (PROV-001); immutable prior-work baseline committed unchanged first (PROV-002, PROV-004); every reported metric traceable to a run (STK-003)</td>
 <td>[RS]</td>
 <td>[I] checks 1.3, 2.3, 6.1–6.9</td>
 </tr>
@@ -3291,7 +3402,7 @@
 <td><strong>Security: environments</strong></td>
 <td>DEV and release isolated; DEV reachable only through an encrypted tunnel; release only via HTTPS (SEC-015, INF-001, INF-003)</td>
 <td>[RS]</td>
-<td>DEV verified as private ([H]); release environment not yet deployed</td>
+<td>DEV verified as private ([H]); Academic PROD deployed (Release 1.0), reached only through the FAIRLab Research Portal over HTTPS with authenticated access; data, accounts, credentials, provider configuration and runtime settings isolated from DEV (§3.10)</td>
 </tr>
 <tr>
 <td><strong>Secrets</strong></td>
@@ -3307,7 +3418,7 @@
 </tr>
 <tr>
 <td><strong>IP separation</strong></td>
-<td>No FinTechAdvisor code without owner approval, attribution and provenance (IP-001, IP-002, PLT-011); trading modules not imported</td>
+<td>No prior-work code without owner approval, attribution and provenance (IP-001, IP-002, PLT-011); trading modules not imported</td>
 <td>[RS]</td>
 <td>[I] check 2.3 (protected paths unchanged)</td>
 </tr>
@@ -3333,7 +3444,7 @@
 <td><strong>Release immutability</strong></td>
 <td>Each academic release deployed from a tagged, checksummed artefact after owner approval (INF-005)</td>
 <td>[RS]</td>
-<td>Pending (Academic PROD)</td>
+<td>Partly met: Release 1.0 (commit <code>2abed49</code>) is deployed to Academic PROD from a recorded image with its source commit ([RM]); the formal R1.0 freeze tag needs separate Owner approval</td>
 </tr>
 </tbody>
 </table>
@@ -3396,7 +3507,7 @@
 <td>IU Task 2: working prototype applying AI to unstructured data</td>
 <td>IU-001</td>
 <td>Whole platform</td>
-<td>[H] verdict READY FOR OWNER ACCEPTANCE</td>
+<td>[H] verdict READY FOR OWNER ACCEPTANCE (<code>f473a49</code>); Release 1.0 (<code>2abed49</code>): full regression suite 1,948 passed, 180 skipped, 1 outdated test expectation (corrected in <code>03bd8a2</code>); qualification on isolated copies with Academic PROD and DEV data for both roles; post-deployment checks on Academic PROD with the scientific fingerprint (23 entries) equal to its baseline; independent Evaluator acceptance: CONDITIONAL GO (no P0), then GO within the tested scope after the corrections (<a href="../06_verification/VERIFICATION_AND_VALIDATION.html#8-release-10-qualification-and-independent-acceptance">V&amp;V §8</a>)</td>
 </tr>
 <tr>
 <td>8</td>
@@ -3422,9 +3533,9 @@
 <tr>
 <td>11</td>
 <td>Academic presentation to evaluators</td>
-<td>D-073; D-075; D-121; D-132</td>
-<td>Academic Presentation Mode, Evaluator role, publication approval</td>
-<td>[H] §3.9 (DEV); Academic PROD and G-7 pending</td>
+<td>D-073; D-075; D-121; D-132; D-185 – D-187; D-186; OD-P5</td>
+<td>Academic Presentation Mode, Evaluator role, publication approvals, academic activity record</td>
+<td>[H] §3.9 (DEV); Release 1.0 qualification for both roles and independent Evaluator acceptance on Academic PROD (<a href="../06_verification/VERIFICATION_AND_VALIDATION.html#8-release-10-qualification-and-independent-acceptance">V&amp;V §8</a>); EXP-01 and EXP-02 published (D-186)</td>
 </tr>
 <tr>
 <td>12</td>
@@ -3452,7 +3563,7 @@
 </thead>
 <tbody>
 <tr>
-<td>Five-analyst team, including a Computational Intelligence Analyst and the full import of the FinTechAdvisor market-intelligence stack</td>
+<td>Five-analyst team, including a Computational Intelligence Analyst and the full import of the prior-work market-intelligence stack</td>
 <td>D-099, D-100; [5A]</td>
 </tr>
 <tr>
@@ -3477,7 +3588,7 @@
 </tr>
 <tr>
 <td>Bring-your-own-account access</td>
-<td>Was outside Task 2 scope (D-132); <strong>now part of Academic PROD through WP-PORTAL (D-185)</strong>, not yet qualified</td>
+<td>Was outside Task 2 scope (D-132); foreseen by D-185 and implemented, but switched off: not authorised for R1.0 and not tested in the independent acceptance</td>
 </tr>
 </tbody>
 </table>

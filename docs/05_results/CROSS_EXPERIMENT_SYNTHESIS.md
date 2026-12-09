@@ -32,7 +32,7 @@ Source: [R] §2.6.
 | The class-conditional market reactions (EXP-02) | The deterministic Central AI Orchestrator and its direction table (D1–D6) |
 | Pre-event movement (EXT-01) | Technical directional markers and historical replay variants |
 | Six technical-context illustrations (EXT-02) | The rules of the Market Analyst, Macro and News agents |
-| | The LLM-based assessments (real executions in DEV) |
+| | The LLM-based assessments (real executions, Owner only; on Academic PROD through the isolated Owner AI Worker) |
 | | Data governance and presentation modes |
 
 **Individual methods vs the complete system.** Empirical support in R1 exists only for statements about individual classification methods (against human labels) and about descriptive class-conditional market reactions. **No R1 experiment evaluates the complete multi-agent system**, its integrated direction or its LLM component; the functional acceptance test verifies function, not analytical effectiveness [R §7].

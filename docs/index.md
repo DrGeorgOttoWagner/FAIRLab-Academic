@@ -16,12 +16,12 @@ Artificial Intelligence · FinTech · Digital Asset Markets · Systems & Softwar
 
 </div>
 
-[![FAIRLab Overview](assets/screenshots/overview.png)](12_showcase/OVERVIEW.md)
+[![FAIRLab Overview](assets/screenshots/r1/FAIRLab_R1.0_01-02_overview_live_market_4h_markers.jpg)](12_showcase/OVERVIEW.md)
 
-*FAIRLab Overview with the BTC/USDT chart and the analysis markers.*
+*FAIRLab Release 1.0 Overview: the BTC/USDT chart (4H) with the research-news, integrated-assessment, macro and replay markers (Owner view).*
 
-!!! note "Preview pictures"
-    Genuine screenshots from the rehearsal build `7a0a7ab-plus-e680ad9-llm`, not the accepted release. They will be replaced after the final release is accepted.
+!!! note "Final release pictures"
+    Unmodified screenshots of FAIRLab Release 1.0 (commit `2abed49`), captured on Academic PROD on 2026-12-09. All pictures: [application showcase](12_showcase/README.md).
 
 ## About FAIRLab
 
@@ -75,7 +75,7 @@ FAIRLab addresses these challenges through a comparative and evidence-oriented r
 - Technical market context across multiple timeframes.
 - Data provenance, methodological limitations and uncertainty.
 
-Release 1 focuses on BTC/USDT as a single-market research case study, establishing a foundation for subsequent research into more comprehensive financial intelligence architectures.
+Release 1.0 focuses on BTC/USDT as a single-market research case study, establishing a foundation for subsequent research into more comprehensive financial intelligence architectures.
 
 [![Research framework](assets/figures/fig_research_framework.svg)](assets/figures/fig_research_framework.svg)
 
@@ -103,7 +103,7 @@ A lexicon-based financial sentiment engine employing deterministic scoring and c
 
 ### Method B — Classical machine learning
 
-A supervised sentiment classification model combining TF-IDF text representations with logistic regression, trained on the Financial PhraseBank dataset and frozen before the official evaluation. [Method B](11_methods/METHOD_B.md)
+A supervised sentiment classification model combining TF-IDF text representations with logistic regression, trained on the Financial PhraseBank dataset and frozen before the official evaluation. [Method B](11_methods/METHOD_B.md) · [end-to-end research and ML pipeline](11_methods/END_TO_END_PIPELINE.md)
 
 ### Method C — Deep learning and transformers
 
@@ -127,52 +127,52 @@ FAIRLab integrates four specialist analytical agents, coordinated by a Central A
 
 Processes financial news information, identifies relevant topics, groups related stories and reports source coverage and information-quality limitations.
 
-[![News Agent: status and the two analyses side by side](assets/screenshots/news_agent.png)](12_showcase/NEWS_AGENT.md)
+[![News Agent: status and the two analyses side by side](assets/screenshots/r1/FAIRLab_R1.0_03-02_news_agent_identity_deterministic_and_llm_analysis.jpg)](12_showcase/NEWS_AGENT.md)
 
-*News Agent: status and the two analyses side by side.*
+*News Agent: deterministic and LLM-based analysis side by side (Owner view).*
 
 ### Market Sentiment Agent
 
 Combines the outputs of the three sentiment classification methodologies, compares their distributions and agreement, and incorporates complementary sentiment context.
 
-[![Market Sentiment Agent for Methods A, B and C](assets/screenshots/market_sentiment_agent.png)](12_showcase/MARKET_SENTIMENT_AGENT.md)
+[![Market Sentiment Agent for Methods A, B and C](assets/screenshots/r1/FAIRLab_R1.0_04-02_market_sentiment_methods_abc_distributions_agreement.jpg)](12_showcase/MARKET_SENTIMENT_AGENT.md)
 
-*Market Sentiment Agent for Methods A, B and C.*
+*Market Sentiment Agent: distributions and agreement of Methods A, B and C.*
 
 ### Macro Agent
 
 Analyses official macroeconomic information, monetary policy communications and scheduled economic events.
 
-[![Macro Agent: policy tone from official texts](assets/screenshots/macro_agent.png)](12_showcase/MACRO_AGENT.md)
+[![Macro Agent: policy tone from official texts](assets/screenshots/r1/FAIRLab_R1.0_05-02_macro_release_list_detailed_evidence_uncertainty.jpg)](12_showcase/MACRO_AGENT.md)
 
-*Macro Agent: policy tone from official texts.*
+*Macro Agent: release markers, detailed evidence and heuristic confidence.*
 
 ### Market Analyst Agent
 
 Performs deterministic technical market analysis using closed market candles, multiple timeframes, trend, momentum, volatility, market structure, support and resistance.
 
-[![Market Analyst Agent: technical assessment](assets/screenshots/market_analyst_agent.png)](12_showcase/MARKET_ANALYST_AGENT.md)
+[![Market Analyst Agent: technical assessment](assets/screenshots/r1/FAIRLab_R1.0_06-04_market_analyst_liquidity_multitimeframe_atr_adx_findings.jpg)](12_showcase/MARKET_ANALYST_AGENT.md)
 
-*Market Analyst Agent: technical assessment.*
+*Market Analyst Agent: multi-timeframe assessment, OHLCV-derived liquidity, ATR and ADX.*
 
 ### Central AI Orchestrator
 
 Coordinates the specialist agents, constructs a shared evidence package and integrates their findings according to documented deterministic rules.
 
-[![Central AI Orchestrator: fixed-rule assessment (left) and LLM-based assessment (right)](assets/screenshots/orchestrator.png)](12_showcase/ORCHESTRATOR.md)
+[![Central AI Orchestrator: fixed-rule assessment (left) and LLM-based assessment (assets/screenshots/r1/FAIRLab_R1.0_02-01_orchestrator_integrated_assessment.jpg)](12_showcase/ORCHESTRATOR.md)
 
-*Central AI Orchestrator: fixed-rule assessment (left) and LLM-based assessment (right).*
+*Central AI Orchestrator: deterministic integrated assessment (left) and the explanatory LLM-based assessment (right, Owner only).*
 
 Optional LLM-assisted assessments complement deterministic analytical evidence without replacing its calculation logic or decision authority. Their availability depends on the authorised execution environment and applicable data governance policies.
 
-!!! info "Qualified Release 1 configuration"
-    Release 1 runs in the private DEV environment (candidate `a9b88f0`; final verification and Owner acceptance open). There, an LLM assessment is started by hand by the owner account only, sees only released data, has no decision authority and changes nothing; scheduled and event-driven runs never use a model. The Academic PROD environment is planned and not deployed; no LLM configuration for it is qualified yet. Details: [agents](11_methods/AGENTS.md), [system architecture](03_architecture/SYSTEM_ARCHITECTURE.md), [release status](14_governance/RELEASE_AND_STATUS.md).
+!!! info "FAIRLab Release 1.0 configuration"
+    **FAIRLab Release 1.0 (R1.0).** The application runs in two environments built from one common source (commit `2abed49`): the private DEV environment and the Academic PROD environment behind the operational [FAIRLab Research Portal](https://fairlab.georgottowagner.com), with authenticated access. Their data, accounts, configuration and stored analyses are kept separate. The Central AI Orchestrator's decision authority is deterministic (D-194). An LLM assessment is started by hand by the Owner only, through an isolated Owner AI Worker; it explains and never decides. The Academic Evaluator never uses the Owner's private AI resources, and Bring Your Own AI is switched off. Details: [agents](11_methods/AGENTS.md), [system architecture](03_architecture/SYSTEM_ARCHITECTURE.md), [release status](14_governance/RELEASE_AND_STATUS.md).
 
 The functional implementation of this architecture establishes the engineering foundation for future scientific evaluation of multi-agent analytical effectiveness.
 
 ## Scientific research programme
 
-Release 1 comprises two official experiments and two supplementary investigations.
+Release 1.0 comprises two official experiments and two supplementary investigations.
 
 | Study | Content | Results |
 |---|---|---|
@@ -181,13 +181,15 @@ Release 1 comprises two official experiments and two supplementary investigation
 | **EXT-01** — Pre-event and post-event market behaviour | Supplementary investigation of market behaviour surrounding the first observation of financial news | [EXT-01](05_results/EXT-01_RESULTS.md) |
 | **EXT-02** — Historical technical market context | Six illustrative case studies examining the relationship between news sentiment and historical multi-timeframe technical market conditions | [EXT-02](05_results/EXT-02_RESULTS.md) |
 
+EXP-01 and EXP-02 are published interactively in the Academic Evaluator application. EXT-01 and EXT-02 were executed and independently verified; as supplementary research they are documented here, and their detailed results are not published in the Evaluator application. The whole research pipeline is described in the [end-to-end research and ML pipeline](11_methods/END_TO_END_PIPELINE.md).
+
 The research explicitly distinguishes classification performance from market informational value and does not claim causal relationships, predictive effectiveness or trading profitability.
 
 The experiments run in the AI Research Lab of the application:
 
-[![AI Research Lab: official benchmark of Methods A, B and C on SEntFiN E1](assets/screenshots/ai_research_lab.png)](12_showcase/AI_RESEARCH_LAB.md)
+[![AI Research Lab: official benchmark of Methods A, B and C on SEntFiN E1](assets/screenshots/r1/FAIRLab_R1.0_07-08_benchmark_exp01_e1_performance.jpg)](12_showcase/AI_RESEARCH_LAB.md)
 
-*AI Research Lab: official benchmark of Methods A, B and C on SEntFiN E1.*
+*AI Research Lab: official EXP-01 benchmark of Methods A, B and C on SEntFiN E1.*
 
 Method: [research methodology](04_methodology/RESEARCH_METHODOLOGY.md), [data dictionary](04_methodology/DATA_DICTIONARY.md), [statistics](04_methodology/STATISTICS.md).
 
@@ -240,18 +242,18 @@ FAIRLab follows a structured engineering approach, integrating:
 - Role-based access control and authentication.
 - Data governance and source eligibility policies.
 - Protected scientific evidence and reproducibility mechanisms.
-- Separate development and academic deployment environments.
+- One common application source for the DEV and Academic PROD environments, with isolated data, accounts and configuration.
 
 [![System architecture](03_architecture/diagrams/uml_component_overview.svg)](03_architecture/diagrams/uml_component_overview.svg)
 
 [Open full size (SVG)](03_architecture/diagrams/uml_component_overview.svg) · [Requirements](02_requirements/REQUIREMENTS_ENGINEERING.md) · [Use cases](02_requirements/USE_CASES.md) · [System architecture](03_architecture/SYSTEM_ARCHITECTURE.md) · [Software architecture](03_architecture/SOFTWARE_ARCHITECTURE.md) · [Diagrams](03_architecture/DIAGRAMS.md)
 
-The engineering documentation distinguishes newly developed FAIRLab components, reused components from the author's earlier FinTechAdvisor platform, open-source-derived elements and third-party technologies.
+The engineering documentation distinguishes newly developed FAIRLab components, components reused from the author's earlier private work, open-source-derived elements and third-party technologies.
 
 | Part | Origin |
 |---|---|
 | Study, experiments, agents in their R1 form, Orchestrator rules, Research Lab | Developed in this project |
-| Rule-based engine (Method A), technical analysis, base of news and orchestration | Reused from FinTechAdvisor, the author's earlier work |
+| Rule-based engine (Method A), technical analysis, base of news and orchestration | Reused from the author's prior work, unchanged where stated ([provenance](03_architecture/SOFTWARE_ARCHITECTURE.md#8-reuse-fintechadvisor-prior-work-third-party-components-and-fairlab-specific-work)) |
 | Parts of the orchestration base | Derived from TradingAgents (Apache-2.0) |
 | FinBERT, scikit-learn, PyTorch, datasets | Third parties, see [References](10_references/REFERENCES.md) |
 
@@ -271,11 +273,11 @@ More: [verification and validation](06_verification/VERIFICATION_AND_VALIDATION.
 
 ## Academic context and research continuity
 
-FAIRLab Release 1 was developed within the M.Sc. Applied Artificial Intelligence programme at IU International University of Applied Sciences, as part of the AI in FinTech research project on unstructured financial data.
+FAIRLab Release 1.0 was developed within the M.Sc. Applied Artificial Intelligence programme at IU International University of Applied Sciences, as part of the AI in FinTech research project on unstructured financial data.
 
 The project brings together competencies in artificial intelligence, machine learning, deep learning, financial technology, scientific experimentation, requirements engineering and software architecture.
 
-Release 1 establishes the scientific and engineering baseline for FAIRLab R2 and subsequent Master's thesis research into adaptive, regime-aware and auditable multi-agent intelligence architectures for digital asset markets. More: [future research](15_future/FUTURE_RESEARCH.md).
+Release 1.0 establishes the scientific and engineering baseline for FAIRLab R2 and subsequent Master's thesis research into adaptive, regime-aware and auditable multi-agent intelligence architectures for digital asset markets. More: [future research](15_future/FUTURE_RESEARCH.md).
 
 ### Author and principal researcher
 
@@ -285,7 +287,7 @@ Systems & Software Requirements Engineering | Applied Artificial Intelligence | 
 
 ## Project resources
 
-- FAIRLab Research Portal: https://fairlab.georgottowagner.com (planned, not in operation)
+- FAIRLab Research Portal: https://fairlab.georgottowagner.com (operational; authenticated application access)
 - FAIRLab Academic Documentation: https://github.com/DrGeorgOttoWagner/FAIRLab-Academic
 
-This website provides the scientific and engineering documentation of FAIRLab Release 1, including research methodology, experimental results, architectural diagrams, application screenshots and verification evidence.
+This website provides the scientific and engineering documentation of FAIRLab Release 1.0, including research methodology, experimental results, architectural diagrams, application screenshots and verification evidence.

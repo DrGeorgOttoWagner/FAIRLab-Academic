@@ -5,6 +5,7 @@ Sources: [X] (supplementary tables of the report draft, read from the headline-f
 | Item | Value |
 |---|---|
 | Status | **Supplementary, descriptive analysis outside the official experiment.** Specified after the official protocol (D-110); authorised for execution on the frozen official population (D-127); it changes no official result and answers no research question on its own; it supports RQ4 (timing, endogeneity) |
+| Publication | Executed and independently verified. Supplementary research, documented here in FAIRLab-Academic; the detailed results are **not published in the Academic Evaluator application**, where the Owner retains authorised access (publication policy OD-P5, 2026-12-08) |
 | Record | EXT-01 record `520b893c…` on the SCIENTIFIC run `c366c5de…`, classes of `EXP-20261130T192501Z-2403df` |
 | Verification | Every value recomputed independently within the project from the one-minute bars (4,765 checks, 0 differences) [X-L §1; R §5] |
 | Conventions | `t0` = first GDELT observation at 15-minute resolution, not publication; returns in basis points (bp); 95 % percentile bootstrap intervals (B = 1,000, seed 42) that treat events as independent and are therefore likely too narrow; no headline or article content reproduced |

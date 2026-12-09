@@ -24,6 +24,6 @@
 
 ## How the events were built
 
-1,457 records were collected on 28 and 29 November 2026 for 28 September to 27 November 2026; 274 events remained. 24 of 61 days were fully covered. A day without records is not a day without news.
+1,457 records were collected on 28 and 29 November 2026 for 28 September to 27 November 2026; 274 events remained. 24 of 61 days were classed COVERED (at least 10 records; even such a day is not a complete record of all Bitcoin news), 13 LOW, 21 EMPTY and 3 MISSING. A day without records is not a day without news.
 
 More: [Methodology](RESEARCH_METHODOLOGY.md), [Reproducibility](../08_reproducibility/REPRODUCIBILITY_AND_TRACEABILITY.md).

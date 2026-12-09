@@ -785,6 +785,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../11_methods/END_TO_END_PIPELINE.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    End-to-end pipeline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../11_methods/METHOD_A.html" class="md-nav__link">
         
   
@@ -2012,10 +2040,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#current-candidate-a9b88f0" class="md-nav__link">
+  <a href="#release-10-deployment" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Current candidate a9b88f0
+        Release 1.0 deployment
       
     </span>
   </a>
@@ -2023,10 +2051,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#history-of-the-candidates" class="md-nav__link">
+  <a href="#history" class="md-nav__link">
     <span class="md-ellipsis">
       
-        History of the candidates
+        History
       
     </span>
   </a>
@@ -2255,10 +2283,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#current-candidate-a9b88f0" class="md-nav__link">
+  <a href="#release-10-deployment" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Current candidate a9b88f0
+        Release 1.0 deployment
       
     </span>
   </a>
@@ -2266,10 +2294,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#history-of-the-candidates" class="md-nav__link">
+  <a href="#history" class="md-nav__link">
     <span class="md-ellipsis">
       
-        History of the candidates
+        History
       
     </span>
   </a>
@@ -2305,7 +2333,7 @@
 
 
 <h1 id="release-identity-and-status">Release identity and status<a class="headerlink" href="#release-identity-and-status" title="Permanent link">&para;</a></h1>
-<p>Status on 2026-12-03. <strong>This documentation is a candidate. It is not accepted and not published.</strong></p>
+<p>Status on 2026-12-09. <strong>FAIRLab Release 1.0 is deployed and technically qualified.</strong> The Owner closed the R1.0 software phase on 2026-12-09. The formal R1.0 freeze and the publication of this documentation update need separate Owner approval.</p>
 <table>
 <thead>
 <tr>
@@ -2332,19 +2360,47 @@
 </tr>
 <tr>
 <td>EXT-01, EXT-02</td>
-<td>Verified supplementary records</td>
+<td>Executed and independently verified supplementary records; documented in this repository; not published in the Academic Evaluator application (OD-P5)</td>
 </tr>
 <tr>
 <td>Application</td>
-<td>Candidate <code>a9b88f0</code> runs on DEV; <strong>final check open, not accepted</strong></td>
+<td><strong>Release 1.0 = commit <code>2abed49</code></strong>, one common source for DEV and Academic PROD</td>
 </tr>
 <tr>
 <td>Academic PROD</td>
-<td>Planned, not deployed</td>
+<td>Operational behind the <a href="https://fairlab.georgottowagner.com">FAIRLab Research Portal</a> with authenticated access; Release 1.0 deployed 2026-12-09</td>
 </tr>
 <tr>
-<td>Publication of results (G-7)</td>
-<td>Not active</td>
+<td>DEV</td>
+<td>Same commit; isolated data, accounts and configuration</td>
+</tr>
+<tr>
+<td>Publication of results in the application</td>
+<td>EXP-01 and EXP-02 published to the Academic Evaluator (D-186); EXT-01 and EXT-02 not published there, Owner access retained</td>
+</tr>
+<tr>
+<td>Orchestration policy</td>
+<td>Deterministic decision authority (D-194); LLM assessments explain only, Owner only, through the isolated Owner AI Worker</td>
+</tr>
+<tr>
+<td>Bring Your Own AI</td>
+<td>Implemented, switched off, not tested in the independent acceptance</td>
+</tr>
+<tr>
+<td>Qualification</td>
+<td>Technically qualified for both roles in both environments; scientific fingerprint unchanged; see <a href="../06_verification/VERIFICATION_AND_VALIDATION.html#8-release-10-qualification-and-independent-acceptance">V&amp;V §8</a></td>
+</tr>
+<tr>
+<td>Independent Evaluator acceptance</td>
+<td>First test CONDITIONAL GO (no P0); after the corrections, independent retest <strong>GO</strong> within the tested scope</td>
+</tr>
+<tr>
+<td>FR-06 / DC-REF final check (R1-A20)</td>
+<td><strong>Closed 2026-12-09.</strong> FR-06 verified: regression test passed in the final suite, and a live Academic PROD run of Release 1.0 (2026-12-09 14:49 UTC) with a real Orchestrator LLM interpretation is labelled "LLM-assisted interpretation". DC-REF accepted on its passed regression test; it was <strong>not exercised live</strong> through the data-classes card. No configuration change and no LLM execution were made for this closure</td>
+</tr>
+<tr>
+<td>Open release items</td>
+<td>Formal freeze and handover (Owner); publication of this repository update (Owner)</td>
 </tr>
 <tr>
 <td>Selective publication</td>
@@ -2352,64 +2408,44 @@
 </tr>
 </tbody>
 </table>
-<h2 id="current-candidate-a9b88f0">Current candidate <code>a9b88f0</code><a class="headerlink" href="#current-candidate-a9b88f0" title="Permanent link">&para;</a></h2>
+<h2 id="release-10-deployment">Release 1.0 deployment<a class="headerlink" href="#release-10-deployment" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
 <th>Point</th>
-<th>Status on 2026-12-03</th>
+<th>Status on 2026-12-09</th>
 <th>Evidence</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Deployed on DEV</td>
-<td>Yes, 01:33:49 UTC</td>
-<td>Commit label and image read on the server</td>
-</tr>
-<tr>
-<td>Image</td>
-<td><code>sha256:78c6e31e60919ae68302cf2dfd62c16fb60f4878d8e815f9619adc7cc670675f</code></td>
-<td>Read on the server</td>
-</tr>
-<tr>
-<td>Protected scientific data before the final test</td>
-<td>Identical to the reference of 2026-12-02</td>
-<td>Read-only fingerprint, 01:43 UTC</td>
-</tr>
-<tr>
-<td>Evidence seal (1,106 files)</td>
-<td>Last checked 2026-12-02; final check <strong>open</strong></td>
-<td></td>
-</tr>
-<tr>
-<td>180 regression tests, 43 deployment checks</td>
-<td>Passed, <strong>as reported by the developer</strong>; not repeated</td>
-<td>Handover note</td>
-</tr>
-<tr>
-<td>FR-06 (timeline label)</td>
-<td>Corrected, as reported; live check <strong>open</strong></td>
-<td></td>
-</tr>
-<tr>
-<td>DC-REF (data-class reference)</td>
-<td>Corrected, as reported; live check <strong>open</strong></td>
-<td></td>
-</tr>
-<tr>
-<td>Final verdict, Owner acceptance</td>
-<td><strong>Not given</strong></td>
-<td></td>
+<td>Source</td>
+<td>Commit <code>2abed49</code> (corrections of the independent acceptance); test expectation corrected in <code>03bd8a2</code></td>
+<td>Release manifest</td>
 </tr>
 <tr>
 <td>Academic PROD</td>
-<td>Not deployed</td>
-<td></td>
+<td>Application image <code>sha256:7fbe2a25…</code>, deployed 14:07 UTC; ML service and Owner AI Worker unchanged</td>
+<td>Release manifest; post-deployment checks</td>
+</tr>
+<tr>
+<td>Rollback</td>
+<td>Previous image retained; verified backup taken before the deployment</td>
+<td>Release manifest</td>
+</tr>
+<tr>
+<td>Accounts, settings, analyses, activity records, publication approvals, run pins, model binding</td>
+<td>Unchanged by the deployment</td>
+<td>Post-deployment checks</td>
+</tr>
+<tr>
+<td>Scientific fingerprint (23 entries)</td>
+<td>Equal to the baseline in DEV and Academic PROD</td>
+<td>Read-only check</td>
 </tr>
 </tbody>
 </table>
-<h2 id="history-of-the-candidates">History of the candidates<a class="headerlink" href="#history-of-the-candidates" title="Permanent link">&para;</a></h2>
+<h2 id="history">History<a class="headerlink" href="#history" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
@@ -2436,7 +2472,19 @@
 </tr>
 <tr>
 <td><code>a9b88f0</code></td>
-<td>FR-06 corrected; current, final check open</td>
+<td>FR-06 corrected; DEV candidate of 2026-12-03 (state of the repository tag <code>v1.0.0</code>)</td>
+</tr>
+<tr>
+<td>M1 (2026-12-08)</td>
+<td>First Academic PROD deployment line: unified Overview, Orchestrator, News and Market Sentiment pages; academic access, Owner AI Worker, D-194 policy</td>
+</tr>
+<tr>
+<td><code>0264b64</code>, <code>62f6921</code></td>
+<td>UAT corrections (Orchestrator consistency, run notes); Macro and Market Analyst pages (M2)</td>
+</tr>
+<tr>
+<td><strong><code>2abed49</code></strong></td>
+<td><strong>Release 1.0</strong>: corrections of the independent Evaluator acceptance; deployed 2026-12-09</td>
 </tr>
 </tbody>
 </table>
